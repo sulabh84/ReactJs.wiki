@@ -1,2 +1,2 @@
 ### General
-* https://react.new
+* [In Browser ReactJS IDE](https://react.new)
