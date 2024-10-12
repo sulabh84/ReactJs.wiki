@@ -4,4 +4,5 @@
   - npm create vite@latest react-project
   - npm install   -> to install all extra packages before use
   - npm run dev   -> to run the project
+  - we need tools like Vite to make your code compact and production ready with higher performance like lower file size etc
 * Or use "Create React App" website to create react project
