@@ -23,3 +23,6 @@
 * ![image](https://github.com/user-attachments/assets/219853e4-42ea-42f2-af95-9834c98db9b5)
 * we can also alias any import object
 * ![image](https://github.com/user-attachments/assets/32cb1ed4-21f7-4f87-94bf-5f1ec352fffc)
+### Revisiting Variables and values
+* ![image](https://github.com/user-attachments/assets/a4438336-9515-4de4-92a5-72af0560ea39)
+* dfsd
