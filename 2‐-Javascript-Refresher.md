@@ -72,8 +72,8 @@
 * ![image](https://github.com/user-attachments/assets/2b5e1e4c-afcf-4e80-9434-ac3e318a4247)
 * we need to use same property name of the object member keys
 * ![image](https://github.com/user-attachments/assets/2581174e-59bf-4c1d-b2c6-38681b7ab2d9)
-* sdfsd
-* sdfsd
+* Destructuring in Function Parameter Lists
+* ![image](https://github.com/user-attachments/assets/f669b8fb-b80f-4c15-99f3-f10ce68e2ffd)
 * sdfsd
 * sdfsd
 * sdfsd
