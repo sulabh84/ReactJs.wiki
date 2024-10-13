@@ -74,13 +74,15 @@
 * ![image](https://github.com/user-attachments/assets/2581174e-59bf-4c1d-b2c6-38681b7ab2d9)
 * Destructuring in Function Parameter Lists
 * ![image](https://github.com/user-attachments/assets/f669b8fb-b80f-4c15-99f3-f10ce68e2ffd)
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
+### Spread Operator
+* Below code will take all elements of hobbies array and spread it and add one by one to mergedHobbies array
+* ![image](https://github.com/user-attachments/assets/8beb7676-6711-4abf-8fc2-003ef94341dc)
+* Below will not spread the array but will create array of array
+* ![image](https://github.com/user-attachments/assets/424a4d68-4ec1-4a1e-a10c-c8e4d8a40133)
+* ![image](https://github.com/user-attachments/assets/6ec3d46c-dcd9-45a9-ab4d-32e77dbee633)
+* we can also use spread operator on objects
+* ![image](https://github.com/user-attachments/assets/8c68704a-7c3c-4d39-815d-69e878821129)
+### Control Structures
 * sdfsd
 * sdfsd
 * sdfsd
