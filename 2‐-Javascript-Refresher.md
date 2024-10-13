@@ -68,10 +68,10 @@
 * we can Destructure the below code
 * ![image](https://github.com/user-attachments/assets/10b3618e-d4f3-4313-91b3-7d7a5ea258a7)
 * ![image](https://github.com/user-attachments/assets/7deff015-077b-41e8-8b14-1f8eb08f9249)
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
+* We can use Destructuring for Objects as well
+* ![image](https://github.com/user-attachments/assets/2b5e1e4c-afcf-4e80-9434-ac3e318a4247)
+* we need to use same property name of the object member keys
+* ![image](https://github.com/user-attachments/assets/2581174e-59bf-4c1d-b2c6-38681b7ab2d9)
 * sdfsd
 * sdfsd
 * sdfsd
