@@ -15,4 +15,8 @@
 * import in other file
 * ![image](https://github.com/user-attachments/assets/ee1e8c64-8862-4d78-949c-f64b9700a508)
 * in react projects we dont use js extension because build process will take care of it
+* we can export default value as well but it can only be done once in the file
+* ![image](https://github.com/user-attachments/assets/a6031db9-0005-48ac-b866-cc579e2b8a26)
+* importing the default value
+* ![image](https://github.com/user-attachments/assets/00cc8a88-b536-4fbe-9772-1c7e2f67c09b)
 * 
