@@ -33,4 +33,11 @@
 ### Revisiting Operators
 * ![image](https://github.com/user-attachments/assets/218e9542-1729-43bb-abd3-cf796f23eb92)
 * ![image](https://github.com/user-attachments/assets/058dbae7-e434-4539-9cb2-9194dccf4667)
-* sdfd
+### Revisiting Functions and Parameters
+* ![image](https://github.com/user-attachments/assets/a8ec1593-6fe3-4909-b05a-c98bb1e9b2e3)
+* ![image](https://github.com/user-attachments/assets/e559848f-3a50-4e70-83dc-6e0da73ce2cf)
+* we can also define default value of the parameter in the function
+* ![image](https://github.com/user-attachments/assets/9741fb41-25d5-4ca2-bd2a-6eecb7703421)
+* function can return a value
+* ![image](https://github.com/user-attachments/assets/44b4321b-62c7-4b9d-a63c-0e0a1b0cc78d)
+* sdfsd
