@@ -61,9 +61,9 @@
 * ![image](https://github.com/user-attachments/assets/6c990900-b98d-4bde-a1bb-64c5772be153)
 * There are utilities methods in Arrays
 * ![image](https://github.com/user-attachments/assets/3b5427bd-e5cc-4564-8f28-f269917ba4ef)
-* sdfsd
-* sdfsd
-* sdfsd
+* ![image](https://github.com/user-attachments/assets/a2b92a62-cb57-484a-894b-2daca25928a0)
+* ![image](https://github.com/user-attachments/assets/d137a7b1-102d-4f56-8f0c-34272cffcfbd)
+* ![image](https://github.com/user-attachments/assets/5e85176e-bcbb-4182-85e4-e44fcd0cafe1)
 * sdfsd
 * sdfsd
 * sdfsd
