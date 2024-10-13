@@ -10,7 +10,7 @@
 * ![image](https://github.com/user-attachments/assets/52e10843-cb33-4242-99c1-af751a72ec5a)
 * ![image](https://github.com/user-attachments/assets/c07f4e7e-a7f0-4f76-a866-fa9728228a36)
 ### import & export
-* export the variable to be available to other files
+* export the variable to be available to other files, also called "Named export/import"
 * ![image](https://github.com/user-attachments/assets/eef1615c-fe50-44c1-875c-8e24ca2ba2ed)
 * import in other file
 * ![image](https://github.com/user-attachments/assets/ee1e8c64-8862-4d78-949c-f64b9700a508)
@@ -19,4 +19,6 @@
 * ![image](https://github.com/user-attachments/assets/a6031db9-0005-48ac-b866-cc579e2b8a26)
 * importing the default value
 * ![image](https://github.com/user-attachments/assets/00cc8a88-b536-4fbe-9772-1c7e2f67c09b)
+* we can also import everything as an javascript object given any name like below
+* ![image](https://github.com/user-attachments/assets/219853e4-42ea-42f2-af95-9834c98db9b5)
 * 
