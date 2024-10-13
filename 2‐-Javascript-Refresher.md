@@ -25,4 +25,7 @@
 * ![image](https://github.com/user-attachments/assets/32cb1ed4-21f7-4f87-94bf-5f1ec352fffc)
 ### Revisiting Variables and values
 * ![image](https://github.com/user-attachments/assets/a4438336-9515-4de4-92a5-72af0560ea39)
-* dfsd
+* ![image](https://github.com/user-attachments/assets/b9049d35-1536-4cd0-8f1b-028f820c8df3)
+* ![image](https://github.com/user-attachments/assets/9088acb8-f0c7-4720-8a32-a1a5ac2da014)
+* ![image](https://github.com/user-attachments/assets/1b183e91-6424-4949-a7f1-4469a2463b41)
+* sdfsd
