@@ -1,4 +1,4 @@
-### General
+### Build Process
 * Can run on Browser, computer [node.js, Deno], Mobile devices [React Native]
 * ![image](https://github.com/user-attachments/assets/80ce43a3-5944-4e95-a8d3-96ae3638b073)
 * ![image](https://github.com/user-attachments/assets/fc4d7c23-7265-490c-bb66-eea54cd184c9)
@@ -9,4 +9,10 @@
 * in package.json "react-script" is responsible injecting the java script code at build time
 * ![image](https://github.com/user-attachments/assets/52e10843-cb33-4242-99c1-af751a72ec5a)
 * ![image](https://github.com/user-attachments/assets/c07f4e7e-a7f0-4f76-a866-fa9728228a36)
-* sdfd
+### import & export
+* export the variable to be available to other files
+* ![image](https://github.com/user-attachments/assets/eef1615c-fe50-44c1-875c-8e24ca2ba2ed)
+* import in other file
+* ![image](https://github.com/user-attachments/assets/ee1e8c64-8862-4d78-949c-f64b9700a508)
+* in react projects we dont use js extension because build process will take care of it
+* 
