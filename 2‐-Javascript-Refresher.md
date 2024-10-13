@@ -28,4 +28,6 @@
 * ![image](https://github.com/user-attachments/assets/b9049d35-1536-4cd0-8f1b-028f820c8df3)
 * ![image](https://github.com/user-attachments/assets/9088acb8-f0c7-4720-8a32-a1a5ac2da014)
 * ![image](https://github.com/user-attachments/assets/1b183e91-6424-4949-a7f1-4469a2463b41)
-* sdfsd
+* we can also define constants with "const" keyword
+* ![image](https://github.com/user-attachments/assets/da2fbe1f-4411-41e8-b097-5cb05ce40414)
+* 
