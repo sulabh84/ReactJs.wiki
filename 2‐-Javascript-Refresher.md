@@ -21,4 +21,5 @@
 * ![image](https://github.com/user-attachments/assets/00cc8a88-b536-4fbe-9772-1c7e2f67c09b)
 * we can also import everything as an javascript object given any name like below
 * ![image](https://github.com/user-attachments/assets/219853e4-42ea-42f2-af95-9834c98db9b5)
-* 
+* we can also alias any import object
+* ![image](https://github.com/user-attachments/assets/32cb1ed4-21f7-4f87-94bf-5f1ec352fffc)
