@@ -56,3 +56,41 @@
 * ![image](https://github.com/user-attachments/assets/b4a96642-7b93-4ad5-9c1a-922def077a0e)
 * Class is like a blue print which we can use to create objects later
 * ![image](https://github.com/user-attachments/assets/05b7b2fb-f1d5-4402-86e8-86828e21fb3a)
+### Arrays and Array method like map()
+* Arrays are special type of objects
+* ![image](https://github.com/user-attachments/assets/6c990900-b98d-4bde-a1bb-64c5772be153)
+* There are utilities methods in Arrays
+* ![image](https://github.com/user-attachments/assets/3b5427bd-e5cc-4564-8f28-f269917ba4ef)
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+* sdfsd
+
+
+
