@@ -40,4 +40,10 @@
 * ![image](https://github.com/user-attachments/assets/9741fb41-25d5-4ca2-bd2a-6eecb7703421)
 * function can return a value
 * ![image](https://github.com/user-attachments/assets/44b4321b-62c7-4b9d-a63c-0e0a1b0cc78d)
-* sdfsd
+### Arrow Function
+* anonymous functions - functions that do not have name
+* ![image](https://github.com/user-attachments/assets/0f0c7ff7-2d05-4982-aa23-45096811e16e)
+* ![image](https://github.com/user-attachments/assets/85520da2-b314-4412-95fb-9cb67dbd0a33)
+* ![image](https://github.com/user-attachments/assets/e4142aab-219f-4775-9386-900c8add1810)
+* ![image](https://github.com/user-attachments/assets/bcea8602-8d4a-4745-84be-9fe0666697c3)
+* sdfd
