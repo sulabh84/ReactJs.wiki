@@ -64,10 +64,10 @@
 * ![image](https://github.com/user-attachments/assets/a2b92a62-cb57-484a-894b-2daca25928a0)
 * ![image](https://github.com/user-attachments/assets/d137a7b1-102d-4f56-8f0c-34272cffcfbd)
 * ![image](https://github.com/user-attachments/assets/5e85176e-bcbb-4182-85e4-e44fcd0cafe1)
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
+### Destructuring
+* we can Destructure the below code
+* ![image](https://github.com/user-attachments/assets/10b3618e-d4f3-4313-91b3-7d7a5ea258a7)
+* ![image](https://github.com/user-attachments/assets/7deff015-077b-41e8-8b14-1f8eb08f9249)
 * sdfsd
 * sdfsd
 * sdfsd
