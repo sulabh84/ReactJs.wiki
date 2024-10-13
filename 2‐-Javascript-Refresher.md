@@ -97,16 +97,18 @@
 * ![image](https://github.com/user-attachments/assets/3791c45e-f135-4f7f-8c49-d3501a93c60a)
 * ![image](https://github.com/user-attachments/assets/e7be2650-bda0-413a-8793-490ca02915fa)
 * ![image](https://github.com/user-attachments/assets/2f186c34-400b-4cbb-b4cc-ae1481b3c445)
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
-* sdfsd
+### Defining the function inside of functions
+* greet() function can be called inside init() but not outside of it
+* ![image](https://github.com/user-attachments/assets/7268beb2-c27d-4b42-8ea8-5cf561ffda02)
+### References Vs Primitive values
+* string, boolean, numbers are all primitives
+* we cant edit primitive datatypes
+* below will generate new string 'Hello there!' and 'Hello' will be thrown away
+* ![image](https://github.com/user-attachments/assets/bb0d4515-9730-4832-b7f6-2803a795b161)
+* even string methods will produce new string
+* ![image](https://github.com/user-attachments/assets/2de976b3-db5a-4cf6-b848-3bbadd0ea411)
+* But changes with the Objects, below will update the existing Array but not create new array
+* ![image](https://github.com/user-attachments/assets/0e6c6e7f-9f7b-48a9-af78-55f1af835f44)
 * sdfsd
 * sdfsd
 * sdfsd
