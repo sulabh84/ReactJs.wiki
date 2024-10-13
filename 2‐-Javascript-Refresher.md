@@ -46,4 +46,13 @@
 * ![image](https://github.com/user-attachments/assets/85520da2-b314-4412-95fb-9cb67dbd0a33)
 * ![image](https://github.com/user-attachments/assets/e4142aab-219f-4775-9386-900c8add1810)
 * ![image](https://github.com/user-attachments/assets/bcea8602-8d4a-4745-84be-9fe0666697c3)
-* sdfd
+* ![image](https://github.com/user-attachments/assets/5a0111a2-3039-427e-8746-f67bc8a162c2)
+* ![image](https://github.com/user-attachments/assets/a160c1cc-9c22-4809-b6bd-02a9fe65f01f)
+### Revisiting Objects and Classes
+* Object can be used to group multiple values
+* ![image](https://github.com/user-attachments/assets/299ff7e9-3fc6-48f2-b728-00efb62d1563)
+* ![image](https://github.com/user-attachments/assets/cadca702-4f5a-432a-9249-5f287333b475)
+* ![image](https://github.com/user-attachments/assets/81132010-44ef-4448-a31b-9d8e35de7af5)
+* ![image](https://github.com/user-attachments/assets/b4a96642-7b93-4ad5-9c1a-922def077a0e)
+* Class is like a blue print which we can use to create objects later
+* ![image](https://github.com/user-attachments/assets/05b7b2fb-f1d5-4402-86e8-86828e21fb3a)
