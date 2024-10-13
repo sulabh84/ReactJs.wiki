@@ -83,9 +83,9 @@
 * we can also use spread operator on objects
 * ![image](https://github.com/user-attachments/assets/8c68704a-7c3c-4d39-815d-69e878821129)
 ### Control Structures
-* sdfsd
-* sdfsd
-* sdfsd
+* ![image](https://github.com/user-attachments/assets/52400b75-4f76-4609-a5f7-ce6294ef97b8)
+* prompt() function is a inbuild java script function to ask user for input
+* ![image](https://github.com/user-attachments/assets/1ce0668a-302b-4564-a4a4-26f4e64496df)
 * sdfsd
 * sdfsd
 * sdfsd
