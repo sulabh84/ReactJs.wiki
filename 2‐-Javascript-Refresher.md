@@ -30,4 +30,7 @@
 * ![image](https://github.com/user-attachments/assets/1b183e91-6424-4949-a7f1-4469a2463b41)
 * we can also define constants with "const" keyword
 * ![image](https://github.com/user-attachments/assets/da2fbe1f-4411-41e8-b097-5cb05ce40414)
-* 
+### Revisiting Operators
+* ![image](https://github.com/user-attachments/assets/218e9542-1729-43bb-abd3-cf796f23eb92)
+* ![image](https://github.com/user-attachments/assets/058dbae7-e434-4539-9cb2-9194dccf4667)
+* sdfd
