@@ -8,7 +8,7 @@
 * ![image](https://github.com/user-attachments/assets/0a343ba6-9072-452c-9227-8056e4d18c0f)
 * ![image](https://github.com/user-attachments/assets/856c40fc-bbef-465c-8dc5-ddb98b8b06c9)
 * ![image](https://github.com/user-attachments/assets/5f13eba4-e102-40cc-815c-00f9a1f6f18b)
-* asdfd
+* Download the code and run "npm install" then "npm run dev" commands
 * asdfd
 * asdfd
 * asdfd
