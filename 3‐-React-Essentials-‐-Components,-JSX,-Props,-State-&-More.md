@@ -15,13 +15,14 @@
 * index.jsx - this also does not have any html code but it import App.jsx file
 * App.jsx - this actually contains code, it contains html code inside javascript code
 * ![image](https://github.com/user-attachments/assets/75f2b0ef-bd4c-4a99-ae71-8cc9b1b2dfc4)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+* ![image](https://github.com/user-attachments/assets/83db5ae1-9539-4c6d-a3e0-e2849cb470f4)
+* ![image](https://github.com/user-attachments/assets/b1e86395-37ab-467c-83c1-fa1e823f191e)
+* ![image](https://github.com/user-attachments/assets/72e30290-6c64-4139-8129-69dbae8ce3f1)
+* ![image](https://github.com/user-attachments/assets/9dd99a88-9ee1-458c-afe3-6bbe19939c30)
+### Creating and using a first Custom Components
+* ![image](https://github.com/user-attachments/assets/58c20a37-384c-4ab8-b52e-a4fb91472f69)
+* Then use the above Header component in App component with directive
+* ![image](https://github.com/user-attachments/assets/3a3c96c6-2a3a-4ae5-b905-4e1536e64a02)
 * asdfd
 * asdfd
 * asdfd
