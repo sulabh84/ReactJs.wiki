@@ -8,11 +8,13 @@
 * ![image](https://github.com/user-attachments/assets/0a343ba6-9072-452c-9227-8056e4d18c0f)
 * ![image](https://github.com/user-attachments/assets/856c40fc-bbef-465c-8dc5-ddb98b8b06c9)
 * ![image](https://github.com/user-attachments/assets/5f13eba4-e102-40cc-815c-00f9a1f6f18b)
+### Setting up and start the project
 * Download the code and run "npm install" then "npm run dev" commands
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### JSX and React Components (Core Concepts)
+* index.html - do not have html code but it has index.jsx file
+* index.jsx - this also does not have any html code but it import App.jsx file
+* App.jsx - this actually contains code, it contains html code inside javascript code
+* ![image](https://github.com/user-attachments/assets/75f2b0ef-bd4c-4a99-ae71-8cc9b1b2dfc4)
 * asdfd
 * asdfd
 * asdfd
