@@ -23,6 +23,8 @@
 * ![image](https://github.com/user-attachments/assets/58c20a37-384c-4ab8-b52e-a4fb91472f69)
 * Then use the above Header component in App component with directive
 * ![image](https://github.com/user-attachments/assets/3a3c96c6-2a3a-4ae5-b905-4e1536e64a02)
+### How React Handles Components & How it builds a "Component Tree" (Core Concept)
+* 
 * asdfd
 * asdfd
 * asdfd
