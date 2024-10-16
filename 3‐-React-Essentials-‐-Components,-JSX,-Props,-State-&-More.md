@@ -117,12 +117,13 @@
 * we want to show a custom text if none of the component selected 
 * ![image](https://github.com/user-attachments/assets/dcdabc08-fa1b-42df-bfc0-12e2fbaf1dbc)
 * ![image](https://github.com/user-attachments/assets/fc43bcf0-c381-4191-98f8-f933f0ae8f46)
+* or we can do below
 * ![image](https://github.com/user-attachments/assets/03f9af04-3049-430c-b295-b1e7868c0554)
 * or we can use shortcut technique in react with "&&" operator which tell react if condition is true then render something
 * ![image](https://github.com/user-attachments/assets/7d27c23a-e8de-4a8d-ae7c-13f79c43fe7e)
-* asdfd
-* asdfd
-* asdfd
+* or we can also do below
+* ![image](https://github.com/user-attachments/assets/a07786e5-ae5b-48a3-aa91-48c60c783d66)
+* ![image](https://github.com/user-attachments/assets/5b809b18-c349-4994-a959-6d77bb7f6b83)
 * asdfd
 * asdfd
 * asdfd
