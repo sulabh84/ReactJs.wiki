@@ -54,14 +54,13 @@
 * we can rewrite the below code to short it
 * ![image](https://github.com/user-attachments/assets/a1d760dc-f5c3-4552-9e44-ce71a3668393)
 * ![image](https://github.com/user-attachments/assets/ec3519a9-ef34-4581-9dfe-9fb448ed1bda)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### Best Practice: Storing Components in files & using a good project structure
+* Use Same name of the file which is used for the name of the Component
+* ![image](https://github.com/user-attachments/assets/1a4c50cc-7c6f-4f12-b505-a0a46c5c94d5)
+* We need to do the export and import of the component
+* ![image](https://github.com/user-attachments/assets/aa44e998-bd91-4831-a028-1a45808c08d7)
+* ![image](https://github.com/user-attachments/assets/80ab77b3-15de-497a-9713-b7faa284531f)* asdfd
+* ![image](https://github.com/user-attachments/assets/6e0c41a0-0f7a-410c-a185-2e958e80b407)
 * asdfd
 * asdfd
 * asdfd
