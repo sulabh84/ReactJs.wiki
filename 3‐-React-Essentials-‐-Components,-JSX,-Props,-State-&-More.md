@@ -81,11 +81,11 @@
 * value should be a function
 * ![image](https://github.com/user-attachments/assets/00e947b1-45b5-4498-acf6-4aec9b67473b)
 * ![image](https://github.com/user-attachments/assets/be6f130a-afb6-4629-8d88-14e671d554d6)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+* ![image](https://github.com/user-attachments/assets/33e4f163-84aa-4f3d-bc6f-8d8b64308d46)
+### Passing functions as values to props
+* ![image](https://github.com/user-attachments/assets/435f0827-f080-450e-ba1b-d3ef196a0a33)
+* use "on" before the property name if it will contain the function as parameter
+* ![image](https://github.com/user-attachments/assets/2e6f4598-7a7c-4d5c-89e5-2d361d519208)
 * asdfd
 * asdfd
 * asdfd
