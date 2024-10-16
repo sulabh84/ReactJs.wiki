@@ -47,12 +47,12 @@
 * ![image](https://github.com/user-attachments/assets/b5580486-cee4-44b1-ab35-940d7f20c56b)
 * component function only accept one argument called "props" object that will have all the attribute key and value
 * ![image](https://github.com/user-attachments/assets/de24a93e-62b3-4590-8f01-cee32c319d4b)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+* ![image](https://github.com/user-attachments/assets/7f4c21df-093e-49df-86fe-8054fe1b7a8e)
+* ![image](https://github.com/user-attachments/assets/5d1a1a5b-33bf-410d-ad24-9c82d65c9efb)
+### Alternative Props Syntaxes
+* ![image](https://github.com/user-attachments/assets/be8a5709-6b69-464d-9a46-2cac74a2e21c)
+* we can rewrite the below code to short it
+* ![image](https://github.com/user-attachments/assets/a1d760dc-f5c3-4552-9e44-ce71a3668393)
 * asdfd
 * asdfd
 * asdfd
