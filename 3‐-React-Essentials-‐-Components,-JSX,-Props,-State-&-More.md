@@ -124,8 +124,50 @@
 * or we can also do below
 * ![image](https://github.com/user-attachments/assets/a07786e5-ae5b-48a3-aa91-48c60c783d66)
 * ![image](https://github.com/user-attachments/assets/5b809b18-c349-4994-a959-6d77bb7f6b83)
+### CSS Styling & Dynamic Styling
+* As of now menu button is not highlighted which is actually clicked like below
+* ![image](https://github.com/user-attachments/assets/917138eb-47f5-475b-b29d-1d0d363d3872)
+* in Jsx we need to use "className" attribute rather "class" attribute of html
+* ![image](https://github.com/user-attachments/assets/744b1620-1cc3-4ff4-9ddf-cbf9392812a2)
+* now we need to make condition of active class
+* ![image](https://github.com/user-attachments/assets/a79fb148-9b99-4933-bec7-81e07aebc6ce)
+* ![image](https://github.com/user-attachments/assets/c4f85837-5d58-42c9-8c6f-5d1c573c6faa)
+* ![image](https://github.com/user-attachments/assets/d239d7a0-03b0-46e1-ab2b-7266ff40851e)
+* asdfd
+* asdfdIn 
 * asdfd
 * asdfd
+* asdfd
+* asdfd
+* asdfd* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd
+* asdfd* asdfd
 * asdfd
 * asdfd
 * asdfd
