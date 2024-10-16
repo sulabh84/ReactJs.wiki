@@ -24,20 +24,21 @@
 * Then use the above Header component in App component with directive
 * ![image](https://github.com/user-attachments/assets/3a3c96c6-2a3a-4ae5-b905-4e1536e64a02)
 ### How React Handles Components & How it builds a "Component Tree" (Core Concept)
-* 
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+* index.jsx file works as a main entry point of the application
+* Below library actually render the react components
+* ![image](https://github.com/user-attachments/assets/8cc616b2-cab0-49df-8180-36d988e5b8a0)
+* ![image](https://github.com/user-attachments/assets/e315664a-9f34-49a1-9a8e-44cbd7b3f208)
+* ![image](https://github.com/user-attachments/assets/353b0f88-2bc6-4fc1-b722-c064182beb1b)
+* ![image](https://github.com/user-attachments/assets/a2d83ba0-3ac9-46d0-9353-c5ea1fd979bd)
+* Custom component to start with Capital letter so that react knows that there are not inbuild components
+* ![image](https://github.com/user-attachments/assets/a783ee6e-9526-40aa-90a9-d9248df54b20)
+### Using and outputting Dynamic Values
+* ![image](https://github.com/user-attachments/assets/da80521b-21f8-4f7a-bd24-bfc8744dca8e)
+* we can use "{}" braces to tell react that it needs to executed at run time dynamically
+* ![image](https://github.com/user-attachments/assets/ff801581-eac1-4b0b-891d-93ec58fa1d4b)
+* ![image](https://github.com/user-attachments/assets/5e558d25-bc0f-450e-b77e-8c3e36ad8f2c)
+* we can also import images rather hard coding them and build process will take it
+* ![image](https://github.com/user-attachments/assets/a3c9b94d-8c21-4aa7-89aa-c903d00df413)
 * asdfd
 * asdfd
 * asdfd
