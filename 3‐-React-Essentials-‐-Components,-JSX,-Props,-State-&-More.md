@@ -92,11 +92,11 @@
 * we want handalSelect function to have parameter which will say which button is clicked and based on that logic work
 * ![image](https://github.com/user-attachments/assets/5b7a75d2-9470-4a52-bedd-b620f6b9db8c)
 * ![image](https://github.com/user-attachments/assets/f98d3942-d0ff-46e5-bd9d-fe0c26030647)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### How not to update the UI - A look behind the scenes of react
+* Below tabContent will not be update even called handleSelect from onClick
+* ![image](https://github.com/user-attachments/assets/779b2416-6dac-438a-a0ad-111ab2b15801)
+* ![image](https://github.com/user-attachments/assets/5e726430-3a1a-4157-96c3-84aae72a1364)
+* ![image](https://github.com/user-attachments/assets/5168826d-ea75-4819-80bd-02ba4b0f7960)
 * asdfd
 * asdfd
 * asdfd
