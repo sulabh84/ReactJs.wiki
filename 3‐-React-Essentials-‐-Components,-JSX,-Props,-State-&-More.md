@@ -39,14 +39,14 @@
 * ![image](https://github.com/user-attachments/assets/5e558d25-bc0f-450e-b77e-8c3e36ad8f2c)
 * we can also import images rather hard coding them and build process will take it
 * ![image](https://github.com/user-attachments/assets/a3c9b94d-8c21-4aa7-89aa-c903d00df413)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### Making components reusable with Props
+* ![image](https://github.com/user-attachments/assets/ab78578b-aa19-4ed8-a3b8-2092d6ce2f89)
+* ![image](https://github.com/user-attachments/assets/a9dffc78-de94-4e12-bfa4-8ea0ba989a7a)
+* Below core component is a component and using "PROP" as value setter for the component
+* ![image](https://github.com/user-attachments/assets/c76efc49-e76b-441b-a812-fe62e15c1d4d)
+* ![image](https://github.com/user-attachments/assets/b5580486-cee4-44b1-ab35-940d7f20c56b)
+* component function only accept one argument called "props" object that will have all the attribute key and value
+* ![image](https://github.com/user-attachments/assets/de24a93e-62b3-4590-8f01-cee32c319d4b)
 * asdfd
 * asdfd
 * asdfd
