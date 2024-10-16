@@ -138,7 +138,7 @@
 * ![image](https://github.com/user-attachments/assets/99844e1f-fe3e-468a-931e-2609dc24cf9a)
 * JSX is capable of handling array of renderable elements
 * ![image](https://github.com/user-attachments/assets/e56054bc-5ef7-4ebd-89df-0134429c297b)
-* asdfd
+* ![image](https://github.com/user-attachments/assets/84ccbe48-c0e4-458c-baf0-a23c215e339a)
 * asdfd* asdfd
 * asdfd
 * asdfd
