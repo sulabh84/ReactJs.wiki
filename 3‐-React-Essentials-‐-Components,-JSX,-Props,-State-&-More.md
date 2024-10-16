@@ -113,13 +113,13 @@
 * ![image](https://github.com/user-attachments/assets/c799cae9-284a-4708-8c68-e75ca259e068)
 * ![image](https://github.com/user-attachments/assets/c5ac5af6-6599-46f7-bfde-4c6f429f76a5)
 * ![image](https://github.com/user-attachments/assets/a7458358-772a-4a74-912f-18acd89e2213)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### Rendering Content Conditionally
+* we want to show a custom text if none of the component selected 
+* ![image](https://github.com/user-attachments/assets/dcdabc08-fa1b-42df-bfc0-12e2fbaf1dbc)
+* ![image](https://github.com/user-attachments/assets/fc43bcf0-c381-4191-98f8-f933f0ae8f46)
+* ![image](https://github.com/user-attachments/assets/03f9af04-3049-430c-b295-b1e7868c0554)
+* or we can use shortcut technique in react with "&&" operator which tell react if condition is true then render something
+* ![image](https://github.com/user-attachments/assets/7d27c23a-e8de-4a8d-ae7c-13f79c43fe7e)
 * asdfd
 * asdfd
 * asdfd
