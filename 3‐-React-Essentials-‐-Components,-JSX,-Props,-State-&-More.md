@@ -133,11 +133,11 @@
 * ![image](https://github.com/user-attachments/assets/a79fb148-9b99-4933-bec7-81e07aebc6ce)
 * ![image](https://github.com/user-attachments/assets/c4f85837-5d58-42c9-8c6f-5d1c573c6faa)
 * ![image](https://github.com/user-attachments/assets/d239d7a0-03b0-46e1-ab2b-7266ff40851e)
-* asdfd
-* asdfdIn 
-* asdfd
-* asdfd
-* asdfd
+### Outputting List data dynamically
+* in below we are manually repeating CoreConcept tag, if we delete 3rd index from CORE_CONCEPT then UI will break 
+* ![image](https://github.com/user-attachments/assets/99844e1f-fe3e-468a-931e-2609dc24cf9a)
+* JSX is capable of handling array of renderable elements
+* ![image](https://github.com/user-attachments/assets/e56054bc-5ef7-4ebd-89df-0134429c297b)
 * asdfd
 * asdfd* asdfd
 * asdfd
