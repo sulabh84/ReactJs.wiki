@@ -76,10 +76,11 @@
 * ![image](https://github.com/user-attachments/assets/744cab02-ccfd-48ec-95d3-f81c0bd4181c)
 * ![image](https://github.com/user-attachments/assets/0019d10e-8287-4d72-b027-f4282d5df6c2)
 * ![image](https://github.com/user-attachments/assets/c94b28df-e181-436f-874e-f43021c9334c)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### Reacting to Events
+* react provides many "onXXX" attributes in the component tags
+* value should be a function
+* ![image](https://github.com/user-attachments/assets/00e947b1-45b5-4498-acf6-4aec9b67473b)
+* ![image](https://github.com/user-attachments/assets/be6f130a-afb6-4629-8d88-14e671d554d6)
 * asdfd
 * asdfd
 * asdfd
