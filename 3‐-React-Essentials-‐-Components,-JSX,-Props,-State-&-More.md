@@ -88,10 +88,10 @@
 * ![image](https://github.com/user-attachments/assets/2e6f4598-7a7c-4d5c-89e5-2d361d519208)
 * ![image](https://github.com/user-attachments/assets/5a3dfd5e-6561-4172-9d94-fbd3e43c45ea)
 * ![image](https://github.com/user-attachments/assets/c8339901-535c-48c8-9068-4d3bc6d5b3bf)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### Passing custom arguments to event functions
+* we want handalSelect function to have parameter which will say which button is clicked and based on that logic work
+* ![image](https://github.com/user-attachments/assets/5b7a75d2-9470-4a52-bedd-b620f6b9db8c)
+* ![image](https://github.com/user-attachments/assets/f98d3942-d0ff-46e5-bd9d-fe0c26030647)
 * asdfd
 * asdfd
 * asdfd
