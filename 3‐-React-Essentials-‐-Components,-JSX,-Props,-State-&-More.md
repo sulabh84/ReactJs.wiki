@@ -86,8 +86,8 @@
 * ![image](https://github.com/user-attachments/assets/435f0827-f080-450e-ba1b-d3ef196a0a33)
 * use "on" before the property name if it will contain the function as parameter
 * ![image](https://github.com/user-attachments/assets/2e6f4598-7a7c-4d5c-89e5-2d361d519208)
-* asdfd
-* asdfd
+* ![image](https://github.com/user-attachments/assets/5a3dfd5e-6561-4172-9d94-fbd3e43c45ea)
+* ![image](https://github.com/user-attachments/assets/c8339901-535c-48c8-9068-4d3bc6d5b3bf)
 * asdfd
 * asdfd
 * asdfd
