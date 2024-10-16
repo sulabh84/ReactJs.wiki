@@ -53,7 +53,7 @@
 * ![image](https://github.com/user-attachments/assets/be8a5709-6b69-464d-9a46-2cac74a2e21c)
 * we can rewrite the below code to short it
 * ![image](https://github.com/user-attachments/assets/a1d760dc-f5c3-4552-9e44-ce71a3668393)
-* asdfd
+* ![image](https://github.com/user-attachments/assets/ec3519a9-ef34-4581-9dfe-9fb448ed1bda)
 * asdfd
 * asdfd
 * asdfd
