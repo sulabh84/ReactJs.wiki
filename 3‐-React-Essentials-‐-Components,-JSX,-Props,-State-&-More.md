@@ -97,13 +97,13 @@
 * ![image](https://github.com/user-attachments/assets/779b2416-6dac-438a-a0ad-111ab2b15801)
 * ![image](https://github.com/user-attachments/assets/5e726430-3a1a-4157-96c3-84aae72a1364)
 * ![image](https://github.com/user-attachments/assets/5168826d-ea75-4819-80bd-02ba4b0f7960)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+* React only compile App component once so we need to use State variables for this update
+### Managing State and Using Hooks
+* State are the variable which managed by react and updated by react functions, and any change will tell React to change the UI
+* All functions which start with "useXXX" are called React Hooks
+* ![image](https://github.com/user-attachments/assets/9e819285-2f4e-4ba7-b79c-d5db8c583f85)
+* These Hook Functions needs to be called directly from the Component function not any nested or elsewhere
+* ![image](https://github.com/user-attachments/assets/d308949b-dea7-425d-9959-b98ceca095f2)
 * asdfd
 * asdfd
 * asdfd
