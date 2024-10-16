@@ -109,10 +109,10 @@
 * ![image](https://github.com/user-attachments/assets/f92df088-2b2c-4965-a30c-b2277e6cf1c4)
 * ![image](https://github.com/user-attachments/assets/af13b762-d881-4bed-accc-1618033d7589)
 * ![image](https://github.com/user-attachments/assets/cae8f5df-33a1-4f75-8ab6-7c4aa744aec2)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### Deriving & Outputting Data Based on State
+* ![image](https://github.com/user-attachments/assets/c799cae9-284a-4708-8c68-e75ca259e068)
+* ![image](https://github.com/user-attachments/assets/c5ac5af6-6599-46f7-bfde-4c6f429f76a5)
+* ![image](https://github.com/user-attachments/assets/a7458358-772a-4a74-912f-18acd89e2213)
 * asdfd
 * asdfd
 * asdfd
