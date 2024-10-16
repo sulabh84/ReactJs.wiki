@@ -61,19 +61,20 @@
 * ![image](https://github.com/user-attachments/assets/aa44e998-bd91-4831-a028-1a45808c08d7)
 * ![image](https://github.com/user-attachments/assets/80ab77b3-15de-497a-9713-b7faa284531f)* asdfd
 * ![image](https://github.com/user-attachments/assets/6e0c41a0-0f7a-410c-a185-2e958e80b407)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+### Storing component style Files next to Components
+* we can keep css file next to the component
+* ![image](https://github.com/user-attachments/assets/7dc10cee-2a09-4038-8064-1050aa3bdd08)
+* ![image](https://github.com/user-attachments/assets/68dc36c9-99ab-4565-b646-814952c3e58c)
+### Component composition: The special "children" prop
+* ![image](https://github.com/user-attachments/assets/7ce89fa0-74eb-4d6a-9d08-a5a3b6881b34)
+* can we use custom component with data in tags like below
+* ![image](https://github.com/user-attachments/assets/5d45f1bb-c65b-438d-9314-3998b4e5a737)
+* ![image](https://github.com/user-attachments/assets/ef592c7e-bddb-4bae-bb02-cbf9c835cba2)
+* to use that we need to use "props" object in component, with default property called "children"
+* it refer to the content between the component tags
+* ![image](https://github.com/user-attachments/assets/cd671398-8329-4df3-a3ef-1b5acee1072f)
+* ![image](https://github.com/user-attachments/assets/744cab02-ccfd-48ec-95d3-f81c0bd4181c)
+* ![image](https://github.com/user-attachments/assets/0019d10e-8287-4d72-b027-f4282d5df6c2)
 * asdfd
 * asdfd
 * asdfd
