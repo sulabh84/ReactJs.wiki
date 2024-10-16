@@ -104,11 +104,11 @@
 * ![image](https://github.com/user-attachments/assets/9e819285-2f4e-4ba7-b79c-d5db8c583f85)
 * These Hook Functions needs to be called directly from the Component function not any nested or elsewhere
 * ![image](https://github.com/user-attachments/assets/d308949b-dea7-425d-9959-b98ceca095f2)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+* useState does accept an argument which is a default value that we want React to store, use for the first time
+* ![image](https://github.com/user-attachments/assets/c74dee94-2bac-4607-a5d8-efeeb0c4b974)
+* ![image](https://github.com/user-attachments/assets/f92df088-2b2c-4965-a30c-b2277e6cf1c4)
+* ![image](https://github.com/user-attachments/assets/af13b762-d881-4bed-accc-1618033d7589)
+* ![image](https://github.com/user-attachments/assets/cae8f5df-33a1-4f75-8ab6-7c4aa744aec2)
 * asdfd
 * asdfd
 * asdfd
