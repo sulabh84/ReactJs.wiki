@@ -1,18 +1,18 @@
 ### Introduction
 * ![image](https://github.com/user-attachments/assets/ffacfcb1-8210-4475-9142-461420c5b42b)
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
+* ![image](https://github.com/user-attachments/assets/6dac0677-6da7-46d5-b572-49d31976c5fa)
+* ![image](https://github.com/user-attachments/assets/53a44856-5b93-435e-bde1-9f3310726552)
+### Working with Fragments
+* From component we need to pass one value but below will return two like Header and Main so it will not work
+* ![image](https://github.com/user-attachments/assets/b71843d3-b890-4f37-88c4-525480361e7a)
+* Below will work with div element
+* ![image](https://github.com/user-attachments/assets/866d9caf-fdce-4bf7-b31d-ce55d37b26bd)
+* But this "div" tag is unnecessary because it is just used to wrap the other tags
+* we can use Fragment from react
+* ![image](https://github.com/user-attachments/assets/4628d981-6ae9-4525-a236-f87d059021df)
+* ![image](https://github.com/user-attachments/assets/714ce32c-f7dd-4b69-a246-3959332ffae5)
+* Even in new projects Fragment is also not needed but we can use empty tags
+* ![image](https://github.com/user-attachments/assets/a5c1a3c9-43f3-43d8-9419-d003a4ef019a)
 * sdfsdfs
 * sdfsdfs
 * sdfsdf
