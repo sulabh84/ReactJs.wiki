@@ -143,43 +143,5 @@
 * we need to use "key" attribute which will uniquely identify each element
 * ![image](https://github.com/user-attachments/assets/15d5b202-ff05-4013-af1e-0ad404c0b2fb)
 * ![image](https://github.com/user-attachments/assets/9dd76606-bb64-4c67-8f14-8b6f0eb9a70e)
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
-* asdfd
+
+
