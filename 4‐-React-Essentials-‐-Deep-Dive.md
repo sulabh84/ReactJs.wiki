@@ -27,11 +27,11 @@
 * ![image](https://github.com/user-attachments/assets/9b62bc29-7b93-453f-8c6b-064839b72954)
 * Below will send extra props directly 
 * ![image](https://github.com/user-attachments/assets/a2396a92-db07-4e25-804d-eb58106e9241)
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
+### Working with Multiple JSX slots
+* ![image](https://github.com/user-attachments/assets/b35205b4-c149-46ee-9c8d-a6473af7bc11)
+* we can pass html code to the button attribute
+* ![image](https://github.com/user-attachments/assets/a1c84561-d473-4753-bbca-fd5ba84bb7b5)
+* ![image](https://github.com/user-attachments/assets/0a8cd09c-2975-4af8-b76b-028b430d7cb4)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
