@@ -38,9 +38,11 @@
 * ![image](https://github.com/user-attachments/assets/63cf6802-d6e6-4a75-b26b-c78d8ba2bf6e)
 * we can also pass custom tags as well
 * ![image](https://github.com/user-attachments/assets/936c72f1-ca97-42e7-9e09-2e6610339192)
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
+* or we can use short hand as well
+* ![image](https://github.com/user-attachments/assets/2032068b-c2a6-4a45-bb2e-282b82f767af)
+### Setting Default Prop values
+* we can use default value in the prop argument
+* ![image](https://github.com/user-attachments/assets/2f4026a2-7f0c-4169-a5cb-8fd83a5aef71)
 * sdfsdf
 * sdfsdfs
 * sdfsdfs
