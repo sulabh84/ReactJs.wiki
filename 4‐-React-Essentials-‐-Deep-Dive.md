@@ -15,18 +15,18 @@
 * ![image](https://github.com/user-attachments/assets/a5c1a3c9-43f3-43d8-9419-d003a4ef019a)
 ### When to split Components
 * if you have many responsibilities in one component than its better to divide into multiple components
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
+### Problem: Props are not forwarded to Inner Elements
+* "id" property will not be forwarded as custom property
+* ![image](https://github.com/user-attachments/assets/64d342f7-2231-4645-9a97-741214da26a6)
+* ![image](https://github.com/user-attachments/assets/d638b7f5-cbf5-4617-a4ee-2ddc5b45aa2f)
+* ![image](https://github.com/user-attachments/assets/39ce6bee-58ec-41f9-8165-2fb6810a4175)
+* Solution is to add id in the component as well
+* ![image](https://github.com/user-attachments/assets/a6f58466-49e4-4261-b90d-4b572df95b02)
+* "forwarded props" or "proxy props" to have automatically forwarded props
+### Forwarding props to wrapped element
+* ![image](https://github.com/user-attachments/assets/9b62bc29-7b93-453f-8c6b-064839b72954)
+* Below will send extra props directly 
+* ![image](https://github.com/user-attachments/assets/a2396a92-db07-4e25-804d-eb58106e9241)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
