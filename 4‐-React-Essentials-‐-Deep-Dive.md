@@ -32,11 +32,12 @@
 * we can pass html code to the button attribute
 * ![image](https://github.com/user-attachments/assets/a1c84561-d473-4753-bbca-fd5ba84bb7b5)
 * ![image](https://github.com/user-attachments/assets/0a8cd09c-2975-4af8-b76b-028b430d7cb4)
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
+### Setting Component types dynamically
+* Passing Tag as a argument to a Component
+* ![image](https://github.com/user-attachments/assets/52762d16-9052-4404-acc8-b7dfb758ec5b)
+* ![image](https://github.com/user-attachments/assets/63cf6802-d6e6-4a75-b26b-c78d8ba2bf6e)
+* we can also pass custom tags as well
+* ![image](https://github.com/user-attachments/assets/936c72f1-ca97-42e7-9e09-2e6610339192)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
