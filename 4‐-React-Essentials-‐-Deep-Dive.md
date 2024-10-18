@@ -13,8 +13,8 @@
 * ![image](https://github.com/user-attachments/assets/714ce32c-f7dd-4b69-a246-3959332ffae5)
 * Even in new projects Fragment is also not needed but we can use empty tags
 * ![image](https://github.com/user-attachments/assets/a5c1a3c9-43f3-43d8-9419-d003a4ef019a)
-* sdfsdfs
-* sdfsdfs
+### When to split Components
+* if you have many responsibilities in one component than its better to divide into multiple components
 * sdfsdf
 * sdfsdfs
 * sdfsdfs
