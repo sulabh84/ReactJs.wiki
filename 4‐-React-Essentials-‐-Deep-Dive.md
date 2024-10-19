@@ -43,17 +43,17 @@
 ### Setting Default Prop values
 * we can use default value in the prop argument
 * ![image](https://github.com/user-attachments/assets/2f4026a2-7f0c-4169-a5cb-8fd83a5aef71)
-### Not all content must go into Components
+### Not all content must go into Components (Tic-Tac-Toe Game)
 * we can add static content in index.html
 * ![image](https://github.com/user-attachments/assets/1ebcab61-ecc2-4d8d-b52b-3c8952f4090f)
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
+* ![image](https://github.com/user-attachments/assets/fa761e4a-3348-4b70-8244-d0fb30d6ad60)
+* ![image](https://github.com/user-attachments/assets/60ab2ad6-e28a-4b1b-a543-913465ab0fb5)
+* ![image](https://github.com/user-attachments/assets/3dd34ed1-0a03-48ba-a94b-dad3fb164a1c)
+* ![image](https://github.com/user-attachments/assets/ce4a572c-e916-413c-8bc5-56ae431c292c)
+### New Project: first steps Towards out Tic-Tac-Toe Game
+* ![image](https://github.com/user-attachments/assets/880ecf97-fde1-439b-b39f-91b42fc55fbc)
+* ![image](https://github.com/user-attachments/assets/c3fc792a-8f6d-4049-83f5-3bfeeac0c388)
+* ![image](https://github.com/user-attachments/assets/acfe61a4-ce00-4965-a1f0-42d979d0bd11)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
