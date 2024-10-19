@@ -43,9 +43,9 @@
 ### Setting Default Prop values
 * we can use default value in the prop argument
 * ![image](https://github.com/user-attachments/assets/2f4026a2-7f0c-4169-a5cb-8fd83a5aef71)
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
+### Not all content must go into Components
+* we can add static content in index.html
+* ![image](https://github.com/user-attachments/assets/1ebcab61-ecc2-4d8d-b52b-3c8952f4090f)
 * sdfsdfs
 * sdfsdfs
 * sdfsdf
