@@ -58,8 +58,8 @@
 * ![image](https://github.com/user-attachments/assets/43a77d99-d7a7-42d9-8e1a-c5e4b4b62411)
 * ![image](https://github.com/user-attachments/assets/2305ac3d-64da-40e1-8e15-4e79479b1e5d)
 * ![image](https://github.com/user-attachments/assets/80519f4b-aa02-4a5b-a522-d120c8cde177)
-* sdfsdf
-* sdfsdfs
+* how to update the value from the text field and it is also called "two way binding"
+* ![image](https://github.com/user-attachments/assets/27258580-7b2c-45af-bd8d-1e1bc8929519)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
