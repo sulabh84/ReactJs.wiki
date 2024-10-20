@@ -82,11 +82,11 @@
 * Lets add the logs when user is clicking on the button
 * ![image](https://github.com/user-attachments/assets/6d2db9a6-937f-418e-b164-8ad0390146d5)
 * ![image](https://github.com/user-attachments/assets/5b33500d-77f3-4b81-8019-2b8aa66d0782)
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
+* doing the above is not good because same data is saved in Gameboard component
+### Prefer computed values & avoid unnecessary state management
+* ![image](https://github.com/user-attachments/assets/8a8ffbf7-5544-40c5-9dd9-3726840e84a2)
+* ![image](https://github.com/user-attachments/assets/234e47f8-0950-47e5-8dbf-cfc98dddf24e)
+* ![image](https://github.com/user-attachments/assets/c4bce9e3-7afc-4da5-adeb-734fa2d6971d)
 * sdfsdfs
 * sdfsdfs
 * sdfsdf
