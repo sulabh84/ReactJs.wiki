@@ -64,13 +64,13 @@
 * ![image](https://github.com/user-attachments/assets/f1242fcd-a444-431a-9c61-c25064f332e1)
 * ![image](https://github.com/user-attachments/assets/09e75a42-0630-43e6-bed9-7af4aad24a69)
 * ![image](https://github.com/user-attachments/assets/62bd1f8f-2805-47ba-a443-d98df5803d5a)
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdf
-* sdfsdfs
+### Best Practice: updating object state immutably
+* ![image](https://github.com/user-attachments/assets/45911a55-2bf9-4856-a6b6-3eb81214b6fb)
+* In below value of the Array will be updated even before the function call so we need to make copy and then update
+* ![image](https://github.com/user-attachments/assets/e78c289e-4f1d-44cc-802e-fdfcf675312e)
+* Below is the solution to update the state in immutable way
+* ![image](https://github.com/user-attachments/assets/e837af75-cb5d-40be-912a-0787bc08a23d)
+* ![image](https://github.com/user-attachments/assets/e2221399-90cb-43cf-a42d-f74dfe52c752)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
