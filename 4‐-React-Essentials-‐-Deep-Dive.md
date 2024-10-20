@@ -79,9 +79,9 @@
 * ![image](https://github.com/user-attachments/assets/0976f106-59c5-4549-abf2-ead340fc6ff4)
 * ![image](https://github.com/user-attachments/assets/ad7c38b4-30f7-4442-addc-adc2adce0081)
 ### Avoid intersecting states
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
+* Lets add the logs when user is clicking on the button
+* ![image](https://github.com/user-attachments/assets/6d2db9a6-937f-418e-b164-8ad0390146d5)
+* ![image](https://github.com/user-attachments/assets/5b33500d-77f3-4b81-8019-2b8aa66d0782)
 * sdfsdfs
 * sdfsdfs
 * sdfsdf
