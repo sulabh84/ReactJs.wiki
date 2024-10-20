@@ -5,8 +5,8 @@
 ### Vanilla CSS Styles are not scoped to Components
 * here we feel that header.css is only applied to header.jsx only because it import it but it is not and other component will also impacted even if they dont import that css file
 * ![image](https://github.com/user-attachments/assets/58d1affc-5c2c-43b4-b190-2d08afee13bf)
-* sdfsdf
-* sdfsdf
+### Styling React Apps with Inline Styles
+* ![image](https://github.com/user-attachments/assets/072e7461-5bd3-40e2-899b-91f3d3c52660)
 * sdfsdf
 * sdfsdf
 * sdfsdf
