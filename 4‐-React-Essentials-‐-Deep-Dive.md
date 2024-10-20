@@ -73,7 +73,7 @@
 * ![image](https://github.com/user-attachments/assets/e2221399-90cb-43cf-a42d-f74dfe52c752)
 ### Lifting the state up
 * ![image](https://github.com/user-attachments/assets/1ba19e67-8a30-4b23-84cb-d2e57ce043c9)
-* sdfsdfs
+* ![image](https://github.com/user-attachments/assets/54c97670-e652-4552-9e54-ecedeece5500)
 * sdfsdf
 * sdfsdfs
 * sdfsdfs
