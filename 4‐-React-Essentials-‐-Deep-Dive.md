@@ -74,11 +74,11 @@
 ### Lifting the state up
 * ![image](https://github.com/user-attachments/assets/1ba19e67-8a30-4b23-84cb-d2e57ce043c9)
 * ![image](https://github.com/user-attachments/assets/54c97670-e652-4552-9e54-ecedeece5500)
-* sdfsdf
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
+* ![image](https://github.com/user-attachments/assets/5880b5ce-95cf-4e77-9caf-417171e2905b)
+* ![image](https://github.com/user-attachments/assets/37f88484-1c06-4429-aca0-cdfec1b3ad42)
+* ![image](https://github.com/user-attachments/assets/0976f106-59c5-4549-abf2-ead340fc6ff4)
+* ![image](https://github.com/user-attachments/assets/ad7c38b4-30f7-4442-addc-adc2adce0081)
+### Avoid intersecting states
 * sdfsdf
 * sdfsdfs
 * sdfsdfs
