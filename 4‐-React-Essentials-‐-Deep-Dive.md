@@ -71,8 +71,8 @@
 * Below is the solution to update the state in immutable way
 * ![image](https://github.com/user-attachments/assets/e837af75-cb5d-40be-912a-0787bc08a23d)
 * ![image](https://github.com/user-attachments/assets/e2221399-90cb-43cf-a42d-f74dfe52c752)
-* sdfsdfs
-* sdfsdfs
+### Lifting the state up
+* ![image](https://github.com/user-attachments/assets/1ba19e67-8a30-4b23-84cb-d2e57ce043c9)
 * sdfsdfs
 * sdfsdf
 * sdfsdfs
