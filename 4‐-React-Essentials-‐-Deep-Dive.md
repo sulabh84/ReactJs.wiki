@@ -60,8 +60,9 @@
 * ![image](https://github.com/user-attachments/assets/80519f4b-aa02-4a5b-a522-d120c8cde177)
 * how to update the value from the text field and it is also called "two way binding"
 * ![image](https://github.com/user-attachments/assets/27258580-7b2c-45af-bd8d-1e1bc8929519)
-* sdfsdfs
-* sdfsdfs
+* Create a Gameboard
+* ![image](https://github.com/user-attachments/assets/f1242fcd-a444-431a-9c61-c25064f332e1)
+* ![image](https://github.com/user-attachments/assets/09e75a42-0630-43e6-bed9-7af4aad24a69)
 * sdfsdfs
 * sdfsdf
 * sdfsdfs
