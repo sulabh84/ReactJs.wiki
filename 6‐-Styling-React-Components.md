@@ -59,10 +59,10 @@
 * ![image](https://github.com/user-attachments/assets/ecbe9566-666b-426a-b05c-ef43ff1b48e7)
 * ![image](https://github.com/user-attachments/assets/db2a08d6-7ea8-4964-9362-66494cde7df4)
 ### introducing Tailwind CSS for React App Styling
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
+* it is tiny utility classes which needs to be added to the component
+* ![image](https://github.com/user-attachments/assets/87df3d6d-0c72-4603-ad23-11a31b70988a)
+* to install it, we need to go to the Tailwind website and install section, search for vite installation
+* ![image](https://github.com/user-attachments/assets/f81dd648-ea9d-42ae-aed7-8216bda317d3)
 * sdfsdf
 * sdfsdf
 * sdfsdf
