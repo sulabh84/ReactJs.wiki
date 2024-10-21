@@ -58,7 +58,7 @@
 * ![image](https://github.com/user-attachments/assets/14c73d59-25ac-4ea7-bfa6-d9eb8b746e58)
 * ![image](https://github.com/user-attachments/assets/ecbe9566-666b-426a-b05c-ef43ff1b48e7)
 * ![image](https://github.com/user-attachments/assets/db2a08d6-7ea8-4964-9362-66494cde7df4)
-* sdfsdf
+### introducing Tailwind CSS for React App Styling
 * sdfsdf
 * sdfsdf
 * sdfsdf
