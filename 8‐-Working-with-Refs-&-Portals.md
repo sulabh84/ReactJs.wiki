@@ -6,8 +6,8 @@
 ### Introducing Refs: Connecting & Accessing HTML Elements via Refs
 * ![image](https://github.com/user-attachments/assets/4436ec5a-330c-4dd4-8664-68b53d9a61b2)
 * ![image](https://github.com/user-attachments/assets/8f33b643-f112-4c91-bbc3-acad04d22dc4)
-* sdfsdfs
-* sdfsdfs
+* exercise 
+* ![image](https://github.com/user-attachments/assets/623eb461-e8dd-4e26-86f3-4c1ebdbcdb41)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
