@@ -23,20 +23,20 @@
 * build process will create a object which we need import differently in components
 * ![image](https://github.com/user-attachments/assets/72e122a0-6df7-4eac-aa65-e2e1796b674f)
 * here build process will generate the css classes with random name which is available only for that component which disallow other component to use it
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
+* ![image](https://github.com/user-attachments/assets/c46859bd-02c1-47b2-9af1-cfc19f23bf89)
+### Introducing "Styled Components" (Third-party package)
+* these are special components, which we need install separately 
+* ![image](https://github.com/user-attachments/assets/2f7d0a38-c076-4b09-963f-5fef094263fa)
+* restart the app 'npm run dev' command
+* now to use it we need to import the component
+* ![image](https://github.com/user-attachments/assets/9e9d2679-3544-4dcd-8bbc-b6cee776d900)
+* this component has lots of properties which mapped to html elements
+* ![image](https://github.com/user-attachments/assets/7c00b0c0-8b28-4590-9cb0-35babd3c0363)
+* it uses an approach called tagged templates, which is a java script feature
+* ![image](https://github.com/user-attachments/assets/f21733bc-d375-462e-b223-aeeec75c0056)
+* ![image](https://github.com/user-attachments/assets/bf8e96e0-4dc4-458a-a504-88093f5f44b6)
+* replace div with this new component
+* ![image](https://github.com/user-attachments/assets/57c0572e-f802-4701-9cbd-5e8804d6c3b9)
 * sdfsdf
 * sdfsdf
 * sdfsdf
