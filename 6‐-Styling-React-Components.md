@@ -12,10 +12,10 @@
 * ![image](https://github.com/user-attachments/assets/9f385da7-c455-4727-8204-3fc8f834a58e)
 ### dynamic and conditional conditional styling with CSS files and CSS classes
 * ![image](https://github.com/user-attachments/assets/e6864186-0d8d-4b5b-ac80-34722a052c51)
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
+* below example where you want one class as default but another class as conditional
+* ![image](https://github.com/user-attachments/assets/16f6b70e-91dc-4329-bc36-b3db6e0d0852)
+* solution
+* ![image](https://github.com/user-attachments/assets/ae1f7818-ee8b-4d38-a192-5e60c86340df)
 * sdfsdf
 * sdfsdf
 * sdfsdf
