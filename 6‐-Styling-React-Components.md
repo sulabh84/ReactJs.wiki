@@ -54,10 +54,10 @@
 * all subclasses can be written inside the styled component with '&' keyword
 * ![image](https://github.com/user-attachments/assets/c61b9fec-198e-44a8-b499-ec25ebf06189)
 * ![image](https://github.com/user-attachments/assets/23bb532b-4828-40b6-9a8a-52c06ae24b4f)
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
+* ![image](https://github.com/user-attachments/assets/09c55be7-6aea-4b84-9002-62e61973d690)
+* ![image](https://github.com/user-attachments/assets/14c73d59-25ac-4ea7-bfa6-d9eb8b746e58)
+* ![image](https://github.com/user-attachments/assets/ecbe9566-666b-426a-b05c-ef43ff1b48e7)
+* ![image](https://github.com/user-attachments/assets/db2a08d6-7ea8-4964-9362-66494cde7df4)
 * sdfsdf
 * sdfsdf
 * sdfsdf
