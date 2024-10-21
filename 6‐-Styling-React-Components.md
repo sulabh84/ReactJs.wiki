@@ -63,9 +63,9 @@
 * ![image](https://github.com/user-attachments/assets/87df3d6d-0c72-4603-ad23-11a31b70988a)
 * to install it, we need to go to the Tailwind website and install section, search for vite installation
 * ![image](https://github.com/user-attachments/assets/f81dd648-ea9d-42ae-aed7-8216bda317d3)
-* sdfsdf
-* sdfsdf
-* sdfsdf
+* we can also install tailwind plugin to visual studio code, it will give tailwind className suggestions
+* ![image](https://github.com/user-attachments/assets/f9a42762-99d5-4088-a361-b2f6fac1d952)
+* read documentation for more information about classes
 * sdfsdf
 * sdfsdf
 * sdfsdf
