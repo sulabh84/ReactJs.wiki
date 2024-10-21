@@ -24,8 +24,8 @@
 * UseImperativeHandle hook should be use along with ForwardRef and mostly it should be avoided until required
 * ![image](https://github.com/user-attachments/assets/2da0758f-db28-4268-9256-45894b5d7cb2)
 * ![image](https://github.com/user-attachments/assets/220e4099-9bb5-4d94-a28b-be8a1fdbf4cb)
-* sdfsdfs
-* sdfsdfs
+* show time remaining in the app, nothing special apart from "setInterval" function
+* ![image](https://github.com/user-attachments/assets/6d131991-6055-4ce3-a8aa-5a509f2f1172)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
