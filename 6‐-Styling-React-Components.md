@@ -37,19 +37,19 @@
 * ![image](https://github.com/user-attachments/assets/bf8e96e0-4dc4-458a-a504-88093f5f44b6)
 * replace div with this new component
 * ![image](https://github.com/user-attachments/assets/57c0572e-f802-4701-9cbd-5e8804d6c3b9)
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
+### Creating Flexible component with Styled components
+* these component not only use the custom properties but also pass these properties to underlying html element
+* Below is the example where it will not only add custom css but also add className as well
+* ![image](https://github.com/user-attachments/assets/1939eb6f-d2e6-45ab-af2e-cc60151775c1)
+* ![image](https://github.com/user-attachments/assets/c5b545f0-74af-4dc7-bd8b-54d80a6ee199)
+### dynamic and conditional styling with Styled components
+* we can set value dynamically in styled components
+* ![image](https://github.com/user-attachments/assets/3884144d-2ce7-4faa-be55-015d3ceb0945)
+* ![image](https://github.com/user-attachments/assets/b23737d5-c477-4847-93e4-fc1273eabfb1)
+* ![image](https://github.com/user-attachments/assets/c607d32b-8871-4f29-a757-f572bc77e50e)
+* we can use '$' sign before our property name so that it will not have inverse effect when custom property is passed to html element
+* ![image](https://github.com/user-attachments/assets/6e96e7fc-94a7-452d-8d3d-41614786a2de)
+* ![image](https://github.com/user-attachments/assets/9677cb88-8414-4b08-9c15-28a4c9cdb715)
 * sdfsdf
 * sdfsdf
 * sdfsdf
