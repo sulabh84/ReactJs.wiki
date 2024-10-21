@@ -50,9 +50,9 @@
 * we can use '$' sign before our property name so that it will not have inverse effect when custom property is passed to html element
 * ![image](https://github.com/user-attachments/assets/6e96e7fc-94a7-452d-8d3d-41614786a2de)
 * ![image](https://github.com/user-attachments/assets/9677cb88-8414-4b08-9c15-28a4c9cdb715)
-* sdfsdf
-* sdfsdf
-* sdfsdf
+### styles components: Pseudo Selectors like hover, Nested Rules & Media Queries
+* all subclasses can be written inside the styled component with '&' keyword
+* ![image](https://github.com/user-attachments/assets/c61b9fec-198e-44a8-b499-ec25ebf06189)
 * sdfsdf
 * sdfsdf
 * sdfsdf
