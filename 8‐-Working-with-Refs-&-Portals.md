@@ -8,9 +8,9 @@
 * ![image](https://github.com/user-attachments/assets/8f33b643-f112-4c91-bbc3-acad04d22dc4)
 * exercise 
 * ![image](https://github.com/user-attachments/assets/623eb461-e8dd-4e26-86f3-4c1ebdbcdb41)
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
+### Refs Vs State Values
+* whenever the Ref changes component function is not reevaluated whereas whenever State changes the component function is reexecuted
+* ![image](https://github.com/user-attachments/assets/4c4c595b-47ab-4146-aa6d-e3ed2edc077b)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
