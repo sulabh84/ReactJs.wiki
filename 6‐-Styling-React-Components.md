@@ -53,7 +53,7 @@
 ### styles components: Pseudo Selectors like hover, Nested Rules & Media Queries
 * all subclasses can be written inside the styled component with '&' keyword
 * ![image](https://github.com/user-attachments/assets/c61b9fec-198e-44a8-b499-ec25ebf06189)
-* sdfsdf
+* ![image](https://github.com/user-attachments/assets/23bb532b-4828-40b6-9a8a-52c06ae24b4f)
 * sdfsdf
 * sdfsdf
 * sdfsdf
