@@ -13,11 +13,12 @@
 * ![image](https://github.com/user-attachments/assets/4c4c595b-47ab-4146-aa6d-e3ed2edc077b)
 * We can use Refs for timer variable which is shared by multiple methods, we can use Ref in case we dont want a value to be reset on component reevaluation
 * ![image](https://github.com/user-attachments/assets/59b6fbc4-49b4-42e2-b61b-64c441ee39a1)
-* show a dialog using Refs
-* ![image](https://github.com/user-attachments/assets/9ee6b4a6-2e1d-43bf-bdde-0a1d285d084d)
-* ![image](https://github.com/user-attachments/assets/7ce09e97-afd0-40fe-b9a6-f00849082d31)
-* sdfsdfs
-* sdfsdfs
+### Forward Refs to custom components
+* we can not pass Ref directly from one component to other component, browser will throw error, so we need to use forwardRefs
+* forwardRef will pass "ref" parameter as second parameter to the wrapped function
+* ![image](https://github.com/user-attachments/assets/d784adbb-e942-40cf-979f-34c2e177e069)
+* ![image](https://github.com/user-attachments/assets/d536e0f2-82fe-4ce6-bd18-bfd0f7dbb862)
+* ![image](https://github.com/user-attachments/assets/f68668b5-bdf1-4149-a2db-73bfac0ef4d3)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
