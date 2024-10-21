@@ -16,13 +16,13 @@
 * ![image](https://github.com/user-attachments/assets/16f6b70e-91dc-4329-bc36-b3db6e0d0852)
 * solution
 * ![image](https://github.com/user-attachments/assets/ae1f7818-ee8b-4d38-a192-5e60c86340df)
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
-* sdfsdf
+### scoping CSS Rules with CSS Modules
+* ![image](https://github.com/user-attachments/assets/c53caa3c-af3d-490e-b013-293ccacacde0)
+* for that we need to use fileName.module.css 
+* ![image](https://github.com/user-attachments/assets/9f9125f7-30e6-485b-930f-2e59a22906cb)
+* build process will create a object which we need import differently in components
+* ![image](https://github.com/user-attachments/assets/72e122a0-6df7-4eac-aa65-e2e1796b674f)
+* here build process will generate the css classes with random name which is available only for that component which disallow other component to use it
 * sdfsdf
 * sdfsdf
 * sdfsdf
