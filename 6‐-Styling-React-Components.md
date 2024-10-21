@@ -66,7 +66,7 @@
 * we can also install tailwind plugin to visual studio code, it will give tailwind className suggestions
 * ![image](https://github.com/user-attachments/assets/f9a42762-99d5-4088-a361-b2f6fac1d952)
 * read documentation for more information about classes
-* sdfsdf
+* ![image](https://github.com/user-attachments/assets/f7e5218c-df30-4e91-9707-fcea927db9af)
 * sdfsdf
 * sdfsdf
 * sdfsdf
