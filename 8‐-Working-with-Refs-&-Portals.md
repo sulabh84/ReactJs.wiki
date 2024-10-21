@@ -19,11 +19,11 @@
 * ![image](https://github.com/user-attachments/assets/d784adbb-e942-40cf-979f-34c2e177e069)
 * ![image](https://github.com/user-attachments/assets/d536e0f2-82fe-4ce6-bd18-bfd0f7dbb862)
 * ![image](https://github.com/user-attachments/assets/f68668b5-bdf1-4149-a2db-73bfac0ef4d3)
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
+### Exposing Component Api via useImperativeHandle Hook
+* with forwardRef we dont know which type of method we need to call on Ref until we go check the code, and it can break easily if another developer change the tag to something else on which we used Ref
+* UseImperativeHandle hook should be use along with ForwardRef and mostly it should be avoided until required
+* ![image](https://github.com/user-attachments/assets/2da0758f-db28-4268-9256-45894b5d7cb2)
+* ![image](https://github.com/user-attachments/assets/220e4099-9bb5-4d94-a28b-be8a1fdbf4cb)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
