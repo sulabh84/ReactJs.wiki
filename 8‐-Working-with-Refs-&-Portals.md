@@ -11,8 +11,8 @@
 ### Refs Vs State Values
 * whenever the Ref changes component function is not reevaluated whereas whenever State changes the component function is reexecuted
 * ![image](https://github.com/user-attachments/assets/4c4c595b-47ab-4146-aa6d-e3ed2edc077b)
-* sdfsdfs
-* sdfsdfs
+* We can use Refs for timer variable which is shared by multiple methods, we can use Ref in case we dont want a value to be reset on component reevaluation
+* ![image](https://github.com/user-attachments/assets/59b6fbc4-49b4-42e2-b61b-64c441ee39a1)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
