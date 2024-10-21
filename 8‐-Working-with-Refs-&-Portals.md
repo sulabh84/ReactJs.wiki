@@ -26,14 +26,14 @@
 * ![image](https://github.com/user-attachments/assets/220e4099-9bb5-4d94-a28b-be8a1fdbf4cb)
 * show time remaining in the app, nothing special apart from "setInterval" function
 * ![image](https://github.com/user-attachments/assets/6d131991-6055-4ce3-a8aa-5a509f2f1172)
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
-* sdfsdfs
+### Introducing & Understanding Portals
+* we can move some element in the html dom via Portals like dialog is coming on the place where it was triggered but it is good to move it upper layer so that some styling issue will not be there and code is more readable
+* ![image](https://github.com/user-attachments/assets/25b22d1b-ee9b-4dbe-8888-b686fa2b5270)
+* now lets change the below code with Portals, to teleport the below code somewhere else in the DOM
+* ![image](https://github.com/user-attachments/assets/7ce78f70-5097-4d45-acaf-5097f94be3e3)
+* we want to teleport the dialog to the div with id model
+* ![image](https://github.com/user-attachments/assets/db8abda7-9159-4415-95ae-3fceed84003b)
+* ![image](https://github.com/user-attachments/assets/8ae5a52b-b451-4b8a-b6ed-10f3c11e76a6)
 * sdfsdfs
 * sdfsdfs
 * sdfsdfs
