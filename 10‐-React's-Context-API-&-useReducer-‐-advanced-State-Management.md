@@ -40,9 +40,9 @@
 * to use it we need to override a function what will have context as a parameter and it will return the html code
 * Note: this is not the standard approach to be use since this is very lengthy
 * ![image](https://github.com/user-attachments/assets/70f1298f-43ac-45d2-9781-d33b6ea1e2f1)
-* asfsd
-* asfsd
-* asfsd
+### What happen when Context value changes?
+* if we use value from Context and if value change then the component will re-executed 
+* if any useState hook changes inside the Context then Context is also reevaluated 
 * asfsd
 * asfsd
 * asfsd
