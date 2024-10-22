@@ -3,15 +3,15 @@
 * ![image](https://github.com/user-attachments/assets/294009f4-6db8-4551-8ef4-6f2a74bcf3fc)
 ### Introducing the Context API
 * ![image](https://github.com/user-attachments/assets/a05f9047-db9c-420b-8b68-92676aac5f5c)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Creating and providing the Context
+* create new file shopping-cart-context.jsx
+* ![image](https://github.com/user-attachments/assets/abee9652-3023-4aa4-9793-f71423505be6)
+* creating ta "context" with default object value
+* ![image](https://github.com/user-attachments/assets/a5100298-1382-4033-b775-cc7d9616c653)
+* import the Context to App component
+* ![image](https://github.com/user-attachments/assets/6d044aac-1d66-45da-8892-df681d8af76d)
+* wrap all the component logic with "CartContext.Provider" component, provider is provided by React
+* ![image](https://github.com/user-attachments/assets/e34fced3-6406-4cf6-aa1b-be5532ce7a79)
 * asfsd
 * asfsd
 * asfsd
