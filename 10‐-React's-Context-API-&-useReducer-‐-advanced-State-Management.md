@@ -35,10 +35,10 @@
 * ![image](https://github.com/user-attachments/assets/cfe6523e-f194-414b-a886-7eedce6da452)
 * also update the handler function to default context value so that we can get suggestion in IDE when we use "." on context object 
 * ![image](https://github.com/user-attachments/assets/847416b9-8b79-4935-a80a-b4eff98a0231)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### A different way of consuming Context 
+* Context component provide another child component called "consumer" which can be used to read the value from the context
+* to use it we need to override a function what will have context as a parameter and it will return the html code
+* ![image](https://github.com/user-attachments/assets/70f1298f-43ac-45d2-9781-d33b6ea1e2f1)
 * asfsd
 * asfsd
 * asfsd
