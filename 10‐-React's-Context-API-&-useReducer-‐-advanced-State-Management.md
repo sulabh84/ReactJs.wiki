@@ -43,13 +43,13 @@
 ### What happen when Context value changes?
 * if we use value from Context and if value change then the component will re-executed 
 * if any useState hook changes inside the Context then Context is also reevaluated 
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Outsourcing Context & State into a Separate Provider Component
+* App component not need to handle all Context related data because App will be bulky 
+* we can write another component with Context file, which can provide all methods to read or update context
+* ![image](https://github.com/user-attachments/assets/4f5e62d6-985f-4e5f-a5ee-b3c4df2a6d8f)
+* ![image](https://github.com/user-attachments/assets/e29d91ed-5fa9-45d6-923c-8f36c100ed6d)
+* now we can use this component
+* ![image](https://github.com/user-attachments/assets/28ec9099-bf88-4acb-b322-ca02124e2533)
 * asfsd
 * asfsd
 * asfsd
