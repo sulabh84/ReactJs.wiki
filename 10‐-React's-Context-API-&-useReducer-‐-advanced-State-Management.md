@@ -12,17 +12,18 @@
 * ![image](https://github.com/user-attachments/assets/6d044aac-1d66-45da-8892-df681d8af76d)
 * wrap all the component logic with "CartContext.Provider" component, provider is provided by React
 * ![image](https://github.com/user-attachments/assets/e34fced3-6406-4cf6-aa1b-be5532ce7a79)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Consuming the Context
+* we are going to replace "item" to context item
+* ![image](https://github.com/user-attachments/assets/1200afdf-19ed-42cf-97e1-6eeae8ad4c19)
+* first import the "CartContext" component
+* second import "useContext" hook, it allows to use context value inside a component
+* ![image](https://github.com/user-attachments/assets/4e66abc7-d93d-4995-be98-48621ebd78e2)
+* before use, we need to make the connection with context and useContext
+* ![image](https://github.com/user-attachments/assets/ce9fb7db-6ec2-4285-b601-07057112f8e9)
+* now we can use it
+* ![image](https://github.com/user-attachments/assets/137bc8b8-16e2-4e76-a893-07a48ccaec7e)
+* above will not work, because we need to provide default value while using context tag
+* ![image](https://github.com/user-attachments/assets/15510e67-4c17-455a-8e98-2cba29348694)
 * asfsd
 * asfsd
 * asfsd
