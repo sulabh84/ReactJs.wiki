@@ -24,17 +24,17 @@
 * ![image](https://github.com/user-attachments/assets/137bc8b8-16e2-4e76-a893-07a48ccaec7e)
 * above will not work, because we need to provide default value while using context tag
 * ![image](https://github.com/user-attachments/assets/15510e67-4c17-455a-8e98-2cba29348694)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Linking the Context to State
+* below we are using item as an array in useState 
+* ![image](https://github.com/user-attachments/assets/8a7f5344-a447-4d10-bd4e-97c1e326d7c3)
+* we can use this state in context value, change below 
+* ![image](https://github.com/user-attachments/assets/a1dd5332-3f92-4522-96c7-8e3e9c61d747)
+* change to
+* ![image](https://github.com/user-attachments/assets/6e2cb29e-6e26-497c-a0d3-bc041931e4d9)
+* but we need to use the state inside the context for not only read the value but also update the state value, so to do that we need to create an object with state item and handler function that will update the item
+* ![image](https://github.com/user-attachments/assets/cfe6523e-f194-414b-a886-7eedce6da452)
+* also update the handler function to default context value so that we can get suggestion in IDE when we use "." on context object 
+* ![image](https://github.com/user-attachments/assets/847416b9-8b79-4935-a80a-b4eff98a0231)
 * asfsd
 * asfsd
 * asfsd
