@@ -16,7 +16,8 @@
 * ![image](https://github.com/user-attachments/assets/65076fc4-0d4c-4cc0-b59e-4539157977e7)
 * Note: useEffect function can run again if any of the dependency change but in above example, we passed empty array, so dependency to run the useEffect method to run again
 * If we dont have dependency array then on every component re-execution, useEffect function will run, so again infinite loop
-* asfsd
+### Not all side effect need useEffect
+* It is not a good practice to use useEffect heavily because it will run every time the component is executed
 * asfsd
 * asfsd
 * asfsd
