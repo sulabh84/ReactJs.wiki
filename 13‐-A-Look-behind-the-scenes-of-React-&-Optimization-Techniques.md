@@ -20,9 +20,9 @@
 * ![image](https://github.com/user-attachments/assets/9ee40fd7-06d3-4778-9a3f-c866b5072857)
 * ![image](https://github.com/user-attachments/assets/531ab82c-288f-47d9-95b9-27da25207bfa)
 * ![image](https://github.com/user-attachments/assets/b105883e-4b44-443d-8aa9-5a9d12502fa3)
-* asfsd
-* asfsd
-* asfsd
+### Optimizing React with MillionJS
+* ![image](https://github.com/user-attachments/assets/5ca0ddb9-dcf7-4295-972e-21c5c7279e2d)
+* it can increase the React performance by 70% and its free to use
 * asfsd
 * asfsd
 * asfsd
