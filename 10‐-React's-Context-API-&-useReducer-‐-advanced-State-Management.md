@@ -50,16 +50,16 @@
 * ![image](https://github.com/user-attachments/assets/e29d91ed-5fa9-45d6-923c-8f36c100ed6d)
 * now we can use this component
 * ![image](https://github.com/user-attachments/assets/28ec9099-bf88-4acb-b322-ca02124e2533)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Introduction to useReducer Hook
+* another State management technique in React like useState
+* ![image](https://github.com/user-attachments/assets/c66f04b5-95df-49ff-b79a-d4e14b9f02e7)
+* ![image](https://github.com/user-attachments/assets/997ff5f1-f229-49bb-932d-5a90be87937c)
+* useReducer will give exactly two elements like useState, first is state and second is dispatch function which is used to dispatch actions which will then be used by useReducer hook.
+* ![image](https://github.com/user-attachments/assets/f4659280-3faf-4eda-832f-931a1da3d755)
+* ![image](https://github.com/user-attachments/assets/9bb96d2b-ec36-4228-82b3-c5561053f98b)
+* Now we need a reducer function
+* ![image](https://github.com/user-attachments/assets/318c4b49-204c-4348-b66b-bac1f597427a)
+* ![image](https://github.com/user-attachments/assets/f1ac8cf5-3a7d-401e-b99b-f4d90a27b1d9)
 * asfsd
 * asfsd
 * asfsd
