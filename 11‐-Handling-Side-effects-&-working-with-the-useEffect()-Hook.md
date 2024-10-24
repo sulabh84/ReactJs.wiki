@@ -28,12 +28,13 @@
 * ![image](https://github.com/user-attachments/assets/33bbcdd5-d20d-450c-875c-a5061e382756)
 * add open to the dependency to resolve the issue
 * ![image](https://github.com/user-attachments/assets/504fcbf8-95e2-4ec5-affa-7a6d92e2d12f)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### The useCallback Hook
+* Problem: function can not be used as dependency of the useEffect function, it will create infinite loop because every time component is reevaluated, inner function will be created again and functions are objects in java script. In below code, there will be infinite loop because of onConfirm function which is passed as parameter to a function
+* ![image](https://github.com/user-attachments/assets/b2d4646d-c516-4be1-89b9-713e8a6e16c4)
+* Solution: useCallback hook
+* ![image](https://github.com/user-attachments/assets/2f2ab325-0ad2-499b-90a0-ec64baafc478)
+* So here "handleRemovePlace" will not be recreated again once the component reevaluated but it will stored in-memory and reused again on component reevaluation
+* ![image](https://github.com/user-attachments/assets/2ce5f7ff-aefd-484c-90a7-74a1a34b8121)
 * asfsd
 * asfsd
 * asfsd
