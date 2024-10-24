@@ -61,12 +61,11 @@
 * ![image](https://github.com/user-attachments/assets/177fcaa0-dad7-47a6-aa6f-dab188eff7c4)
 * Now use the shoppingCartState, just like useState variable
 * ![image](https://github.com/user-attachments/assets/e31fea1b-24e5-44f7-be7b-adc04bb0ec55)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Dispatching Actions & Editing state with useReducer
+* ![image](https://github.com/user-attachments/assets/0eff9616-ddb1-42b8-b63c-d0602fe3564a)
+* ![image](https://github.com/user-attachments/assets/1c8df226-cd27-40b3-975a-efd39d9b2ab7)
+* ![image](https://github.com/user-attachments/assets/7dacbd1f-5695-4fdf-a1f0-15034a8e8865)
+* ![image](https://github.com/user-attachments/assets/b9e8ae0d-54e2-4e96-bc39-6f8ee706cfcc)* asfsd
 * asfsd
 * asfsd
 * asfsd
