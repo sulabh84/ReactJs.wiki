@@ -57,11 +57,10 @@
 * useReducer will give exactly two elements like useState, first is state and second is dispatch function which is used to dispatch actions which will then be used by useReducer hook.
 * ![image](https://github.com/user-attachments/assets/f4659280-3faf-4eda-832f-931a1da3d755)
 * ![image](https://github.com/user-attachments/assets/9bb96d2b-ec36-4228-82b3-c5561053f98b)
-* Now we need a reducer function
-* ![image](https://github.com/user-attachments/assets/318c4b49-204c-4348-b66b-bac1f597427a)
-* ![image](https://github.com/user-attachments/assets/f1ac8cf5-3a7d-401e-b99b-f4d90a27b1d9)
-* asfsd
-* asfsd
+* Now we need a reducer function, useReducer function need dispacher function and default value as parameter
+* ![image](https://github.com/user-attachments/assets/177fcaa0-dad7-47a6-aa6f-dab188eff7c4)
+* Now use the shoppingCartState, just like useState variable
+* ![image](https://github.com/user-attachments/assets/e31fea1b-24e5-44f7-be7b-adc04bb0ec55)
 * asfsd
 * asfsd
 * asfsd
