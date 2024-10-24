@@ -35,8 +35,8 @@
 * ![image](https://github.com/user-attachments/assets/2f2ab325-0ad2-499b-90a0-ec64baafc478)
 * So here "handleRemovePlace" will not be recreated again once the component reevaluated but it will stored in-memory and reused again on component reevaluation
 * ![image](https://github.com/user-attachments/assets/2ce5f7ff-aefd-484c-90a7-74a1a34b8121)
-* asfsd
-* asfsd
+* another use of useEffect hook
+* ![image](https://github.com/user-attachments/assets/d535dd91-ee02-40c9-beaa-7f2ac548001f)
 * asfsd
 * asfsd
 * asfsd
