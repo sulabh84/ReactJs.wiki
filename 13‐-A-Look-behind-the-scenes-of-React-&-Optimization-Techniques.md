@@ -11,11 +11,11 @@
 * ![image](https://github.com/user-attachments/assets/ad86a604-5cc5-47e2-abad-e4de4ceb5123)
 * ![image](https://github.com/user-attachments/assets/2988cfd0-da81-4ed8-9c4c-4a3544e0b590)
 * ![image](https://github.com/user-attachments/assets/b9925d34-d646-4845-afa2-ba4e2f9d30db)
-* asfsd
-* asfsdwe
-* asfsd
-* asfsd
-* asfsd
+### understanding useMemo hook
+* useMemo hook can be used to prevent high computation normal function to be executed again if parameter not change
+* ![image](https://github.com/user-attachments/assets/1780497b-df81-4aa1-9adc-fd841d9c0a00)
+* ![image](https://github.com/user-attachments/assets/301e6762-8b39-4298-a7b4-8fd1ba178131)
+* here isPrime function will be protected to be called again if parameter does not change
 * asfsd
 * asfsd
 * asfsd
