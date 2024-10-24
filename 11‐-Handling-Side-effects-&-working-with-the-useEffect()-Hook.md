@@ -22,12 +22,12 @@
 * Below function will store the data in browser storage
 * ![image](https://github.com/user-attachments/assets/9fad029c-5838-4952-806d-2432ea07b479)
 * This also has side effect but we dont need to use useEffect because it does not create infinite loop or do not need to be executed after the component execution
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Understanding Effect Dependencies
+* ![image](https://github.com/user-attachments/assets/4b62c29a-c409-4ae3-8fa4-2243594590cc)
+* In below example we need to provide dependency because we are using open prop which can change and that should trigger useEffect to re-run
+* ![image](https://github.com/user-attachments/assets/33bbcdd5-d20d-450c-875c-a5061e382756)
+* add open to the dependency to resolve the issue
+* ![image](https://github.com/user-attachments/assets/504fcbf8-95e2-4ec5-affa-7a6d92e2d12f)
 * asfsd
 * asfsd
 * asfsd
