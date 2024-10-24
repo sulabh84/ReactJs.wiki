@@ -16,10 +16,10 @@
 * ![image](https://github.com/user-attachments/assets/1780497b-df81-4aa1-9adc-fd841d9c0a00)
 * ![image](https://github.com/user-attachments/assets/301e6762-8b39-4298-a7b4-8fd1ba178131)
 * here isPrime function will be protected to be called again if parameter does not change
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### React uses a virtual DOM 
+* ![image](https://github.com/user-attachments/assets/9ee40fd7-06d3-4778-9a3f-c866b5072857)
+* ![image](https://github.com/user-attachments/assets/531ab82c-288f-47d9-95b9-27da25207bfa)
+* ![image](https://github.com/user-attachments/assets/b105883e-4b44-443d-8aa9-5a9d12502fa3)
 * asfsd
 * asfsd
 * asfsd
