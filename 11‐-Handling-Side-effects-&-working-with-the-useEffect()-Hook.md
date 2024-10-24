@@ -2,19 +2,20 @@
 * ![image](https://github.com/user-attachments/assets/24299458-cd9d-4514-b7f3-34444537c988)
 ### What is a "Side Effect"?
 * ![image](https://github.com/user-attachments/assets/3476e48b-d987-479e-87e5-ed330200690e)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* example: below code, the geo-coordinates will take time to load and page will load immediately which will have a side effect
+* ![image](https://github.com/user-attachments/assets/2836d53d-f690-492d-a89a-92514690ee23)
+* so we can use useState to update the page when data available
+* ![image](https://github.com/user-attachments/assets/fa52dcfc-58e2-46d7-b6af-6b77b4e05e29)
+* But it also has a flaw, if we get the geo location then we load the component again that will trigger to fetch the geo-location again so there an infinite loop
+* So, we need to use useEffect Hook to solve this problem
+### Using useEffect for Handling Side Effects
+* useEffect function will not return any value
+* first parameter: function with the code which has side effect
+* second parameter: array of dependencies
+* Note: useEffect function will only run after the execution of the entire component
+* ![image](https://github.com/user-attachments/assets/65076fc4-0d4c-4cc0-b59e-4539157977e7)
+* Note: useEffect function can run again if any of the dependency change but in above example, we passed empty array, so dependency to run the useEffect method to run again
+* If we dont have dependency array then on every component re-execution, useEffect function will run, so again infinite loop
 * asfsd
 * asfsd
 * asfsd
