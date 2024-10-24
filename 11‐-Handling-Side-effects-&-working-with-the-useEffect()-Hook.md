@@ -15,12 +15,13 @@
 * Note: useEffect function will only run after the execution of the entire component
 * ![image](https://github.com/user-attachments/assets/65076fc4-0d4c-4cc0-b59e-4539157977e7)
 * Note: useEffect function can run again if any of the dependency change but in above example, we passed empty array, so dependency to run the useEffect method to run again
+* useEffect can be used directly inside the Component function but not inside nested function or if conditions
 * If we dont have dependency array then on every component re-execution, useEffect function will run, so again infinite loop
 ### Not all side effect need useEffect
 * It is not a good practice to use useEffect heavily because it will run every time the component is executed
-* asfsd
-* asfsd
-* asfsd
+* Below function will store the data in browser storage
+* ![image](https://github.com/user-attachments/assets/9fad029c-5838-4952-806d-2432ea07b479)
+* This also has side effect but we dont need to use useEffect because it does not create infinite loop or do not need to be executed after the component execution
 * asfsd
 * asfsd
 * asfsd
