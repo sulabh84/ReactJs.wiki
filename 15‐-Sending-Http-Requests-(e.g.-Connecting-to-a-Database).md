@@ -8,9 +8,8 @@
 * ![image](https://github.com/user-attachments/assets/f29a1121-4d36-4c91-b23f-daef4d66fc8b)
 * ![image](https://github.com/user-attachments/assets/3a5bdb41-55dc-4a38-a52f-4963c06f9ea9)
 * ![image](https://github.com/user-attachments/assets/4759920d-ef0e-4a50-8bfb-e798cddff5fc)
-* asfsd
-* asfsd
-* asfsd
+### Preparing the App For Data Fetching
+* fetch() function is provided by the browser to call http request
 * asfsd
 * asfsd
 * asfsd
