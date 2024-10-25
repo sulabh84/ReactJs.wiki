@@ -37,9 +37,9 @@
 * ![image](https://github.com/user-attachments/assets/fd4a7395-bdc1-4164-8b2f-8a9a512233db)
 * ![image](https://github.com/user-attachments/assets/23781b3a-4bd5-49df-8d56-3fdee30171d3)
 ### Sending Data with POST requests
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/c6ee8550-8f6a-4228-bb9c-db397d1a0632)
+* ![image](https://github.com/user-attachments/assets/17c2d308-4785-4510-870b-e7c362682cec)
+* ![image](https://github.com/user-attachments/assets/275224de-eb00-40d0-837d-41765dcf0958)
 * asfsd
 * asfsd
 * asfsd
