@@ -19,12 +19,12 @@
 * take parameter initial value
 * ![image](https://github.com/user-attachments/assets/aebf0b3d-cea2-434e-ad75-417765090c7b)
 * ![image](https://github.com/user-attachments/assets/60d55201-a60a-436b-bfc5-75514169b677)
-* asfsd
-* asfsd* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Exposing Nested Functions from Custom Hook
+* we can expose the custom functions from custom hooks as well
+* ![image](https://github.com/user-attachments/assets/d0223732-d7a3-4122-a335-912e49f6d98a)
+* ![image](https://github.com/user-attachments/assets/2e7eee42-aa44-403a-a9a9-da8370565494)
+* use it as a return type of the object of the hook function
+* ![image](https://github.com/user-attachments/assets/16916c52-a5cd-43d9-9694-5e63590d4841)
 * asfsd
 * asfsd
 * asfsd
