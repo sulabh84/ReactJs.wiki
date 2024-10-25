@@ -16,8 +16,8 @@
 * Note: above will cause a infinite loop because every load of the component api will be called and update the state again which will trigger the reevaluation again
 * ![image](https://github.com/user-attachments/assets/d936924a-e6ef-44a9-8b9b-8b12c69b2cf5)
 * ![image](https://github.com/user-attachments/assets/32a9434a-1100-4bf8-bf37-74fc5aef30b4)
-* asfsd
-* asfsd
+* To access the image from the backend server
+* ![image](https://github.com/user-attachments/assets/570507e5-ff7d-4b00-9df7-065d08715eda)
 * asfsd
 * asfsd
 * asfsd
