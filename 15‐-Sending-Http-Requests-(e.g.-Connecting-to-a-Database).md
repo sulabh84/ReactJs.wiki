@@ -25,12 +25,13 @@
 * ![image](https://github.com/user-attachments/assets/101a254c-515c-4735-bfcc-9204c6d8d58d)
 * ![image](https://github.com/user-attachments/assets/e4d0aa59-ea01-4f5a-a87e-6260f5383078)
 * ![image](https://github.com/user-attachments/assets/b0acbdc7-ccb3-43e1-9ce8-9a0e8c23d099)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Handling HTTP errors
+* ![image](https://github.com/user-attachments/assets/a3292629-0b07-4699-b8a1-9ddb29a89e44)
+* ![image](https://github.com/user-attachments/assets/32334c54-ff1a-43c3-8dff-484a8ba95d46)
+* ![image](https://github.com/user-attachments/assets/fd3fed38-67a4-4fdc-a37f-a61c281714a9)
+* ![image](https://github.com/user-attachments/assets/7e1a6c17-c758-4e72-91ab-e16698c98b38)
+* we can have error message or default if no error
+* ![image](https://github.com/user-attachments/assets/3a0f7351-06b9-49e6-8cdb-b027bf059cc6)
 * asfsd
 * asfsd
 * asfsd
