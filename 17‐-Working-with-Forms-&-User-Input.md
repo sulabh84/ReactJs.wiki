@@ -40,7 +40,7 @@
 * Problem: if we use get method then we need to write lots of code for each element in the form
 * Solution: use Object.fromEntries(fd.entries()) method which will allow to access all element of the form, below will give an object with all key value pair
 * ![image](https://github.com/user-attachments/assets/81612f9e-9611-4e02-9627-f312209d0493)
-* asfsd
+* ![image](https://github.com/user-attachments/assets/68633be0-9c2e-43ff-9326-404e28d0aca8)
 * asfsd
 * asfsd
 * asfsd
