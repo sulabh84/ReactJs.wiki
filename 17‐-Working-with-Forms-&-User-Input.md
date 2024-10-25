@@ -41,10 +41,10 @@
 * Solution: use Object.fromEntries(fd.entries()) method which will allow to access all element of the form, below will give an object with all key value pair
 * ![image](https://github.com/user-attachments/assets/81612f9e-9611-4e02-9627-f312209d0493)
 * ![image](https://github.com/user-attachments/assets/68633be0-9c2e-43ff-9326-404e28d0aca8)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* Problem: we did not get the group of check boxes values
+* Solution: use fd.findAll(<checkbox-group-name>)
+* ![image](https://github.com/user-attachments/assets/88bd7a58-6484-4893-9e5a-2a59479b47d0)
+* ![image](https://github.com/user-attachments/assets/47f01c13-b7af-471b-9386-ae11e630ab3a)
 * asfsd
 * asfsd
 * asfsd
