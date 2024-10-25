@@ -34,7 +34,6 @@
 * asfsd
 * asfsd
 * asfsd
-* asfsd
 * asfsd* asfsd
 * asfsd
 * asfsd
