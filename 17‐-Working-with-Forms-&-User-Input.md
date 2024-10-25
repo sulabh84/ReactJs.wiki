@@ -17,17 +17,17 @@
 * ![image](https://github.com/user-attachments/assets/b6ce730b-05a0-4c5d-8c10-6231eb3e0a1e)
 * Note: event.preventDefault() will not use browser default behavior to submit the form, in production app we need to submit the form to some backend website
 * ![image](https://github.com/user-attachments/assets/e6e3a7bc-c10f-445d-a450-ce181781a2a1)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Managing and getting user input via state & generic handlers
+* ![image](https://github.com/user-attachments/assets/62670a9b-9359-4e67-823a-9dd9ed23243e)
+* ![image](https://github.com/user-attachments/assets/98d054b2-7b17-489b-9290-84138a3088dd)
+* ![image](https://github.com/user-attachments/assets/ee2f7de3-e001-40bc-b81e-1e7190ee54a1)
+* ![image](https://github.com/user-attachments/assets/76918361-2121-49a0-8f88-de0c62931ea4)
+* Problem: Above approach will require lots of useState for each field which is too much to handle
+* Solution 1: use Generic single useState for all the fields
+* ![image](https://github.com/user-attachments/assets/0b730606-b833-4d90-8d10-32109c5c5750)
+* ![image](https://github.com/user-attachments/assets/b3a2f2f9-a375-4ad4-b3fc-e0f4d5acaaec)
+* ![image](https://github.com/user-attachments/assets/38b0a07b-2573-4504-a873-12569339a9f9)
+* ![image](https://github.com/user-attachments/assets/a54fd6d8-d1a4-4847-bbce-df34354a2623)
 * asfsd
 * asfsd
 * asfsd
