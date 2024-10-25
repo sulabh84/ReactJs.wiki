@@ -21,10 +21,10 @@
 * Another way to write the below code, in more structured and readable 
 * ![image](https://github.com/user-attachments/assets/b9645e27-0840-4e22-a605-1572fcb2eed7)
 ### Handling loading state
-* asfsd
+* to slow down the network call we can change the network calls to 3G
 * ![image](https://github.com/user-attachments/assets/101a254c-515c-4735-bfcc-9204c6d8d58d)
 * ![image](https://github.com/user-attachments/assets/e4d0aa59-ea01-4f5a-a87e-6260f5383078)
-* sdfsd
+* ![image](https://github.com/user-attachments/assets/b0acbdc7-ccb3-43e1-9ce8-9a0e8c23d099)
 * asfsd
 * asfsd
 * asfsd
