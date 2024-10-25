@@ -12,11 +12,11 @@
 * ![image](https://github.com/user-attachments/assets/80de9762-3447-4e80-9bb5-0437aee3c529)
 * Solution 1: we can add type="button" because default type="submit", this will not submit the form but works as simple button
 * ![image](https://github.com/user-attachments/assets/65b75615-d585-4888-bfad-abff243d7cbb)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* Solution 2: remove onClick from button tag and add onSubmit on Form tag
+* ![image](https://github.com/user-attachments/assets/546204d6-b675-40b9-9c91-26599775cb53)
+* ![image](https://github.com/user-attachments/assets/b6ce730b-05a0-4c5d-8c10-6231eb3e0a1e)
+* Note: event.preventDefault() will not use browser default behavior to submit the form, in production app we need to submit the form to some backend website
+* ![image](https://github.com/user-attachments/assets/e6e3a7bc-c10f-445d-a450-ce181781a2a1)
 * asfsd
 * asfsd
 * asfsd
