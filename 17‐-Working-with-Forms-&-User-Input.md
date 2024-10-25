@@ -28,10 +28,10 @@
 * ![image](https://github.com/user-attachments/assets/b3a2f2f9-a375-4ad4-b3fc-e0f4d5acaaec)
 * ![image](https://github.com/user-attachments/assets/38b0a07b-2573-4504-a873-12569339a9f9)
 * ![image](https://github.com/user-attachments/assets/a54fd6d8-d1a4-4847-bbce-df34354a2623)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Getting User Input via Refs
+* ![image](https://github.com/user-attachments/assets/009947c7-60dc-4f38-a1ee-e4ac414d0933)
+* Problems: reset value is tough and we might end up using lots of Refs based on the fields on the form
+### Getting Values via FormData & Native Browser APIs
 * asfsd
 * asfsd
 * asfsd
