@@ -8,3 +8,5 @@
 #### setInterval
 * it runs the function every given time
 * ![image](https://github.com/user-attachments/assets/db8713fa-a53f-4cf3-845a-bb6b270fb4a9)
+#### fetch()
+* browser provide fetch() method to make http calls
