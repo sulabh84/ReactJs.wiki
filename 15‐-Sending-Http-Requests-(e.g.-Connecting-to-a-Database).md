@@ -40,8 +40,8 @@
 * ![image](https://github.com/user-attachments/assets/c6ee8550-8f6a-4228-bb9c-db397d1a0632)
 * ![image](https://github.com/user-attachments/assets/17c2d308-4785-4510-870b-e7c362682cec)
 * ![image](https://github.com/user-attachments/assets/275224de-eb00-40d0-837d-41765dcf0958)
-* asfsd
-* asfsd
+### Deleting data (via DELETE HTTP requests)
+* use same POST Http call
 * asfsd
 * asfsd
 * asfsd* asfsd
