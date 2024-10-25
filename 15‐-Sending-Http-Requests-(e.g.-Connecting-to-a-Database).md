@@ -10,12 +10,12 @@
 * ![image](https://github.com/user-attachments/assets/4759920d-ef0e-4a50-8bfb-e798cddff5fc)
 ### Preparing the App For Data Fetching
 * fetch() function is provided by the browser to call http request
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* it returns Promise object which can be used to fetch the response asynchronously 
+* ![image](https://github.com/user-attachments/assets/9e6361c0-829d-4adf-a73f-f7ff2b1ac33e)
+* ![image](https://github.com/user-attachments/assets/cbfea56a-ce8f-44e2-bbf3-c7eb3ff6741b)
+* Note: above will cause a infinite loop because every load of the component api will be called and update the state again which will trigger the reevaluation again
+* ![image](https://github.com/user-attachments/assets/d936924a-e6ef-44a9-8b9b-8b12c69b2cf5)
+* ![image](https://github.com/user-attachments/assets/32a9434a-1100-4bf8-bf37-74fc5aef30b4)
 * asfsd
 * asfsd
 * asfsd
