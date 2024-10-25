@@ -32,8 +32,9 @@
 * ![image](https://github.com/user-attachments/assets/7e1a6c17-c758-4e72-91ab-e16698c98b38)
 * we can have error message or default if no error
 * ![image](https://github.com/user-attachments/assets/3a0f7351-06b9-49e6-8cdb-b027bf059cc6)
-* asfsd
-* asfsd
+### Extracting code & improving code structure
+* move http call for places to a separate file
+* ![image](https://github.com/user-attachments/assets/fd4a7395-bdc1-4164-8b2f-8a9a512233db)
 * asfsd
 * asfsd
 * asfsd
