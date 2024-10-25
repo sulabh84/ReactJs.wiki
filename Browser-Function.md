@@ -10,3 +10,6 @@
 * ![image](https://github.com/user-attachments/assets/db8713fa-a53f-4cf3-845a-bb6b270fb4a9)
 #### fetch()
 * browser provide fetch() method to make http calls
+#### fetch current location of the user
+* ![image](https://github.com/user-attachments/assets/9857ddf3-e806-4f78-9bac-109bba8fcbaa)
+* sfsd
