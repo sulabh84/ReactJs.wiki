@@ -19,11 +19,12 @@
 * To access the image from the backend server
 * ![image](https://github.com/user-attachments/assets/570507e5-ff7d-4b00-9df7-065d08715eda)
 * Another way to write the below code, in more structured and readable 
-* ![image](https://github.com/user-attachments/assets/d98c77c8-dd6b-4993-82a9-40adeaf3c720)
+* ![image](https://github.com/user-attachments/assets/b9645e27-0840-4e22-a605-1572fcb2eed7)
+### Handling loading state
 * asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/101a254c-515c-4735-bfcc-9204c6d8d58d)
+* ![image](https://github.com/user-attachments/assets/e4d0aa59-ea01-4f5a-a87e-6260f5383078)
+* sdfsd
 * asfsd
 * asfsd
 * asfsd
