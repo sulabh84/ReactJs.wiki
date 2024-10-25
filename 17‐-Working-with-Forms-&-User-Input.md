@@ -32,14 +32,14 @@
 * ![image](https://github.com/user-attachments/assets/009947c7-60dc-4f38-a1ee-e4ac414d0933)
 * Problems: reset value is tough and we might end up using lots of Refs based on the fields on the form
 ### Getting Values via FormData & Native Browser APIs
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* FormData browser buildin function
+* ![image](https://github.com/user-attachments/assets/13d81d9e-50ef-4ae8-a954-f95a75668d53)
+* Note: to get the value from FormData, each element in the form should have name property defined
+* ![image](https://github.com/user-attachments/assets/df9e8d1c-3949-4960-9470-c5d09a2188de)
+* ![image](https://github.com/user-attachments/assets/60e5890d-eca9-45ac-a9a3-e90e15316aab)
+* Problem: if we use get method then we need to write lots of code for each element in the form
+* Solution: use Object.fromEntries(fd.entries()) method which will allow to access all element of the form, below will give an object with all key value pair
+* ![image](https://github.com/user-attachments/assets/81612f9e-9611-4e02-9627-f312209d0493)
 * asfsd
 * asfsd
 * asfsd
