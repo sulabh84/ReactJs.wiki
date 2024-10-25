@@ -18,8 +18,8 @@
 * ![image](https://github.com/user-attachments/assets/32a9434a-1100-4bf8-bf37-74fc5aef30b4)
 * To access the image from the backend server
 * ![image](https://github.com/user-attachments/assets/570507e5-ff7d-4b00-9df7-065d08715eda)
-* asfsd
-* asfsd
+* Another way to write the below code, in more structured and readable 
+* ![image](https://github.com/user-attachments/assets/d98c77c8-dd6b-4993-82a9-40adeaf3c720)
 * asfsd
 * asfsd
 * asfsd
