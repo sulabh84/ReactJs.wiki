@@ -113,15 +113,17 @@
 * ![image](https://github.com/user-attachments/assets/6a87d0b4-2775-4187-9f56-f0903accd907)
 * here we can pass an object for reducer key where object will have any key name and the reducer function
 * ![image](https://github.com/user-attachments/assets/a3ab54ca-88e5-413b-8622-7a1412d71b26)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Migrating everything To Redux Toolkit
+* slice has a key called actions and that will have all the action methods we defined inside the slice
+* ![image](https://github.com/user-attachments/assets/46b8a155-9634-4b68-bbd6-767d0819b9cd)
+* ![image](https://github.com/user-attachments/assets/765033f5-c65a-4f53-a919-914f4f7d5df0)
+* ![image](https://github.com/user-attachments/assets/e3e0c798-ae31-4ff0-94bf-93f67ec0b4e4)
+* ![image](https://github.com/user-attachments/assets/d2e8406c-ea32-4ae2-b9de-f5c2a7008a06)
+* ![image](https://github.com/user-attachments/assets/3951f04d-e442-411d-ab85-fe6015acfff8)
+* how to pass a value to the action, for this we can pass a value to the reduce function and redux toolkit will add a key called payload and attach the value passed to the reducer function
+* ![image](https://github.com/user-attachments/assets/27728fee-e48a-499a-9b08-5b013a0f2e47)
+* in below reducer function we need to use action.payload key which created by redux toolkit
+* ![image](https://github.com/user-attachments/assets/727aafe9-5a4d-4ef2-99cf-d257b720f456)
 * asfsd
 * asfsd
 * asfsd
