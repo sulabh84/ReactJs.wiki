@@ -129,9 +129,9 @@
 * ![image](https://github.com/user-attachments/assets/14cd0dbd-de86-4c8c-b2c4-5bc341816a2e)
 * Note: with multiple slices still we need to call configureStore only once, so in below both the reducer will be merged at runtime
 * ![image](https://github.com/user-attachments/assets/021f4c45-e7c9-4e37-a506-c21d2e0cbed0)
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/27cacacf-2d0e-4274-8512-f905748a7672)
+* ![image](https://github.com/user-attachments/assets/47a4b576-0896-4193-a851-83ca45058090)
+* ![image](https://github.com/user-attachments/assets/fd41cee3-8859-437d-bebb-126b24857a5b)
 * asfsd
 * asfsd
 * asfsd
