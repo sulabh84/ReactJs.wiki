@@ -31,14 +31,14 @@
 * Reducer function will determine the state of a redux store
 * ![image](https://github.com/user-attachments/assets/ea988415-796b-4394-befa-59f99ad4149b)
 * ![image](https://github.com/user-attachments/assets/e09008f6-1806-4a59-a4e4-074d84c7d8cf)
-* asfsd
 * store.getState() will return the latest state of the data store
 * ![image](https://github.com/user-attachments/assets/6e204048-d1d9-4672-99f3-0b8cfc4201bb)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* now run below command 
+* ![image](https://github.com/user-attachments/assets/56d1e901-eb65-4ce6-a3f6-22ddb5e49a6c)
+* Now we get an error
+* ![image](https://github.com/user-attachments/assets/9027aec6-0817-4e4c-b68f-55b72399ecf9)
+* Solution: we need to set default initial value
+* ![image](https://github.com/user-attachments/assets/2d5a73b3-9036-4752-8dd4-df6c388fce47)
 * asfsd
 * asfsd
 * asfsd
