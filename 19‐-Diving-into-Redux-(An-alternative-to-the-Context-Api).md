@@ -68,10 +68,11 @@
 * useSelector: is used to access a part of the data store, this will also create a subscription for the key used inside the component, so if the state of the key change in the data store, component will be reevaluated
 * useStore: is used to access to the entire data store
 * ![image](https://github.com/user-attachments/assets/b26000ed-3132-463c-ab4a-cfa35784589f)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Dispatching Actions from inside the components
+* we need to use "useDispatch" hook to pass the action to act on
+* ![image](https://github.com/user-attachments/assets/f2fa53f0-bada-4c74-a5ff-7e9b75b72cd9)
+* ![image](https://github.com/user-attachments/assets/a9483f51-fba8-494e-a226-8147bdb688ee)
+* ![image](https://github.com/user-attachments/assets/00f71d63-016e-410b-b0ce-2f0ad4a06544)
 * asfsd
 * asfsd
 * asfsd
