@@ -124,10 +124,11 @@
 * ![image](https://github.com/user-attachments/assets/27728fee-e48a-499a-9b08-5b013a0f2e47)
 * in below reducer function we need to use action.payload key which created by redux toolkit
 * ![image](https://github.com/user-attachments/assets/727aafe9-5a4d-4ef2-99cf-d257b720f456)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Working with multiple Slices
+* example: user authenticated could be one of the state that we could use
+* ![image](https://github.com/user-attachments/assets/14cd0dbd-de86-4c8c-b2c4-5bc341816a2e)
+* Note: with multiple slices still we need to call configureStore only once, so in below both the reducer will be merged at runtime
+* ![image](https://github.com/user-attachments/assets/021f4c45-e7c9-4e37-a506-c21d2e0cbed0)
 * asfsd
 * asfsd
 * asfsd
