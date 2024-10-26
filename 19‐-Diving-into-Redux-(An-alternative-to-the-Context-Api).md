@@ -91,8 +91,9 @@
 * even below code is wrong to use because we are mutating the last state 
 * ![image](https://github.com/user-attachments/assets/44a91f83-9c94-4dc5-83dd-7985556b38e7)
 * If we mutate then it will lead to bugs and it will very hard to identify
-* asfsd
-* asfsd
+### Redux challenges & introducing Redux Toolkit
+* Issue 1: actions should not be mistyped and in bigger projects it is very hard to maintain actions as a strings
+* Issue 2: Bigger the state object is, harder to maintain and update and reducer function will be bigger and bigger, will become unmaintainable
 * asfsd
 * asfsd
 * asfsd
