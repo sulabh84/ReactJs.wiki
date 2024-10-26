@@ -47,14 +47,14 @@
 * now we can perform action conditionally
 * ![image](https://github.com/user-attachments/assets/7319a9ea-dcb2-4a52-8708-426996242ce8)
 * ![image](https://github.com/user-attachments/assets/5ec36c9d-b548-42ee-9e2e-cd5e432d30d6)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Redux with React
+* we need to install below 2 packages to work Redux with React
+* ![image](https://github.com/user-attachments/assets/f81c7cc0-5554-493c-9160-7600edd89045)
+### Creating Redux store for React
+* create new folder store and a file called index.js
+* ![image](https://github.com/user-attachments/assets/6ce06a66-f8df-4f00-81b1-14e835df4936)
+* ![image](https://github.com/user-attachments/assets/6d5ec74e-db76-4177-a416-46e385435d7c)
+* ![image](https://github.com/user-attachments/assets/9ee4ae75-693c-4338-b03f-10deae84dc9e)* asfsd
 * asfsd
 * asfsd
 * asfsd
