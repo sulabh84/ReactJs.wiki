@@ -94,8 +94,8 @@
 ### Redux challenges & introducing Redux Toolkit
 * Issue 1: actions should not be mistyped and in bigger projects it is very hard to maintain actions as a strings
 * Issue 2: Bigger the state object is, harder to maintain and update and reducer function will be bigger and bigger, will become unmaintainable
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/9c53605b-e34f-40bc-bad0-01fee562f88a)
+* ![image](https://github.com/user-attachments/assets/2051db1a-c780-4a8d-95c6-aa651f627b23)
 * asfsd
 * asfsd
 * asfsd
