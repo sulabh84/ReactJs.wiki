@@ -17,12 +17,12 @@
 * ![image](https://github.com/user-attachments/assets/3d8ce9f9-697f-4e2f-8904-10990b230c73)
 * ![image](https://github.com/user-attachments/assets/52388255-9a9c-4c98-9423-8918d8ba7897)
 ### Exploring The Core Redux Concepts
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* create a new file redux-demo.js in an empty project
+* ![image](https://github.com/user-attachments/assets/df514633-0d3d-46a9-8304-b48f0018130c)
+* run below command using nodejs, this will generate package.json file
+* ![image](https://github.com/user-attachments/assets/0065699b-a64b-4961-97ee-c5b0bbd2c285)
+* ![image](https://github.com/user-attachments/assets/4e1c9f47-6435-489a-9112-07ad9fe15e86)
+* ![image](https://github.com/user-attachments/assets/3b7c39db-8778-4445-84c0-a22d022a17c3)
 * asfsd
 * asfsd
 * asfsd
