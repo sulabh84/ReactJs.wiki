@@ -76,11 +76,14 @@
 ### Attaching payload to actions
 * we can send the data along with the action in dispatcher function
 * ![image](https://github.com/user-attachments/assets/d849ec0c-9cda-4de9-bc13-ef7aacba5f83)
-* ![image](https://github.com/user-attachments/assets/abf2a31f-4515-4406-b373-4412f8eb84c8)* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/abf2a31f-4515-4406-b373-4412f8eb84c8)
+### Working with multiple state properties
+* lets add another property to the state for toggle to counter showcase
+* ![image](https://github.com/user-attachments/assets/8bb4e1a3-9afa-4f3c-8093-76747acbbdbe)
+* ![image](https://github.com/user-attachments/assets/a5dc9f80-59da-4186-98a4-60d64e689c83)
+* ![image](https://github.com/user-attachments/assets/ad7a69b2-2bdf-497a-8cf5-df6a8163d523)
+* ![image](https://github.com/user-attachments/assets/0530e5fa-4336-4f74-9d97-8e3686d7df3c)
+* ![image](https://github.com/user-attachments/assets/cbec4993-995a-4820-b371-e9d62c1f21fa)
 * asfsd
 * asfsd
 * asfsd
