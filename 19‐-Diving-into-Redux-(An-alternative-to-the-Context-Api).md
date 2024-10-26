@@ -23,17 +23,17 @@
 * ![image](https://github.com/user-attachments/assets/0065699b-a64b-4961-97ee-c5b0bbd2c285)
 * ![image](https://github.com/user-attachments/assets/4e1c9f47-6435-489a-9112-07ad9fe15e86)
 * ![image](https://github.com/user-attachments/assets/3b7c39db-8778-4445-84c0-a22d022a17c3)
+* above command will install redux and its ready for use
+* Now we need to create below elements
+* ![image](https://github.com/user-attachments/assets/1f8ad25b-4940-43b6-ad56-77f210927229)
+* create a redux store
+* ![image](https://github.com/user-attachments/assets/998e4711-9080-4ff8-9f55-0d1c92ff7661)
+* Reducer function will determine the state of a redux store
+* ![image](https://github.com/user-attachments/assets/ea988415-796b-4394-befa-59f99ad4149b)
+* ![image](https://github.com/user-attachments/assets/e09008f6-1806-4a59-a4e4-074d84c7d8cf)
 * asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* store.getState() will return the latest state of the data store
+* ![image](https://github.com/user-attachments/assets/6e204048-d1d9-4672-99f3-0b8cfc4201bb)
 * asfsd
 * asfsd
 * asfsd
