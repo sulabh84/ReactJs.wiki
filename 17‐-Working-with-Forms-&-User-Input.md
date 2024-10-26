@@ -52,21 +52,22 @@
 * or use event object to reset the fields
 * ![image](https://github.com/user-attachments/assets/205902d5-78a4-4b41-a47b-24c0943f6855)
 ### Validating Input on Every keystroke via state
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/3d3ba642-413f-4b04-b103-989a6dd81384)
+* Problem: above one start showing as soon as user type and does have chance to enter valid email
+* Solution: validate on lost focus
+* ![image](https://github.com/user-attachments/assets/a029f0dd-7673-4969-9089-e96153448422)
+### Validating Input on Lost focus (Blur)
+* ![image](https://github.com/user-attachments/assets/785fea1b-7230-424c-8c5e-5cd58c629258)
+* ![image](https://github.com/user-attachments/assets/6d6847d7-72f3-44cd-832c-f86f284b1fba)
+* ![image](https://github.com/user-attachments/assets/a64e4bea-d168-4eb5-95f1-46ae7cdf668c)
+* ![image](https://github.com/user-attachments/assets/eb734060-8659-4ffa-af86-5f905d52dda1)
+* ![image](https://github.com/user-attachments/assets/47228230-c500-4d34-ab40-3f869afe551c)
+* We can also validate on form submission
+* ![image](https://github.com/user-attachments/assets/47f631c5-598d-41d0-be1f-f7deef7fe200)
+### Validating Input Upon Form Submission
+* ![image](https://github.com/user-attachments/assets/05a28f09-ff4e-47ac-af9f-a5e398449ccd)
+* ![image](https://github.com/user-attachments/assets/e19a5cf1-5d82-44a5-b3a1-1d55d871974c)
+* ![image](https://github.com/user-attachments/assets/9342ab54-b25f-4ecb-8119-e25c2f30c21f)
 * asfsd
 * asfsd
 * asfsd
