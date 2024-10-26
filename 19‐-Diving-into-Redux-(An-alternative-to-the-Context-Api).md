@@ -73,10 +73,10 @@
 * ![image](https://github.com/user-attachments/assets/f2fa53f0-bada-4c74-a5ff-7e9b75b72cd9)
 * ![image](https://github.com/user-attachments/assets/a9483f51-fba8-494e-a226-8147bdb688ee)
 * ![image](https://github.com/user-attachments/assets/00f71d63-016e-410b-b0ce-2f0ad4a06544)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Attaching payload to actions
+* we can send the data along with the action in dispatcher function
+* ![image](https://github.com/user-attachments/assets/d849ec0c-9cda-4de9-bc13-ef7aacba5f83)
+* ![image](https://github.com/user-attachments/assets/abf2a31f-4515-4406-b373-4412f8eb84c8)* asfsd
 * asfsd
 * asfsd
 * asfsd
