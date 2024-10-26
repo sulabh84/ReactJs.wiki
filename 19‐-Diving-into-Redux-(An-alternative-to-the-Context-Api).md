@@ -10,10 +10,11 @@
 * ![image](https://github.com/user-attachments/assets/a9b6ad1f-0198-4a03-a640-7c5b9178d72b)
 * ![image](https://github.com/user-attachments/assets/869bd9e5-9489-4eb0-bf67-12e8fdb6c56d)
 * ![image](https://github.com/user-attachments/assets/b97d659b-3942-47fe-9c58-fbb75684b87c)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### How Redux works
+* It has only one data store
+* Component subscribe the data from data store but component never update the data store
+* we use Reducer function to update the data in the data store
+* ![image](https://github.com/user-attachments/assets/3d8ce9f9-697f-4e2f-8904-10990b230c73)
 * asfsd
 * asfsd
 * asfsd
