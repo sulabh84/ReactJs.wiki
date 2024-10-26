@@ -63,11 +63,11 @@
 * ![image](https://github.com/user-attachments/assets/f1fd0a7f-2d6b-4eea-b564-8a1c969e8876)
 * ![image](https://github.com/user-attachments/assets/7f4feb76-b599-43b5-a759-fbc107131477)
 * Now all the child component can access the data store, change the value, pass any action to the data store
-### Using Redux Data in React Components
+### Using Redux Data in React Components (Read data from data store)
 * now to access the store we can use two different hooks called "useSelector" or "useStore"
-* useSelector: is used to access a part of the data store
+* useSelector: is used to access a part of the data store, this will also create a subscription for the key used inside the component, so if the state of the key change in the data store, component will be reevaluated
 * useStore: is used to access to the entire data store
-* asfsd
+* ![image](https://github.com/user-attachments/assets/b26000ed-3132-463c-ab4a-cfa35784589f)
 * asfsd
 * asfsd
 * asfsd
