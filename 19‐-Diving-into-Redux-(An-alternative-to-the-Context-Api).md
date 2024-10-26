@@ -39,10 +39,10 @@
 * ![image](https://github.com/user-attachments/assets/9027aec6-0817-4e4c-b68f-55b72399ecf9)
 * Solution: we need to set default initial value
 * ![image](https://github.com/user-attachments/assets/2d5a73b3-9036-4752-8dd4-df6c388fce47)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* if run again then it will not have any error but does nothing because we have not passed any action to act on, so lets pass an action
+* ![image](https://github.com/user-attachments/assets/dec85aab-a307-4468-8bb5-2955ad4255d7)
+* We can see now the counter is incremented
+* ![image](https://github.com/user-attachments/assets/4daeb63a-5d75-4006-8a82-d0a869841f48)
 * asfsd
 * asfsd
 * asfsd
