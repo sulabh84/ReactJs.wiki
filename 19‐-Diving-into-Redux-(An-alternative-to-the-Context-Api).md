@@ -84,12 +84,13 @@
 * ![image](https://github.com/user-attachments/assets/ad7a69b2-2bdf-497a-8cf5-df6a8163d523)
 * ![image](https://github.com/user-attachments/assets/0530e5fa-4336-4f74-9d97-8e3686d7df3c)
 * ![image](https://github.com/user-attachments/assets/cbec4993-995a-4820-b371-e9d62c1f21fa)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### How to work with Redux State Correctly
+* reducer function will always override the last state with the newly calculated state
+* we should never mutate the existing state, like below is absolutely wrong to use though it works
+* ![image](https://github.com/user-attachments/assets/dd366cef-fb23-4ba2-9567-834183c8a9fe)
+* even below code is wrong to use because we are mutating the last state 
+* ![image](https://github.com/user-attachments/assets/44a91f83-9c94-4dc5-83dd-7985556b38e7)
+* If we mutate then it will lead to bugs and it will very hard to identify
 * asfsd
 * asfsd
 * asfsd
