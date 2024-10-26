@@ -74,9 +74,10 @@
 * Note: if type='email' and 'required' property used then on form submission validation will be perform like email should not be null and it should be valid email
 * same we can use for type='password' like 'required' & 'minLength'
 * ![image](https://github.com/user-attachments/assets/ea3194f8-de2b-4b87-92b6-c83d73dfbb28)
-* asfsd
-* asfsd
-* asfsd
+### Mixing Custom & Built-in Validation Logic
+* check like password and confirm-password should match, we need to use custom validation
+* ![image](https://github.com/user-attachments/assets/35dd2c50-6e51-47e6-9f02-da47e64da12c)
+* ![image](https://github.com/user-attachments/assets/6c1f5e8f-65a2-4d8c-b7d2-7460d276d07b)
 * asfsd
 * asfsd
 * asfsd
