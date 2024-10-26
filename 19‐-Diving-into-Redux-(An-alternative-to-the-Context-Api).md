@@ -43,8 +43,10 @@
 * ![image](https://github.com/user-attachments/assets/dec85aab-a307-4468-8bb5-2955ad4255d7)
 * We can see now the counter is incremented
 * ![image](https://github.com/user-attachments/assets/4daeb63a-5d75-4006-8a82-d0a869841f48)
-* asfsd
-* asfsd
+### More Redux Basics
+* now we can perform action conditionally
+* ![image](https://github.com/user-attachments/assets/7319a9ea-dcb2-4a52-8708-426996242ce8)
+* ![image](https://github.com/user-attachments/assets/5ec36c9d-b548-42ee-9e2e-cd5e432d30d6)
 * asfsd
 * asfsd
 * asfsd
