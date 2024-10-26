@@ -68,11 +68,12 @@
 * ![image](https://github.com/user-attachments/assets/05a28f09-ff4e-47ac-af9f-a5e398449ccd)
 * ![image](https://github.com/user-attachments/assets/e19a5cf1-5d82-44a5-b3a1-1d55d871974c)
 * ![image](https://github.com/user-attachments/assets/9342ab54-b25f-4ecb-8119-e25c2f30c21f)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Validating Input via Built-in validation props
+* we can use html form validation like "required"
+* ![image](https://github.com/user-attachments/assets/bd436b50-3b6c-46ae-87b1-1cec43cd6ceb)
+* Note: if type='email' and 'required' property used then on form submission validation will be perform like email should not be null and it should be valid email
+* same we can use for type='password' like 'required' & 'minLength'
+* ![image](https://github.com/user-attachments/assets/ea3194f8-de2b-4b87-92b6-c83d73dfbb28)
 * asfsd
 * asfsd
 * asfsd
