@@ -78,13 +78,14 @@
 * check like password and confirm-password should match, we need to use custom validation
 * ![image](https://github.com/user-attachments/assets/35dd2c50-6e51-47e6-9f02-da47e64da12c)
 * ![image](https://github.com/user-attachments/assets/6c1f5e8f-65a2-4d8c-b7d2-7460d276d07b)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Creating a Custom useInput Hook
+* ![image](https://github.com/user-attachments/assets/53123249-b0f0-476d-bbc9-534b83b027f9)
+* ![image](https://github.com/user-attachments/assets/b66f6b61-9281-42ee-9d10-0bcfe19ee7c9)
+* ![image](https://github.com/user-attachments/assets/364a531a-2813-4a7c-963f-7cf3040f4c82)
+* ![image](https://github.com/user-attachments/assets/f73e0583-2afd-42ba-9f9a-b8f305eab37e)
+* ![image](https://github.com/user-attachments/assets/11c97047-cda6-4cf1-a146-37417f89c2e8)
+* ![image](https://github.com/user-attachments/assets/af4d6993-e6dc-485e-8695-d48b42cb853f)
+* ![image](https://github.com/user-attachments/assets/214be11b-e063-4894-afbd-aad907fa3421)
 * asfsd
 * asfsd
 * asfsd
