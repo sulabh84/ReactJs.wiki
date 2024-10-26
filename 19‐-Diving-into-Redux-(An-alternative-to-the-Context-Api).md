@@ -96,20 +96,23 @@
 * Issue 2: Bigger the state object is, harder to maintain and update and reducer function will be bigger and bigger, will become unmaintainable
 * ![image](https://github.com/user-attachments/assets/9c53605b-e34f-40bc-bad0-01fee562f88a)
 * ![image](https://github.com/user-attachments/assets/2051db1a-c780-4a8d-95c6-aa651f627b23)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Adding State Slices
+* install redux toolkit 
+* ![image](https://github.com/user-attachments/assets/341479b8-5769-4434-b44e-5fd08f445040)
+* createSlice is more powerful than createReducer
+* we are allowed to mutate the state, actually we should not do it but redux toolkit make sure to create new state every time even if we mutated the state in slice (Redux tookit uses an internal package called "immar" which does the cloning"
+* ![image](https://github.com/user-attachments/assets/ab94b008-5ade-4e77-88b2-2a250f622ecf)
+* ![image](https://github.com/user-attachments/assets/9e3cd5de-14c4-4207-8886-227768f95a2a)
+* ![image](https://github.com/user-attachments/assets/284f195b-1735-4ef5-9cad-72a7a9e2dc08)
+* ![image](https://github.com/user-attachments/assets/c9865e3e-2d69-44cb-97ac-f6a2cba503bb)
+### Connecting Redux Toolkit State
+* ![image](https://github.com/user-attachments/assets/fbc77fa6-9180-4a4e-bceb-c302b191a679)
+* ![image](https://github.com/user-attachments/assets/389e7fa5-7d53-4a84-8d40-ecd239263cbc)
+* Problem: we are only able to provide single reducer but if there are multiple reducer based on multiple slice
+* Solution: we can use configureStore function which can merge multiple slices
+* ![image](https://github.com/user-attachments/assets/6a87d0b4-2775-4187-9f56-f0903accd907)
+* here we can pass an object for reducer key where object will have any key name and the reducer function
+* ![image](https://github.com/user-attachments/assets/a3ab54ca-88e5-413b-8622-7a1412d71b26)
 * asfsd
 * asfsd
 * asfsd
