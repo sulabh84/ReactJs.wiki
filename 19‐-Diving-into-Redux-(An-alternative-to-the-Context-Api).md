@@ -54,10 +54,11 @@
 * create new folder store and a file called index.js
 * ![image](https://github.com/user-attachments/assets/6ce06a66-f8df-4f00-81b1-14e835df4936)
 * ![image](https://github.com/user-attachments/assets/6d5ec74e-db76-4177-a416-46e385435d7c)
-* ![image](https://github.com/user-attachments/assets/9ee4ae75-693c-4338-b03f-10deae84dc9e)* asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/9ee4ae75-693c-4338-b03f-10deae84dc9e)
+### Providing the Store
+* Now import the Provider from react-redux library in the parent js file
+* ![image](https://github.com/user-attachments/assets/c06705c4-eee2-4b6e-a962-5e3e0d63b427)
+* Note: Provider tag can be wrapped to any tag, not necessarily to the root but Redux data store only be available to the wrapped/child tags
 * asfsd
 * asfsd
 * asfsd
