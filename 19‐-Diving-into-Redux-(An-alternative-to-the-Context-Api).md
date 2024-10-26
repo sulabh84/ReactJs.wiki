@@ -59,10 +59,10 @@
 * Now import the Provider from react-redux library in the parent js file
 * ![image](https://github.com/user-attachments/assets/c06705c4-eee2-4b6e-a962-5e3e0d63b427)
 * Note: Provider tag can be wrapped to any tag, not necessarily to the root but Redux data store only be available to the wrapped/child tags
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* Now Provider does not know which store to use so we need to use our created data store
+* ![image](https://github.com/user-attachments/assets/f1fd0a7f-2d6b-4eea-b564-8a1c969e8876)
+* ![image](https://github.com/user-attachments/assets/7f4feb76-b599-43b5-a759-fbc107131477)
+* Now all the child component can access the data store, change the value, pass any action to the data store
 * asfsd
 * asfsd
 * asfsd
