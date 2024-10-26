@@ -15,7 +15,8 @@
 * Component subscribe the data from data store but component never update the data store
 * we use Reducer function to update the data in the data store
 * ![image](https://github.com/user-attachments/assets/3d8ce9f9-697f-4e2f-8904-10990b230c73)
-* asfsd
+* ![image](https://github.com/user-attachments/assets/52388255-9a9c-4c98-9423-8918d8ba7897)
+### Exploring The Core Redux Concepts
 * asfsd
 * asfsd
 * asfsd
