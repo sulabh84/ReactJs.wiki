@@ -44,12 +44,14 @@
 * ![image](https://github.com/user-attachments/assets/51e1008f-6309-4dd3-b03c-44695a71d080)
 * ![image](https://github.com/user-attachments/assets/0bf6364b-99b9-404b-9d53-fb7e6daedacb)
 * ![image](https://github.com/user-attachments/assets/7fdabc6c-15c0-440c-bcc1-dd3bd92e023e)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Working with Navigation Links (NavLink)
+* how to show which link is active from the menu, solution is NavLink
+* ![image](https://github.com/user-attachments/assets/9b27b18c-b0a6-44e5-824d-1d0b09293139)
+* ![image](https://github.com/user-attachments/assets/5da983fa-df2a-4d35-bcd4-a42406581bfe)
+* Problem: isActive will also be active for root path, so it will not correctly show the hightlight
+* "end" property in the NavLink only be added to the path which has child path otherwise not needed
+* ![image](https://github.com/user-attachments/assets/c4810423-7d68-44af-ba18-5030c7286730)
+### Navigating Programmatically 
 * asfsd
 * asfsd
 * asfsd
