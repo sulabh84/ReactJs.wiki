@@ -13,10 +13,11 @@
 * ![image](https://github.com/user-attachments/assets/21aa8a0d-82b0-4cc5-a87e-31516dd94ce2)
 * There is a problem with above approach
 * ![image](https://github.com/user-attachments/assets/1c65ba25-9b3c-44e9-9283-fc5de5a3edd8)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Using an Action Creator Thunk
+* ![image](https://github.com/user-attachments/assets/fd586704-72ec-4b1d-84ed-e341d4ceac53)
+* ![image](https://github.com/user-attachments/assets/08eabdb5-6856-4e68-a37d-121102186f42)
+* ![image](https://github.com/user-attachments/assets/90086133-20c1-405a-a678-79ee30407ee0)
+* ![image](https://github.com/user-attachments/assets/0e8f4176-b948-4644-b5e0-9c94f4711b4b)
 * asfsd
 * asfsd
 * asfsd
