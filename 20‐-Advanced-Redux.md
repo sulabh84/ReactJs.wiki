@@ -18,9 +18,10 @@
 * ![image](https://github.com/user-attachments/assets/08eabdb5-6856-4e68-a37d-121102186f42)
 * ![image](https://github.com/user-attachments/assets/90086133-20c1-405a-a678-79ee30407ee0)
 * ![image](https://github.com/user-attachments/assets/0e8f4176-b948-4644-b5e0-9c94f4711b4b)
-* asfsd
-* asfsd
-* asfsd
+### Getting started with fetching data
+* ![image](https://github.com/user-attachments/assets/80787e9e-a530-4e5b-9fc7-e44f44f081cc)
+* ![image](https://github.com/user-attachments/assets/70cabfec-03b6-490e-8817-4585589ec146)
+* ![image](https://github.com/user-attachments/assets/9515966c-db94-416f-b519-cffdba44a6f0)
 * asfsd
 * asfsd
 * asfsd
