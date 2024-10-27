@@ -2,12 +2,15 @@
 * ![image](https://github.com/user-attachments/assets/6f15b12e-064e-43da-b7b2-8b1a23948a47)
 ### Redux & side effects (and Asynchronous code)
 * ![image](https://github.com/user-attachments/assets/9a3d52e3-7a5d-491b-85b7-ff6c5ccdbbcf)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Redux and Async Code
+* ![image](https://github.com/user-attachments/assets/7debd6fd-5727-4881-8506-a5143dbcb2c9)
+* ![image](https://github.com/user-attachments/assets/de6213dc-d578-4b65-955c-ceed42d168f7)
+### Where to put our logic
+* ![image](https://github.com/user-attachments/assets/fade2fc4-4c04-4429-a964-bb75382c94d0)
+### Using useEffect with Redux
+* Problem: We need to sync the data with backend api call then we can not write backend api call in reducer because that is bad, example: we have added products in the cart and that we want to sync with backend database
+* Solution: useEffect with Redux, we can use useEffect in App component (root component) and call backend api to sync the latest state of the redux with backend api
+* ![image](https://github.com/user-attachments/assets/21aa8a0d-82b0-4cc5-a87e-31516dd94ce2)
 * asfsd
 * asfsd
 * asfsd
