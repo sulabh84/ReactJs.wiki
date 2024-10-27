@@ -132,8 +132,4 @@
 * ![image](https://github.com/user-attachments/assets/27cacacf-2d0e-4274-8512-f905748a7672)
 * ![image](https://github.com/user-attachments/assets/47a4b576-0896-4193-a851-83ca45058090)
 * ![image](https://github.com/user-attachments/assets/fd41cee3-8859-437d-bebb-126b24857a5b)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+
