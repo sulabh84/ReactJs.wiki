@@ -11,8 +11,8 @@
 * Problem: We need to sync the data with backend api call then we can not write backend api call in reducer because that is bad, example: we have added products in the cart and that we want to sync with backend database
 * Solution: useEffect with Redux, we can use useEffect in App component (root component) and call backend api to sync the latest state of the redux with backend api
 * ![image](https://github.com/user-attachments/assets/21aa8a0d-82b0-4cc5-a87e-31516dd94ce2)
-* asfsd
-* asfsd
+* There is a problem with above approach
+* ![image](https://github.com/user-attachments/assets/1c65ba25-9b3c-44e9-9283-fc5de5a3edd8)
 * asfsd
 * asfsd
 * asfsd
