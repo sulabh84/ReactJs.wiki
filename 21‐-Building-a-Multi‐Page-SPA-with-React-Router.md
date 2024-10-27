@@ -28,10 +28,11 @@
 * Problem: This will load the entire react again, all java script again, and it will be very slow and heavy work, we will loose all the benefit of single page application
 * Solution: Let the react router know to redirect and let it take care not loading the entire website
 * ![image](https://github.com/user-attachments/assets/a7d60df9-4bd2-416f-a37f-4d1274ce588a)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Layouts and nested routes
+* ![image](https://github.com/user-attachments/assets/723b5169-9464-4359-b9f4-c82d7c5bcbf6)
+* Problem: Adding the above is trouble because we need to add the above in all component/pages otherwise it will not be visible, and we can use outside of router tag in App otherwise Link navigation will not work
+* Solution: little complex
+* ![image](https://github.com/user-attachments/assets/c2dcb2b9-94cd-424f-b536-db7408042fe7)
 * asfsd
 * asfsd
 * asfsd
