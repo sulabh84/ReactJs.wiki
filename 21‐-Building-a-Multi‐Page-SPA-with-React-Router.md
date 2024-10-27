@@ -76,9 +76,11 @@
 * Solution: use relative property, default value is 'route' but we can change it to path
 * ![image](https://github.com/user-attachments/assets/22d5fc17-c506-498f-ad9e-281da84e4720)
 * ![image](https://github.com/user-attachments/assets/68f4f936-d934-4bbc-ab7c-d99ecb8f97a8)
-* asfsd
-* asfsd
-* asfsd
+### Working with Index Routes
+* Special property we can add to some routes like HomePage route below
+* ![image](https://github.com/user-attachments/assets/8f191129-fa4a-4149-b4bc-84439e8c8f62)
+* below is called index route and it will be active if root path is active
+* ![image](https://github.com/user-attachments/assets/3df0a262-90b6-4a70-877d-2bdd3f6a129a)
 * asfsd
 * asfsd
 * asfsd
