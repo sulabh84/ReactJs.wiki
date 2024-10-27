@@ -61,19 +61,21 @@
 * Solution: we need define path params
 * ![image](https://github.com/user-attachments/assets/e02fb248-bac0-4da4-a275-bbe4d92e0377)
 * ![image](https://github.com/user-attachments/assets/cac065b2-fa13-4e6a-b74a-0cdcbbecd217)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Adding Links for Dynamic Routes
+* ![image](https://github.com/user-attachments/assets/b4cc44e9-d406-4a91-95d2-0e6f3c7b46ca)
+* ![image](https://github.com/user-attachments/assets/61a0767c-c2d1-44f0-bc89-c44e7601de2e)
+### Understanding Relative and Absolute Paths
+* Problem: below child paths will not work because those start with "/" which is absolute path
+* ![image](https://github.com/user-attachments/assets/67c75837-f1b1-420b-8e07-fd8e94939955)
+* Solution: make it relative path by removing "/" from child paths, it means child paths will added after the root path
+* ![image](https://github.com/user-attachments/assets/b45e8c88-3018-43ce-9264-730ffe158804)
+* ![image](https://github.com/user-attachments/assets/8a5ad4fa-c97c-4818-9f7e-1c456f01ece8)
+* ![image](https://github.com/user-attachments/assets/d4b26797-8b86-4205-929e-69e2e4301dc5)
+* ![image](https://github.com/user-attachments/assets/c547aa3a-d938-48ec-ba7f-c4792bec022f)
+* Problem: it will go to the /product/productid to /root not to /product because it is relative to root to go back
+* Solution: use relative property, default value is 'route' but we can change it to path
+* ![image](https://github.com/user-attachments/assets/22d5fc17-c506-498f-ad9e-281da84e4720)
+* ![image](https://github.com/user-attachments/assets/68f4f936-d934-4bbc-ab7c-d99ecb8f97a8)
 * asfsd
 * asfsd
 * asfsd
