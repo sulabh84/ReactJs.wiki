@@ -22,16 +22,17 @@
 * ![image](https://github.com/user-attachments/assets/80787e9e-a530-4e5b-9fc7-e44f44f081cc)
 * ![image](https://github.com/user-attachments/assets/70cabfec-03b6-490e-8817-4585589ec146)
 * ![image](https://github.com/user-attachments/assets/9515966c-db94-416f-b519-cffdba44a6f0)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Exploring the Redux DevTools (Redux Debugging)
+* Makes debugging Redux code easier
+* ![image](https://github.com/user-attachments/assets/b35331f9-0ab1-4f27-9d27-27d6be12fb0c)
+* ![image](https://github.com/user-attachments/assets/45b7968b-b8e5-4d29-adee-5967ba4911d4)
+* ![image](https://github.com/user-attachments/assets/72640c3e-8a21-43d7-a700-87d88b08f388)
+* ![image](https://github.com/user-attachments/assets/4e4c91cd-2604-4e88-9f56-f10de051f83f)
+* ![image](https://github.com/user-attachments/assets/cdc48dc6-bb7e-4230-bd3b-1b7b2fff5e55)
+* ![image](https://github.com/user-attachments/assets/f2fc9c30-92c8-4a79-880e-dff26d36740b)
+* or below option to check Redux DevTools
+* ![image](https://github.com/user-attachments/assets/60c3a859-8b35-4ec7-bc87-8dfc043c592a)
+* ![image](https://github.com/user-attachments/assets/776ba628-acf8-42de-95dd-74292d27f98f)
 * asfsd
 * asfsd
 * asfsd
