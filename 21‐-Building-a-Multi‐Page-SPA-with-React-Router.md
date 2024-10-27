@@ -81,7 +81,8 @@
 * ![image](https://github.com/user-attachments/assets/8f191129-fa4a-4149-b4bc-84439e8c8f62)
 * below is called index route and it will be active if root path is active
 * ![image](https://github.com/user-attachments/assets/3df0a262-90b6-4a70-877d-2bdd3f6a129a)
-* asfsd
+### Time to Practice: Problem
+* Given a problem which needs to be solved with all above concepts 
 * asfsd
 * asfsd
 * asfsd
