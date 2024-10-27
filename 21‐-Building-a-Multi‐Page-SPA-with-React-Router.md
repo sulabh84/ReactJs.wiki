@@ -5,17 +5,20 @@
 * ![image](https://github.com/user-attachments/assets/d16fd595-1022-4ab6-9f6c-ac35a25eda02)
 * ![image](https://github.com/user-attachments/assets/e2b47626-00cd-4f18-bc1e-bc7daab16a8f)
 * ![image](https://github.com/user-attachments/assets/33c672e6-a3b1-4109-b091-7255babdf6ca)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Project setup & installing React Router
+* ![image](https://github.com/user-attachments/assets/37cf7f8f-2cbb-462a-bc0a-95a0c0bace40)
+* ![image](https://github.com/user-attachments/assets/d3bfef5a-a30c-46d6-999c-5aee44b381bc)
+### Defining Routes
+* import createBrowserRouter 
+* ![image](https://github.com/user-attachments/assets/1e8d2cc6-73ab-4546-b437-bafb88a07882)
+* ![image](https://github.com/user-attachments/assets/e4905753-c0bd-45b6-b60d-b1125d6eca07)
+* ![image](https://github.com/user-attachments/assets/5f27abba-8fbf-4515-bb25-b893eafd1c02)
+* ![image](https://github.com/user-attachments/assets/bcc6da7d-7482-44ca-81b1-11a4053734a1)
+* ![image](https://github.com/user-attachments/assets/c7745c95-9fa8-459a-bfa7-16724c301873)
+### Adding a second Route
+* ![image](https://github.com/user-attachments/assets/b398ed6d-136c-4410-a34a-97badd484ec2)
+* ![image](https://github.com/user-attachments/assets/0328e691-49e2-455c-8033-35ff0d42c5f1)
+* ![image](https://github.com/user-attachments/assets/50cbb7dc-3074-4ee7-9c76-640e3cfb6da1)
 * asfsd
 * asfsd
 * asfsd
