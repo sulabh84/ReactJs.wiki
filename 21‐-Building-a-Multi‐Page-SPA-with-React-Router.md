@@ -52,9 +52,9 @@
 * "end" property in the NavLink only be added to the path which has child path otherwise not needed
 * ![image](https://github.com/user-attachments/assets/c4810423-7d68-44af-ba18-5030c7286730)
 ### Navigating Programmatically 
-* asfsd
-* asfsd
-* asfsd
+* we will not use normally and we need to use Link tag only
+* we need to use useNavigate hook to programmatically navigate
+* ![image](https://github.com/user-attachments/assets/b40a1347-2e69-4831-a8af-5901bc676847)
 * asfsd
 * asfsd
 * asfsd
