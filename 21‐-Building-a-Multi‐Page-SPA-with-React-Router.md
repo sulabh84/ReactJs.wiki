@@ -39,10 +39,11 @@
 * "Outlet" where the child component will render to
 * ![image](https://github.com/user-attachments/assets/0fa57659-a571-4cfe-a5d0-b30474ecaa84)
 * ![image](https://github.com/user-attachments/assets/424893b3-6da9-47a9-aea9-417304976ae0)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Showing Error Pages with errorElement
+* be default wrong url shows the below error page
+* ![image](https://github.com/user-attachments/assets/51e1008f-6309-4dd3-b03c-44695a71d080)
+* ![image](https://github.com/user-attachments/assets/0bf6364b-99b9-404b-9d53-fb7e6daedacb)
+* ![image](https://github.com/user-attachments/assets/7fdabc6c-15c0-440c-bcc1-dd3bd92e023e)
 * asfsd
 * asfsd
 * asfsd
