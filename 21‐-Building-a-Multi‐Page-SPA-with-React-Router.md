@@ -19,8 +19,9 @@
 * ![image](https://github.com/user-attachments/assets/b398ed6d-136c-4410-a34a-97badd484ec2)
 * ![image](https://github.com/user-attachments/assets/0328e691-49e2-455c-8033-35ff0d42c5f1)
 * ![image](https://github.com/user-attachments/assets/50cbb7dc-3074-4ee7-9c76-640e3cfb6da1)
-* asfsd
-* asfsd
+### Exploring an alternative way of defining routes (Older Way - JSX way approach)
+* ![image](https://github.com/user-attachments/assets/187266b1-ed04-4ab8-86d9-f0ef578a3986)
+* ![image](https://github.com/user-attachments/assets/f891486a-f0b6-45a9-93d6-5f9987260484)
 * asfsd
 * asfsd
 * asfsd
