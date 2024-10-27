@@ -22,9 +22,10 @@
 ### Exploring an alternative way of defining routes (Older Way - JSX way approach)
 * ![image](https://github.com/user-attachments/assets/187266b1-ed04-4ab8-86d9-f0ef578a3986)
 * ![image](https://github.com/user-attachments/assets/f891486a-f0b6-45a9-93d6-5f9987260484)
-* asfsd
-* asfsd
-* asfsd
+### Navigate between pages with Links
+* ![image](https://github.com/user-attachments/assets/e7976ced-8244-4849-ba96-fa6e76b03f26)
+* ![image](https://github.com/user-attachments/assets/2202548b-1891-4e00-a1f6-3761bfb4cbd6)
+* Problem: This will load the entire react again, all java script again, and it will be very slow and heavy work, we will loose all the benefit of single page application
 * asfsd
 * asfsd
 * asfsd
