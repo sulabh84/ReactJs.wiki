@@ -55,11 +55,12 @@
 * we will not use normally and we need to use Link tag only
 * we need to use useNavigate hook to programmatically navigate
 * ![image](https://github.com/user-attachments/assets/b40a1347-2e69-4831-a8af-5901bc676847)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Defining & Using Dynamic Routes
+* Problem: if we want to show different product details based on product id dynamically
+* ![image](https://github.com/user-attachments/assets/5a8eea09-af65-4301-b0ba-00b50aee37e4)
+* Solution: we need define path params
+* ![image](https://github.com/user-attachments/assets/e02fb248-bac0-4da4-a275-bbe4d92e0377)
+* ![image](https://github.com/user-attachments/assets/cac065b2-fa13-4e6a-b74a-0cdcbbecd217)
 * asfsd
 * asfsd
 * asfsd
