@@ -33,12 +33,12 @@
 * Problem: Adding the above is trouble because we need to add the above in all component/pages otherwise it will not be visible, and we can use outside of router tag in App otherwise Link navigation will not work
 * Solution: little complex
 * ![image](https://github.com/user-attachments/assets/c2dcb2b9-94cd-424f-b536-db7408042fe7)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/0cf4cd52-2311-471b-8742-bbd2ae06e9a2)
+* move all other routes to the root element
+* ![image](https://github.com/user-attachments/assets/e9cbea1c-471c-4933-98e9-7b972d37fcfc)
+* "Outlet" where the child component will render to
+* ![image](https://github.com/user-attachments/assets/0fa57659-a571-4cfe-a5d0-b30474ecaa84)
+* ![image](https://github.com/user-attachments/assets/424893b3-6da9-47a9-aea9-417304976ae0)
 * asfsd
 * asfsd
 * asfsd
