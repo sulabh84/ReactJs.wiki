@@ -121,10 +121,12 @@
 * Note: if error is thrown then router will pass this error to the nearest errorElement in the router configuration
 * ![image](https://github.com/user-attachments/assets/27d2cdcc-2b8e-40f3-9fa6-f50064a61673)
 * ![image](https://github.com/user-attachments/assets/915b4139-ae48-49dc-8d7f-55a39fd0a7a7)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Extracting Error Data & Throwing Responses
+* to check which kind of error is thrown we can throw Response object 
+* ![image](https://github.com/user-attachments/assets/7cd18d0a-5065-48b3-b76e-ada51c1f0266)
+* we can use useRouteError hook to catch the thrown error object
+* ![image](https://github.com/user-attachments/assets/e0af39f5-88c6-40f5-a696-41d4d1af7fb1)
+* ![image](https://github.com/user-attachments/assets/89b48855-8c15-487c-9fd4-54c053dfb07e)
 * asfsd
 * asfsd
 * asfsd
