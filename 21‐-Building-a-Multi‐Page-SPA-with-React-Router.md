@@ -165,6 +165,7 @@
 * Solution: we need to use "redirect" function, and tell it to go which route
 * ![image](https://github.com/user-attachments/assets/f79d3068-139f-4a1a-9019-a113745bba52)
 * ![image](https://github.com/user-attachments/assets/2c82dee0-c5a2-452d-aa05-f3e4a3352476)
+### Submitting Data programmatically 
 * asfsd
 * asfsd
 * asfsd
