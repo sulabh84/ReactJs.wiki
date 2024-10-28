@@ -217,19 +217,21 @@
 * Problem: How do we know if action is successful or failed or fetch the data after action
 * Solution: fetcher object has data and state which we can use
 * ![image](https://github.com/user-attachments/assets/6d6b9a68-55e9-4885-aa97-9970c7cd4ab3)
-### Behind-the-scenes work with useFetcher()
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Deferring data fetching with defer()
+* Problem: if we use loader function in react routing then the problem is the page will load only after getting the data from loader function, so if we want to show other content until loader data comes then its a problem
+* Solution: use defer() function, while calling the loader function
+* defer() function require an object as an argument
+* Note: loader function needs to return a promise (function needs to be async) otherwise there nothing to defer for defer() function
+* ![image](https://github.com/user-attachments/assets/1d86f887-4318-496a-8db4-a92d7ecd6ade)
+* ![image](https://github.com/user-attachments/assets/bc0628d0-0a5e-41e9-9468-92f0a8003fad)
+* We need to use this loader function with defer, we need to use Await function
+* ![image](https://github.com/user-attachments/assets/2b2d9cbc-e48c-4c9c-9219-e84f49fcf422)
+* once resolve attribute is resolved then react router will call the body function
+* Now we need to wrap the Await tag with Suspense Tag from react library
+* Suspense is used for fallback until data comes
+* ![image](https://github.com/user-attachments/assets/e8597c41-e71d-45a9-becd-1896a9700f4f)
+* We will get an error because we need to return an event from loader function
+* ![image](https://github.com/user-attachments/assets/83dca9bf-918a-47ac-ab65-ae75aadaa545)
 * asfsd
 * asfsd
 * asfsd
