@@ -89,8 +89,9 @@
 * Solution: React Router actually allow us to do, if we are using react-router version 6+
 * "loader" function will be called before calling the api
 * ![image](https://github.com/user-attachments/assets/07c8066d-83c1-496b-9d86-c5a5764b476b)
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/7a9fb5b0-b9cc-45d5-97b6-bfacf7a65d91)
+### Using Data from a Loader in the Route Component
+* ![image](https://github.com/user-attachments/assets/529efe5c-5a45-4347-8dc3-b46d029c1c11)
 * asfsd
 * asfsd
 * asfsd
