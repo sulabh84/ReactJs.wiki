@@ -1,12 +1,14 @@
 ### Overview
-* sdf
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/4bbf3b14-299d-421f-893a-c51b477fa40f)
+### How Authentication works
+* ![image](https://github.com/user-attachments/assets/c10dff21-2f29-40c4-a8ac-f2c46119726c)
+* ![image](https://github.com/user-attachments/assets/151a93e9-4a1a-4094-847e-582bda27664e)
+* ![image](https://github.com/user-attachments/assets/ae91c9d1-4d09-4f7d-8305-68557f692edd)
+* ![image](https://github.com/user-attachments/assets/f07de91e-4b77-43a9-a9c6-77bdc5ac329d)
+* ![image](https://github.com/user-attachments/assets/ac284970-6fdf-48d7-987a-d447002681e8)
+* ![image](https://github.com/user-attachments/assets/3aa0e164-78d0-418a-be4b-8f9308ccd475)
+### Project Setup & Route Setup
+* ![image](https://github.com/user-attachments/assets/7b0236b7-2149-42e9-92a0-e6f3673dbd20)
 * asfsd
 * asfsd
 * asfsd
