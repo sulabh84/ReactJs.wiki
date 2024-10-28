@@ -181,15 +181,16 @@
 * ![image](https://github.com/user-attachments/assets/d4109242-28e1-49f8-86da-c2274aa3c314)
 * ![image](https://github.com/user-attachments/assets/99b7213f-6302-4c3a-a017-29c04a2b0641)
 * ![image](https://github.com/user-attachments/assets/6bbadb4d-9cbe-4087-8910-a80e4bd44b90)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Validating user input & outputting validation errors
+* Problem: we can to show if any validation error happen on backend while submitting the form
+* Note: we know the backend will send http code 422 if there is any validation error on backend
+* ![image](https://github.com/user-attachments/assets/852dd01d-6c3e-4f3f-aa83-912c7b365c11)
+* ![image](https://github.com/user-attachments/assets/a896a51a-67bc-4040-a0c0-73d75add82aa)
+* Now we can use the data returned by the action function, we need to use "useActionData" hook for the same
+* ![image](https://github.com/user-attachments/assets/d25154ed-ee27-4d41-a761-dcf5cbbfed23)
+* ![image](https://github.com/user-attachments/assets/5b1b52d1-051e-4825-b4d9-014ac7cc57a4)
+* ![image](https://github.com/user-attachments/assets/29dc5453-38f2-4583-bb84-98d0e5599255)
+* ![image](https://github.com/user-attachments/assets/1caba28a-29f0-4ec6-a532-fac4e09d3940)
 * asfsd
 * asfsd
 * asfsd
