@@ -92,11 +92,14 @@
 * ![image](https://github.com/user-attachments/assets/7a9fb5b0-b9cc-45d5-97b6-bfacf7a65d91)
 ### Using Data from a Loader in the Route Component
 * ![image](https://github.com/user-attachments/assets/529efe5c-5a45-4347-8dc3-b46d029c1c11)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### More loader() data usage
+* ![image](https://github.com/user-attachments/assets/5233ef42-4bb4-45b1-a78f-66bdab2431a6)
+### Where should loader() code be stored?
+* ![image](https://github.com/user-attachments/assets/4d4065d4-0dd3-4039-8c66-76e24b69d93b)
+* ![image](https://github.com/user-attachments/assets/4e306052-ab0b-460e-af92-16e80233eb53)
+* ![image](https://github.com/user-attachments/assets/4485a712-e1de-45ac-a1c9-89eb61895286)
+### when are loader() functions Executed?
+* React route first call the loader ultimately Api then load the component 
 * asfsd
 * asfsd
 * asfsd
