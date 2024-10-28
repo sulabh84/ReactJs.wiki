@@ -195,17 +195,17 @@
 * Problem: Edit form button is not working because we have not added any action to it
 * ![image](https://github.com/user-attachments/assets/2062caa3-b657-4d14-99a0-afded266028d)
 * We want to use the same action which we have used to submit a new form because code is almost same
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* now use the method dynamically in the Form tag so that we can use it for patch/delete method call
+* ![image](https://github.com/user-attachments/assets/c0f23a0d-ea82-4893-ab6d-6e63024f69bd)
+* ![image](https://github.com/user-attachments/assets/2bfb89b2-09b3-459a-8074-f4e9e416b2d5)
+* ![image](https://github.com/user-attachments/assets/87473407-9a5d-4fd6-9d0f-57905078fa20)
+* ![image](https://github.com/user-attachments/assets/1f1f21f6-f209-4f9c-bdfb-c30eb82042e2)
+* now we can access the method in the action function to make it dynamic
+* ![image](https://github.com/user-attachments/assets/eeb221fe-69c8-4db5-a894-ee80844f38b5)
+* ![image](https://github.com/user-attachments/assets/501ef63e-b697-410f-a99a-b43a78a2c1ab)
+* ![image](https://github.com/user-attachments/assets/4aaa8654-ba41-4743-9488-7ac6fef62f5a)
+* ![image](https://github.com/user-attachments/assets/0fcfc6b1-b5de-4321-b3a7-711f0591df37)
+* ![image](https://github.com/user-attachments/assets/214a016b-655b-4a8b-ba9f-d9c3b2bb2f46)
 * asfsd
 * asfsd
 * asfsd
