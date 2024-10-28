@@ -166,15 +166,15 @@
 * ![image](https://github.com/user-attachments/assets/f79d3068-139f-4a1a-9019-a113745bba52)
 * ![image](https://github.com/user-attachments/assets/2c82dee0-c5a2-452d-aa05-f3e4a3352476)
 ### Submitting Data programmatically 
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* Problem: delete an event with confirmation window
+* ![image](https://github.com/user-attachments/assets/c24ad66d-933f-4ad1-91ce-9a97d4341471)
+* ![image](https://github.com/user-attachments/assets/3160cfc0-23a0-4b41-8d5d-e09f8c575cdc)
+* ![image](https://github.com/user-attachments/assets/0e9704be-31d9-42aa-a44a-02e252fa36dc)
+* Problem: we cannot use Form here because we want to show confirmation window and if user say ok then only we need to submit a form
+* Solution: we need to submit the Form programmatically using "useSubmit" hook
+* submit has two argument, first: data, second: object with method and action to redirect the page
+* ![image](https://github.com/user-attachments/assets/c3265c09-8f1d-4786-9e28-cb13df614f3f)
+* ![image](https://github.com/user-attachments/assets/9a3a600e-c32a-49de-8a46-56000da9498c)
 * asfsd
 * asfsd
 * asfsd
