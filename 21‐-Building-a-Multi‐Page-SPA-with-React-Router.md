@@ -127,10 +127,12 @@
 * we can use useRouteError hook to catch the thrown error object
 * ![image](https://github.com/user-attachments/assets/e0af39f5-88c6-40f5-a696-41d4d1af7fb1)
 * ![image](https://github.com/user-attachments/assets/89b48855-8c15-487c-9fd4-54c053dfb07e)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### The json() Utility Function
+* Rather creating the Response object and throwing it, we can use a utility function called "json()" which can be used to form a Response object
+* ![image](https://github.com/user-attachments/assets/47e19c27-956a-480b-9d8e-93496ac24230)
+* ![image](https://github.com/user-attachments/assets/1a78056e-3771-4382-8a5e-2a48f136e02d)
+* we also do not need parse it again while using it
+* ![image](https://github.com/user-attachments/assets/3c97ae75-125b-494a-8aa0-ab1e7c71584c)
 * asfsd
 * asfsd
 * asfsd
