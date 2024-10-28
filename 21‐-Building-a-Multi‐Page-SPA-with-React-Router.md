@@ -206,16 +206,17 @@
 * ![image](https://github.com/user-attachments/assets/4aaa8654-ba41-4743-9488-7ac6fef62f5a)
 * ![image](https://github.com/user-attachments/assets/0fcfc6b1-b5de-4321-b3a7-711f0591df37)
 * ![image](https://github.com/user-attachments/assets/214a016b-655b-4a8b-ba9f-d9c3b2bb2f46)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Behind-the-scenes work with useFetcher()
+* Problem: News Letter subscription form is available on all the pages so we cant use React Form tag
+* ![image](https://github.com/user-attachments/assets/5f46cd97-87ba-4e0d-9eda-e0050e232309)
+* Solution: use "useFetcher" hook 
+* ![image](https://github.com/user-attachments/assets/0549866a-adc6-4dcc-ad58-48e737a40a9b)
+* ![image](https://github.com/user-attachments/assets/c2041a34-667f-4b86-8524-7d12fe7f1ce5)
+* Note: with fetcher Form we dont move to the different page even after submission, it is like submit the action behind the scene and do not want to bring any route changes
+* ![image](https://github.com/user-attachments/assets/a5eba3be-adaf-4595-9a29-e94a2be71853)
+* Problem: How do we know if action is successful or failed or fetch the data after action
+* Solution: fetcher object has data and state which we can use
+* ![image](https://github.com/user-attachments/assets/6d6b9a68-55e9-4885-aa97-9970c7cd4ab3)
 * asfsd
 * asfsd
 * asfsd
