@@ -81,13 +81,14 @@
 * ![image](https://github.com/user-attachments/assets/8f191129-fa4a-4149-b4bc-84439e8c8f62)
 * below is called index route and it will be active if root path is active
 * ![image](https://github.com/user-attachments/assets/3df0a262-90b6-4a70-877d-2bdd3f6a129a)
-### Time to Practice: Problem
+## Time to Practice: Problem
 * Given a problem which needs to be solved with all above concepts 
 ## More Advanced Features of React Router
 ### Data Fetching with a loader()
-* asfsd
-* asfsd
-* asfsd
+* Problem: event page will first load and then trigger the http request to get the images and render, but if we want to fetch the image first then render the page
+* Solution: React Router actually allow us to do, if we are using react-router version 6+
+* "loader" function will be called before calling the api
+* ![image](https://github.com/user-attachments/assets/07c8066d-83c1-496b-9d86-c5a5764b476b)
 * asfsd
 * asfsd
 * asfsd
