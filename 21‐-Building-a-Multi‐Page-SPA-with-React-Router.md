@@ -217,6 +217,7 @@
 * Problem: How do we know if action is successful or failed or fetch the data after action
 * Solution: fetcher object has data and state which we can use
 * ![image](https://github.com/user-attachments/assets/6d6b9a68-55e9-4885-aa97-9970c7cd4ab3)
+### Behind-the-scenes work with useFetcher()
 * asfsd
 * asfsd
 * asfsd
