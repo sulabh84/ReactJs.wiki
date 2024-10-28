@@ -110,7 +110,8 @@
 * so we can directly return the Response object rather extracting the data from it
 * ![image](https://github.com/user-attachments/assets/28ecca8c-4433-468e-b7d1-7802b2363c0a)
 * ![image](https://github.com/user-attachments/assets/e62988f4-dfb5-4416-9ba6-c9c9e5db237c)
-* asfsd
+### Which kind of codes goes into loader()s
+* "loader" function are not React Component so we cant use react functions like "useState" but we can use any browser function like cookies etc.
 * asfsd
 * asfsd
 * asfsd
