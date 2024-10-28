@@ -113,13 +113,14 @@
 ### Which kind of codes goes into loader()s
 * "loader" function are not React Component so we cant use react functions like "useState" but we can use any browser function like cookies etc.
 ### Error Handling with Custom Errors
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* we can return a custom Response object in case of error
+* ![image](https://github.com/user-attachments/assets/5f1fd350-0c15-46fd-a9a9-133341cb1b36)
+* ![image](https://github.com/user-attachments/assets/3f842106-ef66-47b2-80ef-453b405c8b84)
+* Alternative to the above solution, we can throw an error
+* ![image](https://github.com/user-attachments/assets/6f0c431d-14ce-42a1-930c-fa6033b11f4d)
+* Note: if error is thrown then router will pass this error to the nearest errorElement in the router configuration
+* ![image](https://github.com/user-attachments/assets/27d2cdcc-2b8e-40f3-9fa6-f50064a61673)
+* ![image](https://github.com/user-attachments/assets/915b4139-ae48-49dc-8d7f-55a39fd0a7a7)
 * asfsd
 * asfsd
 * asfsd
