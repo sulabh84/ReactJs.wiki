@@ -133,13 +133,14 @@
 * ![image](https://github.com/user-attachments/assets/1a78056e-3771-4382-8a5e-2a48f136e02d)
 * we also do not need parse it again while using it
 * ![image](https://github.com/user-attachments/assets/3c97ae75-125b-494a-8aa0-ab1e7c71584c)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Dynamic Routes and loader()s
+* Problem: how to pass parameter to the loader function, like load image based on eventid, like below how to get eventid as param
+* ![image](https://github.com/user-attachments/assets/505615de-8ef6-4a21-8dd4-5a66630fc96a)
+* Solution: loader function can have two params request and params
+* ![image](https://github.com/user-attachments/assets/4f3789f4-433a-4aa1-a985-f8481678075a)
+* ![image](https://github.com/user-attachments/assets/9f65ff70-5cec-4cef-84fa-cdc78534efa0)
+* ![image](https://github.com/user-attachments/assets/8de7b3e6-5358-4b1a-b3c4-073e458401a3)
+* ![image](https://github.com/user-attachments/assets/ea023a86-6e48-491b-a7ee-7d142ee748e3)
 * asfsd
 * asfsd
 * asfsd
