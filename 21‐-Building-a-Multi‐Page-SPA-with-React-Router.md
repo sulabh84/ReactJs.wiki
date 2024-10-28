@@ -151,19 +151,20 @@
 * ![image](https://github.com/user-attachments/assets/47adfc4c-8dc4-4fad-9397-56259000de31)
 * ![image](https://github.com/user-attachments/assets/7ba7a761-0cc0-439b-996e-50d0f204e75a)
 * ![image](https://github.com/user-attachments/assets/cb7c2a8a-b9d9-460a-ad9d-d17667800074)
-### Planning Data Submission
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Working with action() Functions
+* Problem: we want send the data to backend http api on form submission using React Routes
+* Solution: use action property in the routes
+* Note: we need to have name property on every tag inside the Form tag to get the data in the action router call
+* use "Form" component from react router dom, and add method property to the Form tag
+* this data will be forwarded to the action function by React route
+* ![image](https://github.com/user-attachments/assets/9f4e1534-09cf-4b4c-82ee-55a85ecb33f8)
+* ![image](https://github.com/user-attachments/assets/27e43185-527d-4a4b-b2df-843b534c97c2)
+* ![image](https://github.com/user-attachments/assets/b5de7308-0223-44da-8580-2b4f65c1a2cf)
+* ![image](https://github.com/user-attachments/assets/d474c2c9-bf1a-4abd-836a-a7d04e3b71f7)
+* Problem: on clicking on save, nothing happen. Actually api is called but we did not define what to do after successful backend call
+* Solution: we need to use "redirect" function, and tell it to go which route
+* ![image](https://github.com/user-attachments/assets/f79d3068-139f-4a1a-9019-a113745bba52)
+* ![image](https://github.com/user-attachments/assets/2c82dee0-c5a2-452d-aa05-f3e4a3352476)
 * asfsd
 * asfsd
 * asfsd
