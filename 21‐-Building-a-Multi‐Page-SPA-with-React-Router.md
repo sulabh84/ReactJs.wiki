@@ -191,9 +191,10 @@
 * ![image](https://github.com/user-attachments/assets/5b1b52d1-051e-4825-b4d9-014ac7cc57a4)
 * ![image](https://github.com/user-attachments/assets/29dc5453-38f2-4583-bb84-98d0e5599255)
 * ![image](https://github.com/user-attachments/assets/1caba28a-29f0-4ec6-a532-fac4e09d3940)
-* asfsd
-* asfsd
-* asfsd
+### Reusing actions via Request methods
+* Problem: Edit form button is not working because we have not added any action to it
+* ![image](https://github.com/user-attachments/assets/2062caa3-b657-4d14-99a0-afded266028d)
+* We want to use the same action which we have used to submit a new form because code is almost same
 * asfsd
 * asfsd
 * asfsd
