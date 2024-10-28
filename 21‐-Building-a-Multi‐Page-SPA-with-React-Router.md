@@ -141,15 +141,17 @@
 * ![image](https://github.com/user-attachments/assets/9f65ff70-5cec-4cef-84fa-cdc78534efa0)
 * ![image](https://github.com/user-attachments/assets/8de7b3e6-5358-4b1a-b3c4-073e458401a3)
 * ![image](https://github.com/user-attachments/assets/ea023a86-6e48-491b-a7ee-7d142ee748e3)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### The useRouteLoaderData() Hook & Accessing Data from other Routes
+* Problem: if two component wants same data but call comes to first router lets say EventDetailPage then with edit button click, it goes to EditEventPage, so we want to show the same data on EditEventpage as EventDetailPage show
+* Solution: we can move loader to parent route and make both the route as child routes
+* ![image](https://github.com/user-attachments/assets/7a6d4708-5db3-461e-aab1-539bdf537938)
+* Problem: Above will not work
+* Solution: add id to the parent route, and use useRouteLoaderData hook
+* ![image](https://github.com/user-attachments/assets/72f12b7e-857f-4084-b7ab-b05445003ab8)
+* ![image](https://github.com/user-attachments/assets/47adfc4c-8dc4-4fad-9397-56259000de31)
+* ![image](https://github.com/user-attachments/assets/7ba7a761-0cc0-439b-996e-50d0f204e75a)
+* ![image](https://github.com/user-attachments/assets/cb7c2a8a-b9d9-460a-ad9d-d17667800074)
+### Planning Data Submission
 * asfsd
 * asfsd
 * asfsd
