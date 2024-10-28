@@ -112,6 +112,7 @@
 * ![image](https://github.com/user-attachments/assets/e62988f4-dfb5-4416-9ba6-c9c9e5db237c)
 ### Which kind of codes goes into loader()s
 * "loader" function are not React Component so we cant use react functions like "useState" but we can use any browser function like cookies etc.
+### Error Handling with Custom Errors
 * asfsd
 * asfsd
 * asfsd
