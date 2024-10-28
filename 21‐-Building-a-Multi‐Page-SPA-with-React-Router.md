@@ -175,11 +175,12 @@
 * submit has two argument, first: data, second: object with method and action to redirect the page
 * ![image](https://github.com/user-attachments/assets/c3265c09-8f1d-4786-9e28-cb13df614f3f)
 * ![image](https://github.com/user-attachments/assets/9a3a600e-c32a-49de-8a46-56000da9498c)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Updating the UI state based on the Submission status
+* Problem: lets say if submitting a new form is taking time because backend api is very slow, so we want to show user a message and we need to disable the submit button so that user should not click on it again
+* Solution: use "useNavigation" hook
+* ![image](https://github.com/user-attachments/assets/d4109242-28e1-49f8-86da-c2274aa3c314)
+* ![image](https://github.com/user-attachments/assets/99b7213f-6302-4c3a-a017-29c04a2b0641)
+* ![image](https://github.com/user-attachments/assets/6bbadb4d-9cbe-4087-8910-a80e4bd44b90)
 * asfsd
 * asfsd
 * asfsd
