@@ -100,14 +100,16 @@
 * ![image](https://github.com/user-attachments/assets/4485a712-e1de-45ac-a1c9-89eb61895286)
 ### when are loader() functions Executed?
 * React route first call the loader ultimately Api then load the component 
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Reflecting the current navigation state in UI
+* "useNavigation" hook can be used to identify if we are middle of fetching the data
+* ![image](https://github.com/user-attachments/assets/281aa906-7f3b-4fb6-9c14-8adc7e18aed8)
+* ![image](https://github.com/user-attachments/assets/e7d23102-d154-4896-9b82-81482238730b)
+* ![image](https://github.com/user-attachments/assets/a3fe7165-1ca7-49af-ba9a-37938c839561)
+### Returning Responses in loader()s
+* "fetch" function actually return a Promise<Response> object
+* so we can directly return the Response object rather extracting the data from it
+* ![image](https://github.com/user-attachments/assets/28ecca8c-4433-468e-b7d1-7802b2363c0a)
+* ![image](https://github.com/user-attachments/assets/e62988f4-dfb5-4416-9ba6-c9c9e5db237c)
 * asfsd
 * asfsd
 * asfsd
