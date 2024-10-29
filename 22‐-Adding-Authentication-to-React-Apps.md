@@ -41,18 +41,20 @@
 * ![image](https://github.com/user-attachments/assets/61cbceb1-05ca-4847-a457-23aae909ff79)
 * ![image](https://github.com/user-attachments/assets/82bbedcc-a109-4730-8ec8-7e3d605f0782)
 * ![image](https://github.com/user-attachments/assets/6102aff2-d711-4bde-8685-97b53b00b9a6)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Updating the UI based on Auth Status
+* we want show the information if user is authenticated otherwise not
+* we can use React Contex Api to store the token so that we can use other part of the application but we can also use React Route loader function on the root route for the same
+* ![image](https://github.com/user-attachments/assets/f86da282-cc57-466d-8b77-1ecc17d9bced)
+* ![image](https://github.com/user-attachments/assets/9f81322d-b915-4bd6-96b4-10385bcb1b82)
+* ![image](https://github.com/user-attachments/assets/ac40c3f0-78f3-4df7-a2bd-df48125fcf35)
+* ![image](https://github.com/user-attachments/assets/b58f5c19-e620-4205-92aa-4b7d272b7ee6)
+* ![image](https://github.com/user-attachments/assets/1f5eeed1-f9b6-4bbd-a4fd-a210a39418a2)
+### Adding Route Protection
+* Problem: still we can go to the page directly from the URL which is not authenticated, so edit and new event route should not be enabled by default but it should be enabled based on user is logged in or not
+* Solution: we can use Router loader function, which can check if token is null then redirect to somewhere else
+* ![image](https://github.com/user-attachments/assets/80ecad91-9574-4d88-8620-6b9fccabf906)
+* ![image](https://github.com/user-attachments/assets/6fa26c01-274a-401b-8a98-e7c82717e7a5)
+* ![image](https://github.com/user-attachments/assets/531cf5a4-c861-4899-8d89-066448293bae)
 * asfsd
 * asfsd
 * asfsd
