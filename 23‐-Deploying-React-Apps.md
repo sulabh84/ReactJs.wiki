@@ -14,13 +14,13 @@
 * Second: loader function to be changed to lazy loading
 * ![image](https://github.com/user-attachments/assets/4dc47792-4d8f-4ad2-8334-99450497552e)
 * ![image](https://github.com/user-attachments/assets/e5796b2e-e066-4af7-a150-c52dc65fda6f)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* Third: Load BlogPost component lazily
+* ![image](https://github.com/user-attachments/assets/208ec1a4-5d81-44f6-ae36-8777bf4f8204)
+* ![image](https://github.com/user-attachments/assets/98552553-cd5f-4ad9-857c-84fe903db080)
+* ![image](https://github.com/user-attachments/assets/3f6c8a89-f479-40ad-9141-800c0c5a0e41)
+* ![image](https://github.com/user-attachments/assets/9dcca5fe-48dd-4bcd-988e-7c1102de48f0)
+* ![image](https://github.com/user-attachments/assets/1bd45c6c-970e-4445-945e-5d4a701cae91)
+* ![image](https://github.com/user-attachments/assets/00d5a08f-f180-42e2-beb2-9a46ef549921)
 * asfsd
 * asfsd
 * asfsd
