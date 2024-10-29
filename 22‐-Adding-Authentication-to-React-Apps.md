@@ -36,11 +36,11 @@
 * ![image](https://github.com/user-attachments/assets/58b2591f-edf5-4bb0-b2e3-6117bb20304c)
 * ![image](https://github.com/user-attachments/assets/f6c34ddd-57ea-4919-a21a-c636dbb3e50e)
 ### Adding User Logout
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* we dont want to show data if user is logged out or do not have valid token
+* ![image](https://github.com/user-attachments/assets/c9f0fa12-58bf-4c6e-8265-92a59f96969c)
+* ![image](https://github.com/user-attachments/assets/61cbceb1-05ca-4847-a457-23aae909ff79)
+* ![image](https://github.com/user-attachments/assets/82bbedcc-a109-4730-8ec8-7e3d605f0782)
+* ![image](https://github.com/user-attachments/assets/6102aff2-d711-4bde-8685-97b53b00b9a6)
 * asfsd
 * asfsd
 * asfsd
