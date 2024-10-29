@@ -55,18 +55,21 @@
 * ![image](https://github.com/user-attachments/assets/80ecad91-9574-4d88-8620-6b9fccabf906)
 * ![image](https://github.com/user-attachments/assets/6fa26c01-274a-401b-8a98-e7c82717e7a5)
 * ![image](https://github.com/user-attachments/assets/531cf5a4-c861-4899-8d89-066448293bae)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Adding automatic logout
+* Problem: token expired in 1 hour but we never clear the token on frontend
+* Solution: we need to submit the logout form programmatically in root useEffect function
+* ![image](https://github.com/user-attachments/assets/6997732a-855b-4640-a175-c726fee7d235)
+* ![image](https://github.com/user-attachments/assets/ac676c8a-3937-4504-97c3-6be33b11033a)
+* Problem: Above solution still has a issue, that will be discussed next
+### Managing the token expiration
+* Problem: Above solution, if we login and leave it for 10 mins and load the page again, our timer will reset in useEffect, which is wrong
+* Solution: we need to add expiration time in the internal storage along with the Token
+* ![image](https://github.com/user-attachments/assets/26b12420-cc8e-47ca-8a57-4a3e6d42e360)
+* ![image](https://github.com/user-attachments/assets/04e9c186-7393-42fd-a4f8-eec46d1c4eec)
+* ![image](https://github.com/user-attachments/assets/dc70fa1d-e9ae-4a2d-95f1-74cf5a3ce5ee)
+* ![image](https://github.com/user-attachments/assets/3f9606f2-adbc-4d41-9d2d-516b7d64e797)
+* ![image](https://github.com/user-attachments/assets/eae24fae-7696-40d3-9b2a-e9e1db5e26ff)
+* ![image](https://github.com/user-attachments/assets/4f90a5e5-106c-4ff8-bf62-7e883757884a)
 * asfsd
 * asfsd
 * asfsd
