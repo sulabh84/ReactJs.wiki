@@ -9,11 +9,12 @@
 * ![image](https://github.com/user-attachments/assets/3aa0e164-78d0-418a-be4b-8f9308ccd475)
 ### Project Setup & Route Setup
 * ![image](https://github.com/user-attachments/assets/7b0236b7-2149-42e9-92a0-e6f3673dbd20)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Working with Query parameters
+* ![image](https://github.com/user-attachments/assets/aaf505ca-cea0-4fb2-92b4-a7e79f450779)
+* ![image](https://github.com/user-attachments/assets/271b297f-c48b-46a2-9029-0a9bb709a991)
+* ![image](https://github.com/user-attachments/assets/8d578006-e7d8-4e52-b187-c4d3aeb6ce3d)
+* ![image](https://github.com/user-attachments/assets/fdf6bfa0-18ef-452e-84b5-a5f4ab997eff)
+* ![image](https://github.com/user-attachments/assets/d5146ae2-8c5a-4d15-a157-0c41bacd824e)
 * asfsd
 * asfsd
 * asfsd
