@@ -15,13 +15,14 @@
 * ![image](https://github.com/user-attachments/assets/8d578006-e7d8-4e52-b187-c4d3aeb6ce3d)
 * ![image](https://github.com/user-attachments/assets/fdf6bfa0-18ef-452e-84b5-a5f4ab997eff)
 * ![image](https://github.com/user-attachments/assets/d5146ae2-8c5a-4d15-a157-0c41bacd824e)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/afdc6dd3-84bd-4fbd-bb61-714fb2cd7a1e)
+### Implementing the Auth Action
+* ![image](https://github.com/user-attachments/assets/fdc97020-cb80-4d33-9851-b11be7baebac)
+* ![image](https://github.com/user-attachments/assets/90c09a2c-99f3-479c-8a12-e69336802a1b)
+* ![image](https://github.com/user-attachments/assets/31f4e870-e2c9-4e35-8ea9-e2fb2784b749)
+* ![image](https://github.com/user-attachments/assets/5bd482f6-5d0b-41d5-a134-5e99c9626bbc)
+* ![image](https://github.com/user-attachments/assets/7cbc78d7-f3b8-44dc-a285-6fa4d09e03d3)
+* ![image](https://github.com/user-attachments/assets/a9b299f8-3c0a-4411-835d-7205ce33fa26)
 * asfsd
 * asfsd
 * asfsd
