@@ -26,16 +26,17 @@
 * this creates a build folder inside the project
 * ![image](https://github.com/user-attachments/assets/a8f6e539-379d-442d-b26b-9bde9ff7340b)
 * Now content of the build folder that needs to be uploaded
-### Building the code for production
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Deployment Example
+* ![image](https://github.com/user-attachments/assets/78e10b4b-c6ce-4622-990a-467873e99b8e)
+* ![image](https://github.com/user-attachments/assets/dfec44ea-e3be-4e01-8eef-8fc2249cc91a)
+* ![image](https://github.com/user-attachments/assets/02e20e1c-c1b8-42ee-b8bd-759c3b5f252f)
+### Server-side routing and required configuration
+* we used Single page application and for route navigation we used react-router-dom package which does "client-side" routing not server-side routing
+* ![image](https://github.com/user-attachments/assets/d74948e6-b1ca-469f-8438-5569c65cd3c7)
+* Here firebase ask for single page application while deploying app 
+* Basically firebase send all the request to /index.html because we said firebase is that our app is single page application
+* ![image](https://github.com/user-attachments/assets/2f463a42-b748-42e4-89a0-16f90345c99c)
+* Note: for other static server provider, we might need to configure all request to /index.html manually
 * asfsd
 * asfsd
 * asfsd
