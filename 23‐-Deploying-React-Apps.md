@@ -21,10 +21,12 @@
 * ![image](https://github.com/user-attachments/assets/9dcca5fe-48dd-4bcd-988e-7c1102de48f0)
 * ![image](https://github.com/user-attachments/assets/1bd45c6c-970e-4445-945e-5d4a701cae91)
 * ![image](https://github.com/user-attachments/assets/00d5a08f-f180-42e2-beb2-9a46ef549921)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Building the code for production
+* ![image](https://github.com/user-attachments/assets/b8fdb4e8-58af-4225-aacb-0933d8fa9d01)
+* this creates a build folder inside the project
+* ![image](https://github.com/user-attachments/assets/a8f6e539-379d-442d-b26b-9bde9ff7340b)
+* Now content of the build folder that needs to be uploaded
+### Building the code for production
 * asfsd
 * asfsd
 * asfsd
