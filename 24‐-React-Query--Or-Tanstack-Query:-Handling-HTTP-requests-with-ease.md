@@ -36,10 +36,11 @@
 * staleTime: default value is 0. if we want to tell the useQuery to fetch the data on an interval for background query but use cache data immediately 
 * gcTime: default is 5 minutes. it tells how long the data will kept in the cache
 * ![image](https://github.com/user-attachments/assets/44964aed-fc68-4842-b2a8-fbfa7c8b6f38)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Dynamic query functions & Query keys
+* ![image](https://github.com/user-attachments/assets/6b9c209e-f0f6-41e3-802b-83c741b58701)
+* ![image](https://github.com/user-attachments/assets/988c160f-6324-4d1b-8d05-5dbc797734d6)
+* ![image](https://github.com/user-attachments/assets/e857271b-0da8-4ce6-aaa2-91346ba620d2)
+* ![image](https://github.com/user-attachments/assets/85b49e44-9ffc-4fa5-9924-346b85e92f59)
 * asfsd
 * asfsd
 * asfsd
