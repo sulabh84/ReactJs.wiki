@@ -17,19 +17,20 @@
 * ![image](https://github.com/user-attachments/assets/4d4950a7-dc73-4329-b07b-fbdad086d527)
 * need to use "useQuery" hook
 * ![image](https://github.com/user-attachments/assets/228a9a4d-d023-40f4-af73-135d310f118b)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/d1b9b0e5-ed2b-4af9-85f5-7ff4f30b4d89)
+* queryFn: define the actual function to be called with will call the actual http url and this function should return a Promise
+* queryKey: this is used by the Tanstack query to cache the data for a particular request
+* ![image](https://github.com/user-attachments/assets/6f0ba040-08ae-47be-a81d-0402d00c8b69)
+* returns and object and key like "data" is used to fetch the data, "isPending" to check if response available, "isError" which is set if any error happen during the http method call, "error" which has the actual error which occur
+* ![image](https://github.com/user-attachments/assets/c088b4e9-4a64-465f-8c63-a62eba2da8a1)
+* ![image](https://github.com/user-attachments/assets/0069bb45-373d-4831-9bce-aab36d2019e8)
+* ![image](https://github.com/user-attachments/assets/9f4959a9-8005-4439-8412-54e37e2e1730)
+* Problem: if we run the above code then we will get below error
+* ![image](https://github.com/user-attachments/assets/944196de-3346-4c6e-8a19-a8dd7fc74b83)
+* Solution: we need to wrap the parent component with QueryClientProvider
+* ![image](https://github.com/user-attachments/assets/c33abb50-aeec-414a-a477-153436299084)
+* queryClient: has the configuration which is required by QueryClientProvider
+* ![image](https://github.com/user-attachments/assets/ba4adb4f-8dc6-4378-b33e-c2f0da829bd9)
 * asfsd
 * asfsd
 * asfsd
