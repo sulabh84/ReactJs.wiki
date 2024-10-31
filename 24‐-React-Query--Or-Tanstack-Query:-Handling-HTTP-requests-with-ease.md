@@ -32,10 +32,10 @@
 * queryClient: has the configuration which is required by QueryClientProvider
 * ![image](https://github.com/user-attachments/assets/ba4adb4f-8dc6-4378-b33e-c2f0da829bd9)
 ### Understanding & Configuring Query Behaviors - Cache & Stale Data
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* useQuery first respond with data if key is present in the cached data then on background it fire a query to get check the latest data and then replace the UI with latest data
+* staleTime: default value is 0. if we want to tell the useQuery to fetch the data on an interval for background query but use cache data immediately 
+* gcTime: default is 5 minutes. it tells how long the data will kept in the cache
+* ![image](https://github.com/user-attachments/assets/44964aed-fc68-4842-b2a8-fbfa7c8b6f38)
 * asfsd
 * asfsd
 * asfsd
