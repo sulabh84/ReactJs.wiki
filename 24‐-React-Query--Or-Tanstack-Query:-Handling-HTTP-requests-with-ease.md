@@ -41,14 +41,16 @@
 * ![image](https://github.com/user-attachments/assets/988c160f-6324-4d1b-8d05-5dbc797734d6)
 * ![image](https://github.com/user-attachments/assets/e857271b-0da8-4ce6-aaa2-91346ba620d2)
 * ![image](https://github.com/user-attachments/assets/85b49e44-9ffc-4fa5-9924-346b85e92f59)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### The Query Configuration Object & Aborting Requests
+* in useQuery queryFn function is passed with some default values
+* we see by printing the input to the console logs
+* ![image](https://github.com/user-attachments/assets/2fec8949-b53d-483c-8979-fc788f3f93d6)
+* This also pass a signal which can be used to abort the query
+* ![image](https://github.com/user-attachments/assets/9f328011-d77e-42b3-815f-ac512ad2718c)
+* we can use signal and pass it to the fetch query to abort the request
+* ![image](https://github.com/user-attachments/assets/9cab43ad-25cc-4c06-8894-70edd5dbe009)
+* second parameter searchTerm which passing it to fetchEvents it needs to be an object and the same key in the object to be extracted on the method definition
+* ![image](https://github.com/user-attachments/assets/4f03f9cd-5034-4f72-aba2-2cdb1c18fec5)
 * asfsd
 * asfsd
 * asfsd
