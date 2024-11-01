@@ -64,12 +64,12 @@
 * ![image](https://github.com/user-attachments/assets/391f05e9-ba13-4d1c-9c40-6661440d1e99)
 * Above works fine
 * Problem: we see an spinning animation while we dont enter any value in searchTerm textbox
+* ![image](https://github.com/user-attachments/assets/c01a3924-cb4e-405d-997a-79d62d354791)
 * Cause: it happen because isPending is always true if nothing is passed to searchTerm
 * ![image](https://github.com/user-attachments/assets/8bee62d4-8b85-4a06-ac52-ef1825741874)
 * Solution: we can use isLoading instead of isPending
-* ![image](https://github.com/user-attachments/assets/c01a3924-cb4e-405d-997a-79d62d354791)
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/bd1da7ad-e05e-4214-b484-f8896297ffee)
+* ![image](https://github.com/user-attachments/assets/9bf040ff-1429-4224-8d34-c5e80447856f)
 * asfsd
 * asfsd
 * asfsd
