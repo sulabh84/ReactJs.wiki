@@ -54,17 +54,20 @@
 * also need to pass the signal
 * ![image](https://github.com/user-attachments/assets/3b271e73-3b1e-4d06-a6e8-cf1bf2890633)
 * ![image](https://github.com/user-attachments/assets/fba01d38-5a6d-4604-b3aa-953259347ad5)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+### Enabled & Disabled Queries
+* Problem: On first time loading the page, we have not entered any key so all the result is queried without any searchTerm which is fine but we dont want to query or show the data without entering the searchTerm manually
+* Solution: we need to disable the search term query until search term is not entered manually 
+* ![image](https://github.com/user-attachments/assets/8af8a90b-e9f0-4f2d-8edc-beb2737b9fb5)
+* Problem: above solution will not work, if user enter some key then clear, it will still show last result. And if user clear later after entering some value then we might have to query all the data
+* Solution: first useState should not have any default value, then check if searchTerm for useState is undefined
+* ![image](https://github.com/user-attachments/assets/683ceede-7da3-46d4-ad3a-28a1c6a3b189)
+* ![image](https://github.com/user-attachments/assets/391f05e9-ba13-4d1c-9c40-6661440d1e99)
+* Above works fine
+* Problem: we see an spinning animation while we dont enter any value in searchTerm textbox
+* Cause: it happen because isPending is always true if nothing is passed to searchTerm
+* ![image](https://github.com/user-attachments/assets/8bee62d4-8b85-4a06-ac52-ef1825741874)
+* Solution: we can use isLoading instead of isPending
+* ![image](https://github.com/user-attachments/assets/c01a3924-cb4e-405d-997a-79d62d354791)
 * asfsd
 * asfsd
 * asfsd
