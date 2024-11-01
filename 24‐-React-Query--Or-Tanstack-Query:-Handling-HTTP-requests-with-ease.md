@@ -70,8 +70,9 @@
 * Solution: we can use isLoading instead of isPending
 * ![image](https://github.com/user-attachments/assets/bd1da7ad-e05e-4214-b484-f8896297ffee)
 * ![image](https://github.com/user-attachments/assets/9bf040ff-1429-4224-8d34-c5e80447856f)
-* asfsd
-* asfsd
+### Changing Data with Mutations
+* we want to use http post request using React Query
+* ![image](https://github.com/user-attachments/assets/626fdf90-4420-4cdc-8514-c01c3e35c79d)
 * asfsd
 * asfsd
 * asfsd
