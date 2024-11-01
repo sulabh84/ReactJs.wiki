@@ -79,9 +79,10 @@
 * ![image](https://github.com/user-attachments/assets/77ddd25a-8e70-42f7-a01f-c9bc3ed2811e)
 * Problem: if there is an error then above code is not handling it and UI shows nothing until we debug from console logs
 * ![image](https://github.com/user-attachments/assets/23e3d1fd-7f58-48db-a47a-ff9d94cc9a4d)
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/f37bb0d4-1826-4c82-9249-13be20728da5)
+* ![image](https://github.com/user-attachments/assets/d366f268-0bc3-498d-a9b3-f39c76f640a6)
+* ![image](https://github.com/user-attachments/assets/d5d4bab7-467a-4a9b-b570-da44d06a958d)
+### Fetching more data & Testing the mutation
 * asfsd
 * asfsd
 * asfsd
