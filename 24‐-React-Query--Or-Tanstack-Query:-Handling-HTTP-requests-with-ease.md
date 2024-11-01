@@ -51,7 +51,9 @@
 * ![image](https://github.com/user-attachments/assets/9cab43ad-25cc-4c06-8894-70edd5dbe009)
 * second parameter searchTerm which passing it to fetchEvents it needs to be an object and the same key in the object to be extracted on the method definition
 * ![image](https://github.com/user-attachments/assets/4f03f9cd-5034-4f72-aba2-2cdb1c18fec5)
-* asfsd
+* also need to pass the signal
+* ![image](https://github.com/user-attachments/assets/3b271e73-3b1e-4d06-a6e8-cf1bf2890633)
+* ![image](https://github.com/user-attachments/assets/fba01d38-5a6d-4604-b3aa-953259347ad5)
 * asfsd
 * asfsd
 * asfsd
