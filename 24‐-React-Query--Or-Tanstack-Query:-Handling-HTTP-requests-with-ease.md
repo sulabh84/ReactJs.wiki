@@ -72,12 +72,13 @@
 * ![image](https://github.com/user-attachments/assets/9bf040ff-1429-4224-8d34-c5e80447856f)
 ### Changing Data with Mutations
 * we want to use http post request using React Query
+* useMutation is not used for cache the data because we are sending the data to be updating on the backend 
 * ![image](https://github.com/user-attachments/assets/626fdf90-4420-4cdc-8514-c01c3e35c79d)
-* asfsd
-* asfsd
-* asfsd
-* asfsd
-* asfsd
+* ![image](https://github.com/user-attachments/assets/24fada9d-23a3-4329-8af6-668c4a73b9e3)
+* mutate function in the response is important, it tells when to call the useMutate function actually
+* ![image](https://github.com/user-attachments/assets/77ddd25a-8e70-42f7-a01f-c9bc3ed2811e)
+* Problem: if there is an error then above code is not handling it and UI shows nothing until we debug from console logs
+* ![image](https://github.com/user-attachments/assets/23e3d1fd-7f58-48db-a47a-ff9d94cc9a4d)
 * asfsd
 * asfsd
 * asfsd
