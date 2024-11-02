@@ -19,12 +19,14 @@
 * ![image](https://github.com/user-attachments/assets/21ac85a2-2db3-404d-bdc1-8d9f1056add3)
 * above will run all the test which ends with <component-name>.test.js
 * ![image](https://github.com/user-attachments/assets/49c2cee1-3d01-409d-bce6-0fb42cf59394)
-* sadfaa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
+### Writing our First Test
+* File to be tested
+* ![image](https://github.com/user-attachments/assets/2eab943f-24e8-43d1-b09d-bf05f6cd2380)
+* ![image](https://github.com/user-attachments/assets/4708c79d-54bc-4c15-aac1-0ac69c433527)
+* Test File
+* screen: is used to access the virtual DOM which is created by the test framework
+* ![image](https://github.com/user-attachments/assets/12f57a62-e5ec-47c5-a4fe-c0f3d555e0ea)
+* ![image](https://github.com/user-attachments/assets/8e8ea340-a3ca-4455-9a45-32f9e0e4ac2f)
 * sadfa
 * sdfsdf
 * sadfa
