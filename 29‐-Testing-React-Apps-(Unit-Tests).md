@@ -1,22 +1,25 @@
 ### Overview
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
+* ![image](https://github.com/user-attachments/assets/52709b5e-1c73-4b77-b6b2-339629bf5e58)
+### Why & What
+* ![image](https://github.com/user-attachments/assets/6ad3a86f-aa0d-45db-b9aa-fbf8923534c1)
+* ![image](https://github.com/user-attachments/assets/1ad9f8a2-c5de-4529-90dc-b2bf1d2b9a18)
+* ![image](https://github.com/user-attachments/assets/53df736c-59e0-4b7e-85b3-3d4cd3a19dcc)
+### Understanding the Technical setup & involved tools
+* ![image](https://github.com/user-attachments/assets/c0da8741-c0f9-4033-abc9-6b63c072be48)
+* Testing library part of the project
+* ![image](https://github.com/user-attachments/assets/e05fb236-c48d-45fa-982b-742628e8485c)
+### Running First Test
+* Two important file, first is setupTests.js and App.test.js
+* ![image](https://github.com/user-attachments/assets/45eb8a2e-c2d8-4222-99b1-366080b73f03)
+* ![image](https://github.com/user-attachments/assets/bbcd2670-8cf2-4ead-84e4-4626e7e3218e)
+* ![image](https://github.com/user-attachments/assets/58e39d1f-b5af-40cd-a767-49e88f437546)
+* How to run this test? for this we have "react-scripts test" inside package.json
+* ![image](https://github.com/user-attachments/assets/aa49557a-2831-4927-9c5c-58ad108dbe82)
+* ![image](https://github.com/user-attachments/assets/d607d068-f452-4307-9237-c9c14d59826f)
+* ![image](https://github.com/user-attachments/assets/21ac85a2-2db3-404d-bdc1-8d9f1056add3)
+* above will run all the test which ends with <component-name>.test.js
+* ![image](https://github.com/user-attachments/assets/49c2cee1-3d01-409d-bce6-0fb42cf59394)
+* sadfaa
 * sdfsdf
 * sadfa
 * sdfsdf
