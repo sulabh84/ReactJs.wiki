@@ -27,16 +27,18 @@
 * screen: is used to access the virtual DOM which is created by the test framework
 * ![image](https://github.com/user-attachments/assets/12f57a62-e5ec-47c5-a4fe-c0f3d555e0ea)
 * ![image](https://github.com/user-attachments/assets/8e8ea340-a3ca-4455-9a45-32f9e0e4ac2f)
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
+### Grouping Tests Together With Test Suites
+* ![image](https://github.com/user-attachments/assets/924ee834-e4de-482d-91a3-3d5ecbf2dbd4)
+* Test Suites: To group the tests using "describe()"
+* ![image](https://github.com/user-attachments/assets/5dc00f89-ca98-45e5-929e-ea0725ae1bfe)
+### Testing User Interaction & State
+* ![image](https://github.com/user-attachments/assets/f3c00be1-2213-474e-95a2-a654e679b5a2)
+* ![image](https://github.com/user-attachments/assets/4cc20b5b-0969-4a5f-a23d-4189eaad4983)
+* to click a button we need will "user-event" library
+* ![image](https://github.com/user-attachments/assets/61296556-2200-43f1-8570-e526c88230f0)
+* ![image](https://github.com/user-attachments/assets/f20b4d40-e9d2-4b74-8653-eeef2c06c340)
+* ![image](https://github.com/user-attachments/assets/3ef0606e-f8e8-4184-8a0e-ca0761bbad08)
+* ![image](https://github.com/user-attachments/assets/ed9f474c-7e3a-4df1-b03d-e5a6e493b2d4)
 * sadfa
 * sdfsdf
 * sadfa
