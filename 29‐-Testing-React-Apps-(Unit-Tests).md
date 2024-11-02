@@ -62,15 +62,18 @@
 * Solution: we need to mock the http call, we need to mock the fetch function using "jest.fn()"
 * ![image](https://github.com/user-attachments/assets/c4d22b06-f94b-4ecc-850d-cbd9fac3800e)
 * ![image](https://github.com/user-attachments/assets/0e954259-7f8d-4a9b-ac0c-25a1eec388f1)
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
+### Summary & Further Resources
+* ![image](https://github.com/user-attachments/assets/ad7f3cce-4e85-4027-bef7-e92a2284ea1b)
+* Jest: is a general javascript testing tool, not just written for React
+* We dont need to do the setup in React App because create-react-app tool do the setup already
+* ![image](https://github.com/user-attachments/assets/9c6c7208-2698-4cee-a1de-65216bf7ac2e)
+* We can also check Rest Testing library
+* ![image](https://github.com/user-attachments/assets/10edc8de-5ba9-4c4e-92f4-b8968567433f)
+* ![image](https://github.com/user-attachments/assets/66c619df-d471-4e0a-a1a6-32593bc90525)
+* we can also install extensions, default there are many extesion available but we can install others as well like react-hook-testing-library
+* ![image](https://github.com/user-attachments/assets/2b967c57-5cc3-4173-8301-060a034935fe)
+* To test custom hook functions
+* ![image](https://github.com/user-attachments/assets/455cac67-ae91-4716-b5db-cb273834f78c)
 * sadfa
 * sdfsdf
 * sadfa
