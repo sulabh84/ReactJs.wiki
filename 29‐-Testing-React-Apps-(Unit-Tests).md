@@ -51,10 +51,11 @@
 * Cause: it happen because "listitem" will be loaded once the http call done in the useEffect method but test run immediately and does not found the element
 * ![image](https://github.com/user-attachments/assets/2b8e1680-9c66-42a3-b443-7cc12ba399da)
 * Solution: we can use "findAllByRole", this query will return a Promise, so react screen will wait for the promise to succeeded
+* default it will wait for 1 second otherwise we can change it by passing extra params
 * ![image](https://github.com/user-attachments/assets/4787432d-efe4-46a6-b006-e9be6decac68)
-* sdfsdf
-* sadfa
-* sdfsdf
+* we need to add "async" keyword on the function so that we can use await on the Promise
+* ![image](https://github.com/user-attachments/assets/1d597228-ebfa-4603-a27c-22b4d0cb90c0)
+* ![image](https://github.com/user-attachments/assets/8a1829ed-80a4-4e0c-9705-4c0aff7b0cdf)
 * sadfa
 * sdfsdf
 * sadfa
