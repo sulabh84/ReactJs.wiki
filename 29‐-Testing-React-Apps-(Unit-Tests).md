@@ -39,15 +39,19 @@
 * ![image](https://github.com/user-attachments/assets/f20b4d40-e9d2-4b74-8653-eeef2c06c340)
 * ![image](https://github.com/user-attachments/assets/3ef0606e-f8e8-4184-8a0e-ca0761bbad08)
 * ![image](https://github.com/user-attachments/assets/ed9f474c-7e3a-4df1-b03d-e5a6e493b2d4)
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
+### Testing Connected Components
+* ![image](https://github.com/user-attachments/assets/1afa0492-5ec3-49c3-84c2-4bec6fdcf603)
+* ![image](https://github.com/user-attachments/assets/d12914d8-2913-4d29-a0f2-e140fc74c7a4)
+* so the earlier test still work because test framework will also load Output component as well
+### Testing Asynchronous Code
+* ![image](https://github.com/user-attachments/assets/e638d32a-a4aa-4ab3-a768-03411cafbb71)
+* ![image](https://github.com/user-attachments/assets/4db1e562-76b2-4b83-9623-e430ebbc42f5)
+* ![image](https://github.com/user-attachments/assets/17f0bf7c-cb99-449b-8d1b-d1e4e992fcf0)
+* Problem: we get an error that "listitem" not found
+* Cause: it happen because "listitem" will be loaded once the http call done in the useEffect method but test run immediately and does not found the element
+* ![image](https://github.com/user-attachments/assets/2b8e1680-9c66-42a3-b443-7cc12ba399da)
+* Solution: we can use "findAllByRole", this query will return a Promise, so react screen will wait for the promise to succeeded
+* ![image](https://github.com/user-attachments/assets/4787432d-efe4-46a6-b006-e9be6decac68)
 * sdfsdf
 * sadfa
 * sdfsdf
