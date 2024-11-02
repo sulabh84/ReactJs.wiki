@@ -56,11 +56,12 @@
 * we need to add "async" keyword on the function so that we can use await on the Promise
 * ![image](https://github.com/user-attachments/assets/1d597228-ebfa-4603-a27c-22b4d0cb90c0)
 * ![image](https://github.com/user-attachments/assets/8a1829ed-80a4-4e0c-9705-4c0aff7b0cdf)
-* sadfa
-* sdfsdf
-* sadfa
-* sdfsdf
-* sadfa
+### Working With Mocks
+* Problem: Above test still not great because we are calling real HTTP request from the test case where it should be mocked
+* ![image](https://github.com/user-attachments/assets/7282a514-f4f6-447b-8b99-ac66b2b46ff8)
+* Solution: we need to mock the http call, we need to mock the fetch function using "jest.fn()"
+* ![image](https://github.com/user-attachments/assets/c4d22b06-f94b-4ecc-850d-cbd9fac3800e)
+* ![image](https://github.com/user-attachments/assets/0e954259-7f8d-4a9b-ac0c-25a1eec388f1)
 * sdfsdf
 * sadfa
 * sdfsdf
